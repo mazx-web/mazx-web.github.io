@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Services · 4 Pattes à Dom' · Garde et promenade au Fuilet</title>
+<meta name="description" content="Garde de chiens, chats et NAC, promenades et garderie pour chiens au Fuilet (Montrevault-sur-Èvre). Composez votre demande et envoyez-la en un geste.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700..900&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="4 Pattes à Dom', accueil"><img src="img/logo.webp" alt="4 Pattes à Dom' petsitter" width="1100" height="496"></a>
+    <ul>
+      <li class="hide-s"><a href="index.html">Qui je suis</a></li>
+      <li><a href="services.html" aria-current="page">Services</a></li>
+      <li><a class="call" href="tel:+33665552691">Appeler</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="sec" style="padding-top:calc(130px + env(safe-area-inset-top,0px))">
+    <div class="wrap">
+      <span class="tag rise">Services</span>
+      <h2 class="rise d1" style="margin-top:12px;font-size:clamp(2.8rem,8vw,6rem)">Ce que je fais <span class="r">pour eux.</span></h2>
+      <div class="svc">
+        <article class="rv" style="--c:var(--prune-2)">
+          <div class="n">01</div>
+          <h3>Garde</h3>
+          <p>Vous partez, je prends le relais : repas, eau fraîche, attention et compagnie. Pour les chiens, les chats et les NAC.</p>
+        </article>
+        <article class="rv" style="--c:var(--corail)">
+          <div class="n">02</div>
+          <h3>Promenades</h3>
+          <p>Une vraie sortie pour se dépenser et renifler partout, à son rythme, même quand vos journées sont trop remplies.</p>
+        </article>
+        <article class="rv" style="--c:var(--menthe-deep)">
+          <div class="n">03</div>
+          <h3>Garderie</h3>
+          <p>Votre chien passe la journée en bonne compagnie au lieu de vous attendre seul à la maison.</p>
+        </article>
+      </div>
+      <p class="rv" style="margin-top:22px;font-weight:700">Tarifs sur demande, selon l'animal, la durée et le service. Un appel ou un message, et je vous réponds.</p>
+    </div>
+  </section>
+
+  <section class="sec pink" id="garde">
+    <div class="wrap">
+      <div class="rv">
+        <span class="tag">Organiser une garde</span>
+        <h2 style="margin-top:12px">Composez votre <span class="p">demande.</span></h2>
+        <p style="max-width:52ch;margin:16px 0 0;font-weight:500">Trois choix, et votre message est prêt. Vous l'envoyez par SMS ou par mail en un geste, je vous réponds rapidement.</p>
+      </div>
+      <div class="builder rv">
+        <div>
+          <div class="step">
+            <h3><i>1</i>Qui reste à la maison ?</h3>
+            <div class="opts" id="animals"></div>
+          </div>
+          <div class="step">
+            <h3><i>2</i>De quoi avez-vous besoin ?</h3>
+            <div class="opts" id="services"></div>
+          </div>
+          <div class="step">
+            <h3><i>3</i>Quand ?</h3>
+            <div class="fields">
+              <label>Du<input type="date" id="from"></label>
+              <label>Au<input type="date" id="to"></label>
+              <label class="full">Votre prénom<input type="text" id="name" autocomplete="given-name" placeholder="Ex. Marie"></label>
+              <label class="full">Un mot sur votre animal (facultatif)<textarea id="note" rows="3" placeholder="Son nom, son caractère, ses habitudes…"></textarea></label>
+            </div>
+          </div>
+        </div>
+        <aside class="ticket" aria-live="polite">
+          <span class="tag">Votre demande</span>
+          <h3>Récap</h3>
+          <ul class="lines">
+            <li><span>Animaux</span><b id="tAnimals">À choisir</b></li>
+            <li><span>Service</span><b id="tService">À choisir</b></li>
+            <li><span>Dates</span><b id="tDates">À choisir</b></li>
+          </ul>
+          <div class="acts">
+            <a class="btn soft" id="sendSms" href="sms:+33665552691">Envoyer par SMS</a>
+            <a class="btn ghost" id="sendMail" href="mailto:tornade49@sfr.fr">Envoyer par mail</a>
+          </div>
+          <p class="note">Rien n'est réservé tant qu'Isabelle ne vous a pas répondu.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <span class="tag" style="color:var(--menthe)">Une question ?</span>
+    <h2 style="margin-top:12px">Un appel, <span class="m">et c'est réglé.</span></h2>
+    <div class="cta">
+      <a class="btn main" href="tel:+33665552691">Appeler Isabelle</a>
+    </div>
+    <div class="grid">
+      <div class="big"><small>Téléphone</small><a href="tel:+33665552691">06 65 55 26 91</a></div>
+      <div><small>Mail</small><p><a href="mailto:tornade49@sfr.fr">tornade49@sfr.fr</a></p></div>
+      <div><small>Adresse</small><p>3 rue des Meuniers, Le Fuilet<br>49270 Montrevault-sur-Èvre</p></div>
+    </div>
+    <div class="base"><span>© 4 Pattes à Dom' · Isabelle David</span><span>Maquette réalisée par Mazx web</span></div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
