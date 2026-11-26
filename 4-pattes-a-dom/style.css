@@ -340,3 +340,26 @@ main,.foot{overflow-x:clip}
 .note-pile{position:relative;z-index:6;margin-top:34px}
 .hero h1.stack{font-size:clamp(3rem,min(10.5vw,6.6vw + 1rem),5.6rem)}
 @media (max-width:860px){.hero h1.stack{font-size:clamp(2.6rem,12.5vw,5.6rem)}}
+
+/* page 1 : un seul logo visible à la fois */
+.nav.hero-logo .brand{opacity:0;transform:translateY(-8px);pointer-events:none;transition:opacity .35s var(--ease),transform .35s var(--ease)}
+.nav.hero-logo.solid .brand{opacity:1;transform:none;pointer-events:auto}
+.logo-mini{width:clamp(260px,34vw,440px);margin-left:-1%}
+
+/* page 1 : sections plus franches */
+.facts{background:var(--menthe)}
+.facts .fact{border-top-color:var(--ink)}
+.facts .fact b{color:var(--ink)}
+.facts .fact:nth-child(1) b{color:var(--prune)}
+.facts .fact:nth-child(2) b{color:var(--corail)}
+.facts .fact:nth-child(4) b{color:#fff;-webkit-text-stroke:2px var(--ink)}
+.sec.dark{background:var(--ink);color:#fff}
+.sec.dark .tag{color:var(--menthe)}
+.sec.dark h2{color:#fff}
+.sec.dark h2 .m{color:var(--menthe)}
+.sec.dark .prose p{color:rgba(255,255,255,.85)}
+.sec.dark .prose p.big{color:#fff}
+.sec.dark .quote{color:var(--rose)}
+.sec.dark .note-q{color:var(--menthe)}
+.sec.dark .trust{box-shadow:0 0 0 10px #fff,0 30px 60px -20px rgba(0,0,0,.6);transform:rotate(2deg)}
+.sec.tint{background:var(--rose-pale)}
