@@ -31,6 +31,36 @@
     setTimeout(function(){ p.remove(); }, 1300);
   });
 
+
+  /* pile de photos */
+  var pile = document.getElementById("pile");
+  if (pile){
+    var phs = [].slice.call(pile.querySelectorAll(".ph")), order = [0,1,2], busy = false;
+    function place(){ order.forEach(function(idx, pos){ phs[idx].setAttribute("data-pos", pos); }); }
+    place();
+    pile.addEventListener("click", function(){
+      if (busy) return; busy = true;
+      var top = phs[order[0]];
+      if (reduce){ order.push(order.shift()); place(); busy = false; return; }
+      top.classList.add("out");
+      setTimeout(function(){ order.push(order.shift()); place(); top.classList.remove("out"); setTimeout(function(){ busy = false; }, 350); }, 330);
+    });
+  }
+
+  /* zoom balade : le chien, puis Isabelle */
+  var zoom = document.getElementById("zoom");
+  if (zoom && !reduce){
+    var zimg = zoom.querySelector(".zoom-img img");
+    function zt(){
+      var r = zoom.getBoundingClientRect(), total = zoom.offsetHeight - window.innerHeight;
+      var p = total > 0 ? Math.min(1, Math.max(0, -r.top / total)) : 0;
+      var e = 1 - Math.pow(1 - p, 2);
+      zimg.style.setProperty("--zs", (1.9 - .9*e).toFixed(3));
+      zoom.classList.toggle("second", p > .55);
+    }
+    window.addEventListener("scroll", zt, {passive:true}); window.addEventListener("resize", zt); zt();
+  }
+
   /* « Il vient quand il est prêt » : rester immobile fait approcher le chien */
   var trust = $("trust");
   if (trust){
@@ -68,7 +98,7 @@
   var paws = $("paws"), panel = $("panel");
   if (paws){
     var A = [
-      {k:"chiens", t:"Les chiens", s:"Petits peureux ou grands sportifs", c:"#ffb3c9", ic:"#e0566a",
+      {k:"chiens", t:"Les chiens", s:"Petits peureux ou grands sportifs", c:"#ffb3c9", ic:"#e0566a", img:"img/chien-blond.webp", alt:"Un chien blond assis en laisse", pos:"50% 30%",
        p:"Ceux qui ont besoin de se dépenser comme ceux qui ont besoin d'être rassurés. J'en ai quatre à la maison, je connais.",
        l:["Promenades à leur rythme","Garde et garderie","Patience avec les chiens craintifs"]},
       {k:"chats", t:"Les chats", s:"Indépendants mais pas tant", c:"#ffd0dc", ic:"#9b2aa3",
@@ -83,7 +113,7 @@
       paws.querySelectorAll(".paw").forEach(function(b, j){ b.setAttribute("aria-selected", j === i ? "true" : "false"); b.tabIndex = j === i ? 0 : -1; if (j === i && focus) b.focus(); });
       panel.style.setProperty("--c", a.c);
       panel.setAttribute("aria-labelledby", "paw-" + a.k);
-      panel.innerHTML = '<div class="swap"><h3></h3><p></p><ul></ul><p style="margin-top:22px"><a class="btn main" href="services.html#garde">Faire garder ' + (a.k === "nac" ? "mes NAC" : "mes " + a.k) + '</a></p></div>';
+      panel.innerHTML = '<div class="swap">' + (a.img ? '<figure class="pic"><img src="' + a.img + '" alt="' + a.alt + '" style="object-position:' + a.pos + '"></figure>' : '') + '<h3></h3><p></p><ul></ul><p style="margin-top:22px"><a class="btn main" href="services.html#garde">Faire garder ' + (a.k === "nac" ? "mes NAC" : "mes " + a.k) + '</a></p></div>';
       panel.querySelector("h3").textContent = a.t; panel.querySelector("p").textContent = a.p;
       var ul = panel.querySelector("ul"); a.l.forEach(function(x){ var li = document.createElement("li"); li.textContent = x; ul.appendChild(li); });
     }

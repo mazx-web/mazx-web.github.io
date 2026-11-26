@@ -40,13 +40,14 @@
         </div>
         <p class="where rise d4"><i aria-hidden="true"></i>Le Fuilet · Montrevault-sur-Èvre (49)</p>
       </div>
-      <div class="snap rise d2">
-        <span class="tape" aria-hidden="true"></span>
-        <figure>
-          <img src="img/chien-blond.webp" alt="Un grand chien blond à poils longs, assis en laisse, la langue dehors" width="900" height="1200">
-          <figcaption>Pause méritée après la balade</figcaption>
-        </figure>
+      <div class="pile rise d2">
+        <button type="button" class="pile-btn" id="pile" aria-label="Voir la photo suivante">
+          <figure class="ph" data-i="0"><span class="tape" aria-hidden="true"></span><img src="img/chien-blond.webp" alt="Un grand chien blond à poils longs, assis en laisse, la langue dehors" width="900" height="1200"><figcaption>Pause méritée après la balade</figcaption></figure>
+          <figure class="ph" data-i="1"><span class="tape" aria-hidden="true"></span><img src="img/chien-noir.webp" alt="Un chien noir et gris couché au soleil sur le gravier" width="900" height="1200"><figcaption>Sieste au soleil, autorisée</figcaption></figure>
+          <figure class="ph" data-i="2"><span class="tape" aria-hidden="true"></span><img src="img/balade.webp" alt="Isabelle en promenade avec un chien noir en laisse" width="900" height="1600" style="object-position:50% 55%"><figcaption>En route pour la balade</figcaption></figure>
+        </button>
         <span class="sticker" aria-hidden="true">Chiens<br>chats<br>&amp; NAC</span>
+        <p class="pile-hint" aria-hidden="true">Touchez la photo ↻</p>
       </div>
     </div>
   </section>
@@ -88,16 +89,13 @@
     </div>
   </section>
 
-  <section class="sec">
-    <div class="wrap">
-      <div class="rv">
+  <section class="zoom" id="zoom" aria-label="Sur le terrain">
+    <div class="zoom-stick">
+      <div class="zoom-img"><img src="img/balade-hd.webp" alt="Un chien noir trotte vers l'objectif, Isabelle le suit en laisse sur un chemin de campagne" loading="lazy" width="1080" height="1920"></div>
+      <div class="zoom-txt">
         <span class="tag">Sur le terrain</span>
-        <h2 style="margin-top:12px">Ma vie, <span class="p">à hauteur de truffe.</span></h2>
-      </div>
-      <div class="strip rv">
-        <figure><img src="img/balade.webp" alt="Isabelle en promenade avec un chien noir en laisse, sur un chemin" loading="lazy" width="900" height="1600" style="object-position:50% 40%"></figure>
-        <figure><img src="img/chien-blond.webp" alt="Un chien blond assis dans un jardin" loading="lazy" width="900" height="1200"></figure>
-        <figure><img src="img/chien-noir.webp" alt="Un chien noir et gris couché au soleil" loading="lazy" width="900" height="1200"></figure>
+        <p class="z1">D'abord, on ne voit <span>que lui.</span></p>
+        <p class="z2">Et juste derrière, <span>il y a moi.</span></p>
       </div>
     </div>
   </section>
