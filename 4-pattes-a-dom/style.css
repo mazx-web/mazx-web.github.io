@@ -297,3 +297,46 @@ main,.foot{overflow-x:clip}
 .nav.on-dark:not(.solid) ul a:not(.call){color:#fff}
 .nav.on-dark:not(.solid) ul a[aria-current="page"]{color:var(--menthe)}
 .nav.on-dark:not(.solid) .call{background:var(--menthe);color:var(--ink)!important}
+
+/* ===== V3 : plus fort ===== */
+.hand{font-family:"Caveat","Comic Sans MS",cursive;font-weight:700;color:var(--corail);font-size:clamp(1.35rem,2.2vw,1.7rem);line-height:1.1;margin:0}
+.logo-mini{width:clamp(200px,28vw,300px)}
+.stack{display:flex;flex-direction:column;margin-top:clamp(14px,2.5vh,24px);font-family:var(--serif);font-weight:900;text-transform:uppercase;font-size:clamp(3.4rem,9.4vw,7.6rem);line-height:.88;letter-spacing:-.02em}
+.stack .w{display:block;opacity:0;transform:translateY(40%) rotate(-3deg);animation:word .9s var(--ease) forwards}
+.stack .w1{color:var(--prune);animation-delay:.15s}
+.stack .w2{color:var(--corail);animation-delay:.3s;margin-left:.4em}
+.stack .w3{color:var(--menthe-deep);animation-delay:.45s}
+.stack .w3::after{content:"";display:inline-block;width:.42em;height:.42em;margin-left:.12em;vertical-align:.08em;background:var(--rose);-webkit-mask:var(--paw) center/contain no-repeat;mask:var(--paw) center/contain no-repeat;animation:beat 1.6s var(--ease) 1.4s infinite}
+@keyframes word{to{opacity:1;transform:none}}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}}
+:root{--paw:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cellipse cx='20' cy='27' rx='9' ry='7.5'/%3E%3Cellipse cx='9' cy='16' rx='3.6' ry='4.6'/%3E%3Cellipse cx='16' cy='10' rx='3.6' ry='4.8'/%3E%3Cellipse cx='24' cy='10' rx='3.6' ry='4.8'/%3E%3Cellipse cx='31' cy='16' rx='3.6' ry='4.6'/%3E%3C/svg%3E")}
+.hero .lead b{color:var(--prune)}
+.hero{padding-top:calc(110px + env(safe-area-inset-top,0px));padding-bottom:clamp(50px,9vh,100px)}
+.hero::before{content:"";position:absolute;z-index:-1;right:-8vw;top:8vh;width:46vw;height:46vw;max-width:640px;max-height:640px;border-radius:50%;background:var(--menthe-pale)}
+.hero::after{content:"";position:absolute;z-index:-1;left:-10vw;bottom:-6vh;width:30vw;height:30vw;border-radius:50%;background:var(--rose-pale)}
+.hero{isolation:isolate}
+.note-pile{display:flex;align-items:center;gap:6px;justify-content:center;margin-top:18px;transform:rotate(-4deg)}
+.note-pile svg{width:46px;height:32px;transform:scaleX(-1) rotate(-20deg)}
+.pile-btn{aspect-ratio:4/5.5}
+
+.facts{padding-block:clamp(60px,9vh,100px)}
+.facts-in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+@media (max-width:860px){.facts-in{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fact{border-top:4px solid var(--c);padding-top:16px}
+.fact b{display:block;font-family:var(--serif);font-weight:900;font-size:clamp(4rem,10vw,7rem);line-height:.85;color:var(--c)}
+.fact span{display:block;margin-top:10px;font-weight:700;max-width:22ch}
+.note-q{transform:rotate(-3deg);margin-top:28px}
+.note-o{transform:rotate(-2deg);margin-top:10px;color:var(--prune)}
+
+/* transition entre les 2 pages */
+.wipe{position:fixed;inset:0;z-index:100;background:var(--prune);display:grid;place-items:center;pointer-events:none;transform:translateY(0);animation:wipeOut .7s var(--ease) .15s forwards}
+.wipe img{width:min(60vw,360px);background:#fff;border-radius:20px;padding:14px 20px;transform:scale(1);animation:wipeLogo .5s var(--ease) forwards}
+@keyframes wipeOut{to{transform:translateY(-100%)}}
+@keyframes wipeLogo{from{transform:scale(.9);opacity:.6}to{transform:scale(1);opacity:1}}
+.wipe.in{animation:wipeIn .45s var(--ease) forwards;transform:translateY(100%)}
+@keyframes wipeIn{to{transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){.wipe{display:none}.stack .w{animation:none;opacity:1;transform:none}.stack .w3::after{animation:none}}
+.hero h1.stack{font-family:var(--serif);font-weight:900;text-transform:uppercase;font-size:clamp(3.2rem,8.6vw,7rem);line-height:.88;letter-spacing:-.02em;max-width:none;margin-top:clamp(14px,2.5vh,24px)}
+.note-pile{position:relative;z-index:6;margin-top:34px}
+.hero h1.stack{font-size:clamp(3rem,min(10.5vw,6.6vw + 1rem),5.6rem)}
+@media (max-width:860px){.hero h1.stack{font-size:clamp(2.6rem,12.5vw,5.6rem)}}

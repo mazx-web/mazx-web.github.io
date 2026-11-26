@@ -11,11 +11,12 @@
 <link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700..900&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700..900&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Caveat:wght@600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<div class="wipe" aria-hidden="true"><img src="img/logo.webp" alt="" width="1100" height="496"></div>
 <header class="nav" id="nav">
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="4 Pattes à Dom', accueil"><img src="img/logo.webp" alt="4 Pattes à Dom' petsitter" width="1100" height="496"></a>
@@ -30,11 +31,11 @@
 <main>
   <section class="hero">
     <div class="wrap">
-      <div>
-        <img class="logo-big" src="img/logo.webp" alt="4 Pattes à Dom' petsitter : un chien, un lapin, un chat et un cobaye dessinés" width="1100" height="496">
-        <h1 class="rise d1">Vos animaux gardés et promenés <b>comme les miens</b>, au Fuilet et autour.</h1>
-        <p class="lead rise d2">Chiens, chats et NAC. Je m'appelle Isabelle, j'ai quatre chiens à la maison et je suis famille d'accueil pour une association de protection animale. Les animaux, c'est ma vie, pas un à-côté.</p>
-        <div class="cta rise d3">
+      <div class="h-txt">
+        <img class="logo-mini rise" src="img/logo.webp" alt="4 Pattes à Dom' petsitter" width="1100" height="496">
+        <h1 class="stack"><span class="w w1">Gardés.</span><span class="w w2">Promenés.</span><span class="w w3">Aimés.</span></h1>
+        <p class="lead rise d3">Chiens, chats et NAC, au Fuilet et autour. Je m'appelle Isabelle : j'ai quatre chiens à la maison et je suis famille d'accueil pour une association de protection animale. Les vôtres seront traités <b>comme les miens</b>.</p>
+        <div class="cta rise d4">
           <a class="btn main" href="services.html#garde">Organiser une garde</a>
           <a class="btn soft" href="#methode">Ma façon de faire</a>
         </div>
@@ -47,7 +48,7 @@
           <figure class="ph" data-i="2"><span class="tape" aria-hidden="true"></span><img src="img/balade.webp" alt="Isabelle en promenade avec un chien noir en laisse" width="900" height="1600" style="object-position:50% 55%"><figcaption>En route pour la balade</figcaption></figure>
         </button>
         <span class="sticker" aria-hidden="true">Chiens<br>chats<br>&amp; NAC</span>
-        <p class="pile-hint" aria-hidden="true">Touchez la photo ↻</p>
+        <p class="hand note-pile" aria-hidden="true"><svg viewBox="0 0 60 40"><path d="M4 32 C 18 30, 34 22, 46 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M38 8 L 47 7 L 46 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Touchez, il y en a d'autres !</p>
       </div>
     </div>
   </section>
@@ -57,6 +58,15 @@
     <span>Garde<b>✱</b>Promenades<b>✱</b>Chiens<b>✱</b>Chats<b>✱</b>NAC<b>✱</b>Le Fuilet<b>✱</b></span>
   </div></div>
 
+  <section class="facts" aria-label="En bref">
+    <div class="wrap facts-in">
+      <div class="fact rv" style="--c:var(--prune-2)"><b>4</b><span>chiens à la maison</span></div>
+      <div class="fact rv" style="--c:var(--corail)"><b>3</b><span>familles d'animaux : chiens, chats, NAC</span></div>
+      <div class="fact rv" style="--c:var(--menthe-deep)"><b>1</b><span>association de protection animale, comme famille d'accueil</span></div>
+      <div class="fact rv" style="--c:var(--rose)"><b>0</b><span>animal forcé. Jamais.</span></div>
+    </div>
+  </section>
+
   <section class="sec" id="methode">
     <div class="wrap two">
       <div class="prose rv">
@@ -64,6 +74,7 @@
         <h2 style="margin-top:12px">Il vient <span class="m">quand il est prêt.</span></h2>
         <p class="big">En 2023, j'ai accueilli un petit chien très craintif. Il n'est jamais reparti.</p>
         <p>Avec lui, j'ai appris la patience : un animal qui a peur ne se rassure pas parce qu'on l'attrape. Il se rassure quand on le laisse venir. C'est devenu ma règle avec tous ceux que je garde.</p>
+        <p class="hand note-q" aria-hidden="true">sa règle d'or ↓</p>
         <p class="quote">« Je ne force pas l'animal, c'est lui qui vient quand il sent qu'il peut avoir confiance. »</p>
       </div>
       <div class="rv">

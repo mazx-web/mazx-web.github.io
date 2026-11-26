@@ -9,6 +9,24 @@
   function onScroll(){ nav.classList.toggle("solid", window.scrollY > 20); }
   window.addEventListener("scroll", onScroll, {passive:true}); onScroll();
 
+
+  /* transition entre les pages */
+  var wipe = document.querySelector(".wipe");
+  if (wipe && !reduce){
+    document.addEventListener("click", function(e){
+      var a = e.target.closest("a[href]"); if (!a) return;
+      var h = a.getAttribute("href");
+      if (!/^(index|services)\.html/.test(h) || e.metaKey || e.ctrlKey) return;
+      var samePage = h.split("#")[0] === (location.pathname.split("/").pop() || "index.html");
+      if (samePage) return;
+      e.preventDefault();
+      wipe.classList.remove("in"); void wipe.offsetWidth; wipe.style.animation = "none"; wipe.style.transform = "translateY(100%)"; void wipe.offsetWidth;
+      wipe.style.animation = ""; wipe.classList.add("in");
+      setTimeout(function(){ location.href = h; }, 430);
+    });
+    window.addEventListener("pageshow", function(ev){ if (ev.persisted){ wipe.classList.remove("in"); wipe.style.transform = "translateY(-100%)"; wipe.style.animation = "none"; } });
+  } else if (wipe) wipe.remove();
+
   /* apparitions */
   var rvs = document.querySelectorAll(".rv");
   if ("IntersectionObserver" in window){
