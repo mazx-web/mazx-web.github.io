@@ -13,7 +13,7 @@
 </head>
 <body>
 
-<header class="nav" id="nav">
+<header class="nav on-dark" id="nav">
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="4 Pattes à Dom', accueil"><img src="img/logo.webp" alt="4 Pattes à Dom' petsitter" width="1100" height="496"></a>
     <ul>
@@ -25,35 +25,67 @@
 </header>
 
 <main>
-  <section class="sec" style="padding-top:calc(130px + env(safe-area-inset-top,0px))">
-    <div class="wrap">
-      <span class="tag rise">Services</span>
-      <h2 class="rise d1" style="margin-top:12px;font-size:clamp(2.8rem,8vw,6rem)">Ce que je fais <span class="r">pour eux.</span></h2>
-      <div class="svc">
-        <article class="rv" style="--c:var(--prune-2)">
-          <figure class="shot"><img src="img/chien-noir.webp" alt="Un chien noir et gris couché, détendu, au soleil" loading="lazy" width="900" height="1200" style="object-position:50% 40%"></figure>
-          <div class="n">01</div>
-          <h3>Garde</h3>
-          <p>Vous partez, je prends le relais : repas, eau fraîche, attention et compagnie. Pour les chiens, les chats et les NAC.</p>
-        </article>
-        <article class="rv" style="--c:var(--corail)">
-          <figure class="shot"><img src="img/balade.webp" alt="Isabelle en promenade avec un chien noir en laisse" loading="lazy" width="900" height="1600" style="object-position:50% 50%"></figure>
-          <div class="n">02</div>
-          <h3>Promenades</h3>
-          <p>Une vraie sortie pour se dépenser et renifler partout, à son rythme, même quand vos journées sont trop remplies.</p>
-        </article>
-        <article class="rv" style="--c:var(--menthe-deep)">
-          <figure class="shot"><img src="img/tapis.webp" alt="Un chien occupé avec un tapis de léchage garni" loading="lazy" width="900" height="768"></figure>
-          <div class="n">03</div>
-          <h3>Garderie</h3>
-          <p>Votre chien passe la journée en bonne compagnie au lieu de vous attendre seul à la maison.</p>
-        </article>
+  <section class="s-hero">
+    <div class="wrap s-hero-in">
+      <div>
+        <span class="tag rise" style="color:var(--menthe)">Services · Le Fuilet</span>
+        <h1 class="rise d1">Ce que je fais <span>pour eux.</span></h1>
+        <p class="rise d2">Garde, promenades, garderie : pour les chiens, les chats et les NAC. Avec du temps, de la patience et beaucoup d'affection.</p>
+        <div class="cta rise d3">
+          <a class="btn soft" href="#garde">Composer ma demande</a>
+          <a class="btn line" href="tel:+33665552691">06 65 55 26 91</a>
+        </div>
       </div>
-      <p class="rv" style="margin-top:22px;font-weight:700">Tarifs sur demande, selon l'animal, la durée et le service. Un appel ou un message, et je vous réponds.</p>
+      <div class="s-hero-pics rise d2" aria-hidden="true">
+        <figure class="p1"><img src="img/chien-blond.webp" alt="" width="900" height="1200"></figure>
+        <figure class="p2"><img src="img/chien-noir.webp" alt="" width="900" height="1200"></figure>
+        <span class="stamp">Tarifs<br>sur demande</span>
+      </div>
     </div>
   </section>
 
-  <section class="sec pink" id="garde">
+  <div class="ribbon alt" aria-hidden="true"><div class="track">
+    <span>Garde<b>✱</b>Promenades<b>✱</b>Garderie<b>✱</b>Chiens<b>✱</b>Chats<b>✱</b>NAC<b>✱</b></span>
+    <span>Garde<b>✱</b>Promenades<b>✱</b>Garderie<b>✱</b>Chiens<b>✱</b>Chats<b>✱</b>NAC<b>✱</b></span>
+  </div></div>
+
+  <section class="rows">
+    <article class="row" style="--bg:var(--rose-pale);--c:var(--prune-2)">
+      <div class="wrap row-in">
+        <figure class="row-pic rv"><img src="img/chien-noir.webp" alt="Un chien noir et gris couché, détendu, au soleil" loading="lazy" width="900" height="1200" style="object-position:50% 35%"></figure>
+        <div class="row-txt rv">
+          <span class="big-n">01</span>
+          <h2>Garde</h2>
+          <p>Vous partez, je prends le relais. Repas, eau fraîche, attention et compagnie : votre animal garde ses habitudes, et vous partez l'esprit tranquille.</p>
+          <ul><li>Chiens, chats et NAC</li><li>Week-ends, vacances, imprévus</li><li>Jamais forcé, toujours respecté</li></ul>
+        </div>
+      </div>
+    </article>
+    <article class="row flip" style="--bg:var(--prune);--c:var(--menthe);--fg:#fff">
+      <div class="wrap row-in">
+        <figure class="row-pic rv"><img src="img/balade.webp" alt="Isabelle en promenade avec un chien noir en laisse" loading="lazy" width="900" height="1600" style="object-position:50% 50%"></figure>
+        <div class="row-txt rv">
+          <span class="big-n">02</span>
+          <h2>Promenades</h2>
+          <p>Une vraie sortie pour se dépenser, renifler partout et revenir fatigué, à son rythme, même quand vos journées sont trop remplies.</p>
+          <ul><li>À son rythme, pas au vôtre</li><li>En laisse, en sécurité</li><li>Il rentre content (et crevé)</li></ul>
+        </div>
+      </div>
+    </article>
+    <article class="row" style="--bg:var(--menthe);--c:var(--prune)">
+      <div class="wrap row-in">
+        <figure class="row-pic rv"><img src="img/tapis.webp" alt="Un chien occupé avec un tapis de léchage garni" loading="lazy" width="900" height="768"></figure>
+        <div class="row-txt rv">
+          <span class="big-n">03</span>
+          <h2>Garderie</h2>
+          <p>Votre chien passe la journée en bonne compagnie au lieu de vous attendre seul à la maison. Avec de quoi s'occuper pour ne pas s'ennuyer.</p>
+          <ul><li>Pour les chiens</li><li>Des occupations pour ne pas s'ennuyer</li><li>Une journée en bonne compagnie</li></ul>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="sec order" id="garde">
     <div class="wrap">
       <div class="rv">
         <span class="tag">Organiser une garde</span>
@@ -80,7 +112,8 @@
             </div>
           </div>
         </div>
-        <aside class="ticket" aria-live="polite">
+        <aside class="ticket" aria-live="polite" id="ticket">
+          <span class="stamp-ok" aria-hidden="true">Prêt !</span>
           <span class="tag">Votre demande</span>
           <h3>Récap</h3>
           <ul class="lines">

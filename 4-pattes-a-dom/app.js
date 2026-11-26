@@ -159,6 +159,7 @@
       var an = counts.map(function(c, i){ return c ? c + " " + AN[i][1].replace("(s)", c > 1 ? "s" : "") : null; }).filter(Boolean).join(", ");
       var sv = SV.filter(function(s){ return chosen[s]; }).join(", ");
       var dt = from.value ? (to.value && to.value !== from.value ? "du " + fd(from.value) + " au " + fd(to.value) : "le " + fd(from.value)) : "";
+      var tk = $("ticket"); if (tk) tk.classList.toggle("ready", !!(an && sv && dt));
       $("tAnimals").textContent = an || "À choisir"; $("tService").textContent = sv || "À choisir"; $("tDates").textContent = dt || "À choisir";
       var txt = "Bonjour Isabelle, " + (name.value.trim() ? "c'est " + name.value.trim() + ". " : "") +
         "Je souhaiterais " + (sv ? SV.filter(function(s){ return chosen[s]; }).map(function(s){ return SVP[s]; }).join(" et ") : "faire garder mes animaux") + (an ? " pour " + an : "") + (dt ? ", " + dt : "") + ". " +
