@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lu'cils Extensions · Institut de beauté à Dagneux</title>
+<meta name="description" content="Extensions de cils, rehaussement, browlift, maquillage semi-permanent, Hydrafacial, onglerie et strass dentaire à Dagneux. 1003 Rue de Genève.">
+<meta name="theme-color" content="#1d1411">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* design-decisions
+   Instrument Serif (display, italique) : le geste fin d'une pose cil à cil.
+   Hanken Grotesk (texte) : net, lisible sur mobile.
+   Couleurs : espresso = le cadre, crème = la peau / le papier, argile rosée = l'action (réserver, choisir). */
+:root{
+  --ink:#1d1411;--ink-2:#3a2a24;--paper:#f7f0ea;--paper-2:#efe4da;--line:#e0d2c6;
+  --clay:#c0604f;--clay-2:#e39a8b;--muted:#7b6a62;
+  --r:18px;--ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+html{overflow-x:clip;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 "Hanken Grotesk",system-ui,sans-serif}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 24px;border-radius:999px;font:600 .95rem "Hanken Grotesk",system-ui,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .25s var(--ease),background .25s,color .25s}
+.btn:active{transform:scale(.97)}
+.btn.clay{background:var(--clay);color:#fff}
+.btn.clay:hover{background:#a94f40}
+.btn.ghost{border-color:currentColor;background:transparent}
+.eyebrow{font:600 .72rem/1 "Hanken Grotesk",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--clay)}
+
+/* NAV */
+.nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,box-shadow .3s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{font-family:"Instrument Serif";font-size:1.55rem;color:var(--paper);text-decoration:none;transition:color .3s}
+.brand i{color:var(--clay-2)}
+.nav a.btn{height:42px;padding:0 18px;font-size:.85rem}
+.nav.solid{background:rgba(247,240,234,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.nav.solid .brand{color:var(--ink)}
+
+/* HERO */
+.hero{background:var(--ink);color:var(--paper);padding:130px 0 0;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:900px;height:900px;right:-300px;top:-380px;border-radius:50%;background:radial-gradient(closest-side,rgba(192,96,79,.42),transparent);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end;position:relative}
+.hero h1{font-family:"Instrument Serif";font-weight:400;font-size:clamp(3.6rem,11vw,8.4rem);line-height:.88;margin:18px 0 22px;letter-spacing:-.02em}
+.hero h1 i{color:var(--clay-2)}
+.hero p.lead{font-size:1.12rem;max-width:30ch;color:#d9cbc2;margin:0 0 28px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.rating{display:inline-flex;align-items:center;gap:12px;padding:10px 16px 10px 12px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);font-size:.88rem;color:#e8dcd4}
+.rating b{font-family:"Instrument Serif";font-size:1.6rem;font-weight:400;color:#fff;line-height:1}
+.stars{color:var(--clay-2);letter-spacing:2px}
+.hero-eye{position:relative;padding-bottom:40px}
+.hero-eye svg{width:100%;height:auto;overflow:visible}
+.hero-eye .lid{transform-origin:50% 50%;animation:blink 6s infinite}
+@keyframes blink{0%,46%,54%,100%{transform:scaleY(1)}50%{transform:scaleY(.08)}}
+.hero-note{position:absolute;right:0;bottom:46px;font-family:"Instrument Serif";font-style:italic;font-size:1.15rem;color:#cdb9ad;max-width:16ch;text-align:right}
+.ribbon{border-top:1px solid rgba(255,255,255,.1);padding:18px 0;white-space:nowrap;overflow:hidden;color:#cdb9ad;font-family:"Instrument Serif";font-size:1.35rem}
+.ribbon .track{display:inline-flex;gap:36px;animation:slide 38s linear infinite;padding-left:36px}
+.ribbon span:nth-child(even){color:var(--clay-2)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* SECTIONS */
+section.sec{padding:110px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px;flex-wrap:wrap}
+.sec-head h2{font-family:"Instrument Serif";font-weight:400;font-size:clamp(2.4rem,6vw,4.2rem);line-height:.95;margin:12px 0 0;max-width:14ch;letter-spacing:-.01em}
+.sec-head h2 i{color:var(--clay)}
+.sec-head p{max-width:38ch;color:var(--muted);margin:0}
+
+/* STUDIO */
+.studio{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:stretch}
+.stage{background:#fff;border-radius:28px;border:1px solid var(--line);padding:28px 24px 18px;position:relative;overflow:hidden}
+.stage svg{width:100%;height:auto;overflow:visible}
+.stage .lash{fill:none;stroke:var(--ink);stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .55s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.styles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.style{border:1px solid var(--line);background:var(--paper);border-radius:14px;padding:12px 10px;text-align:left;cursor:pointer;font:600 .86rem "Hanken Grotesk",system-ui,sans-serif;color:var(--ink);transition:background .25s,border-color .25s,transform .2s var(--ease)}
+.style small{display:block;font-weight:400;color:var(--muted);font-size:.76rem;margin-top:2px}
+.style:active{transform:scale(.97)}
+.style[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.style[aria-pressed=true] small{color:#cdb9ad}
+.card{background:var(--ink);color:var(--paper);border-radius:28px;padding:34px 30px;display:flex;flex-direction:column}
+.card .eyebrow{color:var(--clay-2)}
+.card h3{font-family:"Instrument Serif";font-weight:400;font-size:2.6rem;line-height:1;margin:14px 0 12px}
+.card p{color:#d9cbc2;margin:0 0 24px;min-height:4.6em}
+.facts{display:flex;gap:28px;border-top:1px solid rgba(255,255,255,.12);padding-top:20px;margin-top:auto}
+.facts div{font-size:.8rem;color:#b9a69b;text-transform:uppercase;letter-spacing:.12em}
+.facts b{display:block;font-family:"Instrument Serif";font-weight:400;font-size:2.2rem;color:#fff;letter-spacing:0;text-transform:none;line-height:1.1}
+.card .btn{margin-top:24px;width:100%}
+.card .tiny{font-size:.82rem;color:#b9a69b;margin:14px 0 0;min-height:0}
+
+/* MENU */
+.menu{background:var(--paper-2)}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:4px;background:var(--paper);border:1px solid var(--line);border-radius:999px;width:max-content;max-width:100%;position:relative;margin-bottom:34px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{position:relative;z-index:1;flex-shrink:0;border:0;background:none;padding:12px 20px;border-radius:999px;font:600 .9rem "Hanken Grotesk",system-ui,sans-serif;color:var(--muted);cursor:pointer;transition:color .3s}
+.tab[aria-selected=true]{color:var(--paper)}
+.pill{position:absolute;top:4px;bottom:4px;left:0;border-radius:999px;background:var(--ink);transition:transform .45s var(--ease),width .45s var(--ease)}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.item{display:flex;align-items:baseline;gap:14px;padding:18px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(8px);animation:in .5s var(--ease) forwards}
+@keyframes in{to{opacity:1;transform:none}}
+.item .n{font-weight:600}
+.item .d{color:var(--muted);font-size:.85rem;white-space:nowrap}
+.item .dots{flex:1;border-bottom:1px dotted #c9b6a8;transform:translateY(-4px)}
+.item .p{font-family:"Instrument Serif";font-size:1.5rem;white-space:nowrap}
+.panel-note{margin-top:24px;color:var(--muted);font-size:.9rem}
+
+/* GOOD TO KNOW */
+.know{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile{border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;background:#fff}
+.tile .big{font-family:"Instrument Serif";font-size:3.4rem;line-height:1;color:var(--clay)}
+.tile h3{margin:10px 0 6px;font-size:1.05rem}
+.tile p{margin:0;color:var(--muted);font-size:.95rem}
+.weeks{display:flex;gap:6px;margin:16px 0 4px}
+.weeks i{flex:1;height:8px;border-radius:4px;background:var(--paper-2)}
+.weeks i.on{background:var(--clay)}
+
+/* TEAM + REVIEWS */
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:70px}
+.member{border-radius:var(--r);background:var(--ink);color:var(--paper);aspect-ratio:3/4;padding:22px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.member:after{content:"";position:absolute;inset:auto -40% -40% auto;width:90%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(227,154,139,.35),transparent)}
+.member .ini{font-family:"Instrument Serif";font-size:5rem;line-height:.8;color:var(--clay-2)}
+.member b{font-family:"Instrument Serif";font-weight:400;font-size:1.9rem;position:relative;z-index:1}
+.member span{display:block;font-size:.8rem;color:#b9a69b;position:relative;z-index:1}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+blockquote{margin:0;padding:28px 24px;border-radius:var(--r);background:#fff;border:1px solid var(--line);font-family:"Instrument Serif";font-size:1.45rem;line-height:1.25}
+blockquote cite{display:block;margin-top:16px;font:500 .8rem "Hanken Grotesk",system-ui,sans-serif;color:var(--muted);font-style:normal}
+
+/* CONTACT */
+.contact{background:var(--ink);color:var(--paper);padding:110px 0 40px;position:relative;overflow:hidden}
+.contact h2{font-family:"Instrument Serif";font-weight:400;font-size:clamp(3rem,9vw,6.6rem);line-height:.9;margin:14px 0 30px}
+.contact h2 i{color:var(--clay-2)}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
+.c-info{display:grid;gap:22px}
+.c-info div{border-top:1px solid rgba(255,255,255,.12);padding-top:14px}
+.c-info small{display:block;color:#b9a69b;text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;margin-bottom:4px}
+.c-info a,.c-info span{font-size:1.15rem;text-decoration:none}
+.c-actions{display:flex;flex-wrap:wrap;gap:12px}
+.foot{margin-top:90px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#8c7a71;font-size:.8rem;border-top:1px solid rgba(255,255,255,.08);padding-top:22px}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.on{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .hero-grid,.studio,.c-grid{grid-template-columns:1fr}
+  .hero-eye{order:-1;padding-bottom:0;margin:-10px 0 10px}
+  .hero-note{display:none}
+  .list{grid-template-columns:1fr}
+  .know,.quotes{grid-template-columns:1fr}
+  .team{grid-template-columns:1fr 1fr}
+  section.sec{padding:80px 0}
+}
+@media (max-width:520px){
+  .styles{grid-template-columns:1fr 1fr}
+  .hero .ctas .btn{flex:1}
+  .card{padding:28px 22px}
+  .item .d{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .stage .lash{stroke-dashoffset:0}.item{opacity:1;transform:none}.rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="brand">Lu'<i>cils</i></a>
+    <a class="btn clay" href="https://www.planity.com/lucils-extensions-01120-dagneux" target="_blank" rel="noopener">Réserver</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Institut de beauté · Dagneux</span>
+      <h1>Lu'<i>cils</i><br>Extensions</h1>
+      <p class="lead">Cils, regard, visage et ongles. Quatre passionnées, une seule adresse : 1003 Rue de Genève.</p>
+      <div class="ctas">
+        <a class="btn clay" href="https://www.planity.com/lucils-extensions-01120-dagneux" target="_blank" rel="noopener">Prendre rendez-vous</a>
+        <a class="btn ghost" href="tel:+33634637651">06 34 63 76 51</a>
+      </div>
+      <span class="rating"><b>4,9</b><span><span class="stars">★★★★★</span><br>476 avis clientes sur Planity</span></span>
+    </div>
+    <div class="hero-eye" aria-hidden="true">
+      <svg viewBox="0 0 400 220">
+        <g class="lid">
+          <path d="M40 120 Q200 10 360 120 Q200 205 40 120Z" fill="#2b1e1a" stroke="#e3d4ca" stroke-width="2"/>
+          <circle cx="200" cy="116" r="44" fill="#6b4a3c"/><circle cx="200" cy="116" r="19" fill="#120c0a"/><circle cx="214" cy="102" r="7" fill="#f7f0ea"/>
+          <path d="M40 120 Q200 10 360 120" fill="none" stroke="#f7f0ea" stroke-width="3"/>
+          <g id="heroLashes" stroke="#f7f0ea" fill="none" stroke-linecap="round"></g>
+        </g>
+      </svg>
+      <p class="hero-note">allongée sur un matelas à mémoire de forme</p>
+    </div>
+  </div>
+  <div class="ribbon" aria-hidden="true"><div class="track" id="ribbon"></div></div>
+</section>
+
+<section class="sec" id="studio">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">Extensions de cils</span><h2>Choisissez <i>votre</i> regard.</h2></div>
+      <p>Touchez un style : les cils se posent sous vos yeux. Durée et prix sont ceux de l'institut.</p>
+    </div>
+    <div class="studio rv">
+      <div class="stage">
+        <svg viewBox="0 0 400 230" id="eye" role="img" aria-label="Aperçu du style de cils">
+          <path d="M50 140 Q200 40 350 140 Q200 222 50 140Z" fill="#f7f0ea" stroke="#1d1411" stroke-width="2.5"/>
+          <circle cx="200" cy="138" r="42" fill="#7a5545"/><circle cx="200" cy="138" r="18" fill="#1d1411"/><circle cx="213" cy="125" r="6.5" fill="#fff"/>
+          <path d="M50 140 Q200 40 350 140" fill="none" stroke="#1d1411" stroke-width="4"/>
+          <g id="lashes"></g>
+        </svg>
+        <div class="styles" role="group" aria-label="Styles de cils">
+          <button class="style" data-s="classique" aria-pressed="true">Classique<small>50 €</small></button>
+          <button class="style" data-s="bresilienne" aria-pressed="false">Brésilienne<small>65 €</small></button>
+          <button class="style" data-s="russe" aria-pressed="false">Volume russe<small>80 €</small></button>
+          <button class="style" data-s="kimk" aria-pressed="false">Kim K / Fox<small>90 €</small></button>
+        </div>
+      </div>
+      <div class="card" aria-live="polite">
+        <span class="eyebrow">Votre pose</span>
+        <h3 id="sName">Classique</h3>
+        <p id="sDesc"></p>
+        <div class="facts"><div>Durée<b id="sTime">1h30</b></div><div>Prix<b id="sPrice">50 €</b></div></div>
+        <a class="btn clay" href="https://www.planity.com/lucils-extensions-01120-dagneux" target="_blank" rel="noopener" id="sBook">Réserver ce style</a>
+        <p class="tiny" id="sTip"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec menu" id="carte">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">La carte</span><h2>Bien plus que <i>des cils.</i></h2></div>
+      <p>Une sélection des prestations. La liste complète et les disponibilités sont sur la page de réservation.</p>
+    </div>
+    <div class="tabs rv" role="tablist" id="tabs"><span class="pill" id="pill"></span></div>
+    <div class="list" id="list" role="tabpanel"></div>
+    <p class="panel-note" id="note"></p>
+  </div>
+</section>
+
+<section class="sec" id="infos">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">Bon à savoir</span><h2>Avant <i>votre</i> rendez-vous.</h2></div>
+    </div>
+    <div class="know">
+      <div class="tile rv">
+        <div class="big">3 sem.</div>
+        <div class="weeks" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+        <h3>Remplissage</h3>
+        <p>Le remplissage se fait au maximum 3 semaines après la pose. Au-delà, c'est une pose complète.</p>
+      </div>
+      <div class="tile rv">
+        <div class="big">4×</div>
+        <h3>Paiement en plusieurs fois</h3>
+        <p>Possible sur une sélection de prestations. Prévenez simplement l'institut en amont.</p>
+      </div>
+      <div class="tile rv">
+        <div class="big">24h/24</div>
+        <h3>Réservation en ligne</h3>
+        <p>Choisissez votre prestation et votre créneau à n'importe quelle heure, confirmation immédiate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="equipe" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">L'équipe</span><h2>Quatre <i>mains</i> sûres. Enfin, huit.</h2></div>
+      <p>Une équipe de quatre collaboratrices, dont Léonie et Margaux à l'onglerie.</p>
+    </div>
+    <div class="team">
+      <div class="member rv"><span class="ini">C</span><div><b>Chloé</b><span>Lu'cils Extensions</span></div></div>
+      <div class="member rv"><span class="ini">L</span><div><b>Lucille</b><span>Lu'cils Extensions</span></div></div>
+      <div class="member rv"><span class="ini">L</span><div><b>Léonie</b><span>Onglerie mains &amp; pieds</span></div></div>
+      <div class="member rv"><span class="ini">M</span><div><b>Margaux</b><span>Onglerie</span></div></div>
+    </div>
+    <div class="quotes">
+      <blockquote class="rv">« Prestation de grande qualité en un temps record. Bravo »<cite>Avis Planity · novembre 2026</cite></blockquote>
+      <blockquote class="rv">« Accueil et locaux au top ! Prestation rapide et de qualité !! »<cite>Avis Planity · novembre 2026</cite></blockquote>
+      <blockquote class="rv">« C'était parfait, la pose d'extension de cils est magnifique »<cite>Avis Planity · novembre 2026</cite></blockquote>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--clay-2)">Venir à l'institut</span>
+    <h2>On s'occupe <i>de vous ?</i></h2>
+    <div class="c-grid">
+      <div class="c-info">
+        <div><small>Adresse</small><a href="https://www.google.com/maps/search/?api=1&query=Lu%27cils+Extensions+1003+Rue+de+Gen%C3%A8ve+01120+Dagneux" target="_blank" rel="noopener">1003 Rue de Genève, 01120 Dagneux</a></div>
+        <div><small>Téléphone</small><a href="tel:+33634637651">06 34 63 76 51</a></div>
+        <div><small>Rendez-vous</small><span>En ligne 24h/24 ou par téléphone</span></div>
+      </div>
+      <div class="c-actions">
+        <a class="btn clay" href="https://www.planity.com/lucils-extensions-01120-dagneux" target="_blank" rel="noopener">Réserver en ligne</a>
+        <a class="btn ghost" href="sms:+33634637651?&body=Bonjour%2C%20je%20souhaiterais%20prendre%20rendez-vous%20chez%20Lu'cils%20Extensions.">Envoyer un SMS</a>
+      </div>
+    </div>
+    <div class="foot"><span>© Lu'cils Extensions · Dagneux</span><span>Maquette réalisée par Mazx web</span></div>
+  </div>
+</footer>
+
+<script>
+(()=>{
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('solid',scrollY>innerHeight*.7);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+
+const rib=['Extensions de cils','Rehaussement','Browlift','Microblading','Hydrafacial','Dermaplaning','Onglerie','Strass dentaire'];
+document.getElementById('ribbon').innerHTML=[...rib,...rib].map(t=>'<span>'+t+'</span>').join('');
+
+/* ---- lash generator ---- */
+const NS='http://www.w3.org/2000/svg';
+function curve(P0,C,P2,t){const u=1-t;return[u*u*P0[0]+2*u*t*C[0]+t*t*P2[0],u*u*P0[1]+2*u*t*C[1]+t*t*P2[1]]}
+function tang(P0,C,P2,t){const u=1-t;return[2*u*(C[0]-P0[0])+2*t*(P2[0]-C[0]),2*u*(C[1]-P0[1])+2*t*(P2[1]-C[1])]}
+function rot(v,a){const c=Math.cos(a),s=Math.sin(a);return[v[0]*c-v[1]*s,v[0]*s+v[1]*c]}
+function lash(g,B,dir,L,w,delay,curl){
+  const n=[dir[0],dir[1]];const E=[B[0]+n[0]*L,B[1]+n[1]*L];
+  const side=curl||0;const Cx=B[0]+n[0]*L*.55+(-n[1])*side*L*.18,Cy=B[1]+n[1]*L*.55+(n[0])*side*L*.18;
+  const p=document.createElementNS(NS,'path');
+  p.setAttribute('d',`M${B[0].toFixed(1)} ${B[1].toFixed(1)} Q${Cx.toFixed(1)} ${Cy.toFixed(1)} ${E[0].toFixed(1)} ${E[1].toFixed(1)}`);
+  p.setAttribute('pathLength','1');p.setAttribute('class','lash');p.setAttribute('stroke-width',w);
+  p.style.animationDelay=delay+'ms';g.appendChild(p);
+}
+const STY={
+  classique:{n:34,len:t=>30+10*Math.sin(Math.PI*t),fan:1,spread:0,w:1.9,name:'Classique',time:'1h30',price:'50 €',
+    desc:'Une extension posée sur chaque cil naturel. Le regard est défini, l\'effet reste naturel.',tip:'Retouche classique à 2 semaines : 1h, 35 €.'},
+  bresilienne:{n:34,len:t=>32+12*Math.sin(Math.PI*t),fan:2,spread:.16,w:1.5,name:'Pose Brésilienne',time:'1h30',price:'65 €',
+    desc:'Des extensions en forme de Y : plus de densité que le classique, tout en restant léger.',tip:'Remplissage à faire au maximum 3 semaines après la pose.'},
+  russe:{n:34,len:t=>34+14*Math.sin(Math.PI*t),fan:5,spread:.34,w:1,name:'Volume russe',time:'1h30',price:'80 €',
+    desc:'Plusieurs extensions ultra-fines en éventail sur chaque cil : un regard intense et fourni.',tip:'Remplissage à faire au maximum 3 semaines après la pose.'},
+  kimk:{n:34,len:t=>24+38*Math.pow(t,1.6)+(Math.round(t*34)%5===0?14:0),fan:3,spread:.26,w:1.1,name:'Kim K / Fox Eyes',time:'1h30',price:'90 €',
+    desc:'Des pointes marquées et un regard étiré vers l\'extérieur, pour un effet glamour ou « œil de biche ».',tip:'Remplissage à faire au maximum 3 semaines après la pose.'}
+};
+function draw(g,key,P0,C,P2,scale,quick){
+  const s=STY[key];g.innerHTML='';let k=0;
+  for(let i=0;i<s.n;i++){
+    const t=.04+.92*i/(s.n-1);const B=curve(P0,C,P2,t);const T=tang(P0,C,P2,t);const m=Math.hypot(...T);
+    let nrm=[T[1]/m,-T[0]/m];nrm=rot(nrm,(t-.5)*.55);
+    const L=s.len(t)*scale;
+    for(let f=0;f<s.fan;f++){
+      const a=s.fan>1?(f/(s.fan-1)-.5)*s.spread:0;
+      lash(g,B,rot(nrm,a),L*(s.fan>1?(.9+.1*Math.cos(a*6)):1),s.w*scale,quick?0:(RM?0:k*6+i*12),(t-.5)*1.4);k++;
+    }
+  }
+}
+const g=document.getElementById('lashes');
+const set=key=>{
+  const s=STY[key];draw(g,key,[50,140],[200,40],[350,140],1);
+  sName.textContent=s.name;sTime.textContent=s.time;sPrice.textContent=s.price;sDesc.textContent=s.desc;sTip.textContent=s.tip;
+  document.querySelectorAll('.style').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===key));
+};
+document.querySelectorAll('.style').forEach(b=>b.onclick=()=>set(b.dataset.s));
+set('classique');
+draw(document.getElementById('heroLashes'),'russe',[40,120],[200,10],[360,120],1.05,true);
+document.querySelectorAll('#heroLashes path').forEach(p=>{p.removeAttribute('class');p.setAttribute('stroke','#f7f0ea')});
+
+/* ---- menu ---- */
+const M=[
+ {t:'Cils & sourcils',i:[['Extension classique','1h30','50 €'],['Pose Brésilienne','1h30','65 €'],['Volume russe','1h30','80 €'],['Kim K / Fox Eyes','1h30','90 €'],['Retouche classique 2 semaines','1h','35 €'],['Rehaussement de cils + soin + teinture offerte','45 min','45 €'],['Browlift + restructuration + épilation + teinture offerte','1h','45 €']],note:'Remplissage maximum 3 semaines après la pose, sinon pose complète facturée.'},
+ {t:'Semi-permanent',i:[['Microblading ou shading','2h30','250 €'],['Microblading + ombrage combinés','3h','280 €'],['Retouche fixatrice sourcils','1h15','60 €'],['Épilation sourcils (avec une retouche)','15 min','10 €']],note:'Maquillage semi-permanent des sourcils et des lèvres. Paiement en 4× possible sur une sélection de prestations.'},
+ {t:'Visage',i:[['Hydrafacial Classique','1h','70 €'],['Hydrafacial Premium','1h30','85 €'],['Pack Hydrafacial 3 soins','1h30','180 €'],['Soin Dermaplaning','1h','60 €'],['Soin spécial points noirs','1h','50 €']],note:'Des soins profonds du visage, sur une table équipée d\'un matelas à mémoire de forme.'},
+ {t:'Ongles',i:[['Pose gel avec capsules','1h30','50 €'],['Pose gel avec rallongement','1h30','50 €'],['Remplissage','1h','40 €'],['Gainage ongle naturel','1h','45 €'],['Semi-permanent mains','40 min','30 €'],['Semi-permanent pieds','40 min','30 €'],['Soin Callus Peeling YUMI Feet','40 min','40 €'],['French, chrome, déco','10–15 min','5 €']],note:'Mains et pieds, avec Léonie et Margaux.'},
+ {t:'Strass dentaire',i:[['1 strass rond','15 min','20 €'],['2 strass ronds','20 min','30 €'],['3 strass ronds','20 min','35 €'],['Forme cœur','15 min','25 €'],['Forme papillon','20 min','45 €']],note:'Une petite touche qui brille, posée en quelques minutes.'}
+];
+const tabs=document.getElementById('tabs'),pill=document.getElementById('pill'),list=document.getElementById('list'),note=document.getElementById('note');
+M.forEach((c,i)=>{const b=document.createElement('button');b.className='tab';b.role='tab';b.textContent=c.t;b.onclick=()=>show(i);tabs.appendChild(b)});
+let cur=0;
+function place(){const b=tabs.querySelectorAll('.tab')[cur];pill.style.width=b.offsetWidth+'px';pill.style.transform=`translateX(${b.offsetLeft}px)`}
+function show(i){
+  cur=i;const bs=[...tabs.querySelectorAll('.tab')];bs.forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+  const b=bs[i];place();
+  if(tabs.scrollWidth>tabs.clientWidth)tabs.scrollTo({left:b.offsetLeft-20,behavior:RM?'auto':'smooth'});
+  list.innerHTML=M[i].i.map((r,k)=>`<div class="item" style="animation-delay:${k*45}ms"><span class="n">${r[0]}</span><span class="d">${r[1]}</span><span class="dots"></span><span class="p">${r[2]}</span></div>`).join('');
+  note.textContent=M[i].note;
+}
+show(0);addEventListener('resize',place);document.fonts&&document.fonts.ready.then(place);
+})();
+</script>
+</body>
+</html>
