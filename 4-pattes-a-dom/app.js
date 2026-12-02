@@ -183,7 +183,7 @@
         "Je souhaiterais " + (sv ? SV.filter(function(s){ return chosen[s]; }).map(function(s){ return SVP[s]; }).join(" et ") : "faire garder mes animaux") + (an ? " pour " + an : "") + (dt ? ", " + dt : "") + ". " +
         (note.value.trim() ? note.value.trim() + " " : "") + "Êtes-vous disponible ? Merci !";
       $("sendSms").href = "sms:+33665552691?&body=" + encodeURIComponent(txt);
-      $("sendMail").href = "mailto:tornade49@sfr.fr?subject=" + encodeURIComponent("Demande de garde" + (dt ? " " + dt : "")) + "&body=" + encodeURIComponent(txt);
+      $("sendMail").href = "mailto:4pattesadom@gmail.com?subject=" + encodeURIComponent("Demande de garde" + (dt ? " " + dt : "")) + "&body=" + encodeURIComponent(txt);
     }
     upd();
   }
