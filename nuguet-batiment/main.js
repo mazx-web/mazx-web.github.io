@@ -155,8 +155,8 @@
     form.addEventListener("submit",function(e){
       e.preventDefault();
       var d=new FormData(form), msg=form.querySelector(".form-msg");
-      if(!d.get("nom")||!d.get("tel")||!d.get("projet")){msg.textContent="Indiquez votre nom, votre téléphone et votre projet pour envoyer la demande.";return;}
-      var corps="Nom : "+d.get("nom")+"\nTéléphone : "+d.get("tel")+"\nCommune : "+(d.get("commune")||"")+"\nType de travaux : "+d.get("type")+"\n\n"+d.get("projet");
+      if(!d.get("prenom")||!d.get("nom")||!d.get("tel")||!d.get("projet")){msg.textContent="Indiquez votre prénom, votre nom, votre téléphone et votre projet pour envoyer la demande.";return;}
+      var corps="Prénom : "+d.get("prenom")+"\nNom : "+d.get("nom")+"\nTéléphone : "+d.get("tel")+"\nAdresse : "+(d.get("rue")||"")+"\nCommune : "+(d.get("commune")||"")+"\nType de travaux : "+d.get("type")+"\n\n"+d.get("projet");
       window.location.href="mailto:nuguet.bat@hotmail.com?subject="+encodeURIComponent("Demande de devis – "+d.get("type"))+"&body="+encodeURIComponent(corps);
       msg.textContent="Votre messagerie s'ouvre avec la demande prête à envoyer.";
     });
