@@ -344,10 +344,17 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--or);back
 
 /* retours P. Nuguet */
 .marque.logo{background:#fff;padding:6px 12px;border-radius:4px;display:block;line-height:0}
-.marque.logo img{height:46px;width:auto}
-.pied .marque.logo img{height:58px}
+.marque.logo img{height:62px;width:auto}
+.pied .marque.logo img{height:88px}
 .titres li.avec-logo{flex-direction:row;align-items:center;gap:14px}
 .titres li.avec-logo img{width:64px;height:auto;flex-shrink:0;background:#fff;border-radius:4px;padding:4px}
 .titres li.avec-logo span{display:flex;flex-direction:column;gap:6px}
 .communes{margin-top:40px;font-size:.72rem;line-height:1.6;color:#6f7672;max-width:90ch}
-@media (max-width:600px){.marque.logo img{height:36px}}
+@media (max-width:600px){.marque.logo img{height:48px}}
+.entete .wrap{height:88px}
+.pict-box{width:64px;height:64px;flex-shrink:0;background:#fff;border-radius:4px;padding:6px;display:flex;align-items:center;justify-content:center}
+.pict-box .pict{width:100%;height:100%}
+.form-titre{margin-top:10px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14)}
+.form-titre strong{letter-spacing:.08em;color:var(--or)}
+.annee-label{margin:10px 0 0;color:var(--or);font-weight:600;letter-spacing:.04em}
+@media (max-width:600px){.entete .wrap{height:72px}}
