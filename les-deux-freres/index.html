@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Les Deux Frères · Kebab · Tacos · Assiettes à Loyettes</title><meta name="description" content="Les Deux Frères, kebab · tacos · assiettes à Loyettes. Carte, horaires et réservation de commande en ligne.">
 <meta name="theme-color" content="#0f1216"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Fredoka:wght@700&family=Kaushan+Script&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0f1216;--fg:#f3efe8;--mut:#a9b0b8;--acc:#e3262c;--acc2:#2386d6;--card:#181d23;--line:#2b333c;--fd:'Anton',Impact,sans-serif;--fb:'Archivo',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--fb);overflow-x:hidden}
@@ -64,6 +64,11 @@ label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--mut)}input
 .done{text-align:center;padding:50px 24px;display:grid;gap:14px;justify-items:center}.done .ok{width:74px;height:74px;border-radius:50%;background:#2fbf5b;color:#fff;font-size:36px;display:grid;place-items:center;animation:pop .5s var(--ease)}.done b{font:400 40px/1 var(--fd)}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}.rv.in{opacity:1;transform:none}
 .facade.photo{margin:0;aspect-ratio:4/3.4}.facade.photo img{width:100%;height:100%;object-fit:cover}.facade.photo figcaption{position:absolute;left:14px;bottom:14px;background:#000b;color:#fff;font-size:12px;font-weight:600;padding:6px 10px;border-radius:999px}
+.mk{position:relative;display:inline-block;text-transform:none;letter-spacing:0;width:112px;height:44px;color:#fff;line-height:1}.mk-2{position:absolute;left:30px;top:-10px;font:700 58px/1 'Fredoka',sans-serif;color:var(--acc2);transform:skewX(-8deg);text-shadow:2px 2px 0 #0b3d66}.mk-les{position:absolute;left:0;top:2px;font:400 19px/1 'Kaushan Script',cursive;z-index:2;text-shadow:0 1px 2px #0008}.mk-fr{position:absolute;left:50px;top:20px;font:400 21px/1 'Kaushan Script',cursive;z-index:2;text-shadow:0 1px 2px #0008}
+.mk-xl{transform:scale(2.2);transform-origin:left center;margin-right:150px}
+.band{background:linear-gradient(#0003,#0003),repeating-linear-gradient(90deg,#6b4a32 0 46px,#5a3d29 46px 48px,#7a5639 48px 96px,#4f3524 96px 98px);border-top:10px solid var(--acc2);border-bottom:10px solid var(--acc2);box-shadow:inset 0 10px 0 #ffffff22;padding:52px 0}
+.band-in{display:flex;align-items:center;gap:48px;flex-wrap:wrap}.band-t b{display:block;font:400 clamp(34px,4.6vw,60px)/.95 var(--fd);text-transform:uppercase;color:#fff;letter-spacing:.02em}.band-t span{display:block;margin-top:10px;color:#f3e6d6;font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:13px}
+@media (max-width:600px){.mk-xl{transform:scale(1.6);margin-right:70px;margin-block:14px}.band-in{gap:28px}}
 .brand img.logo{height:40px;width:auto;border-radius:6px}
 .gal{display:grid;grid-template-columns:1fr 1fr;gap:16px}.gal figure{margin:0;border-radius:18px;overflow:hidden;background:#000;position:relative}.gal img{width:100%;height:auto}.gal figcaption{position:absolute;left:12px;bottom:12px;background:var(--acc);color:#fff;font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px}
 @media (max-width:900px){.gal{grid-template-columns:1fr}}
@@ -71,7 +76,7 @@ label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--mut)}input
 
 @media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style></head><body>
-<header class="nav"><div class="wrap"><a class="brand" href="#top"><img class="logo" src="img/logo-2freres.jpg" alt="">Les Deux Frères</a>
+<header class="nav"><div class="wrap"><a class="brand" href="#top"><span class="mk" aria-label="Les 2 Frères"><span class="mk-les">Les</span><span class="mk-2">2</span><span class="mk-fr">Frères</span></span></a>
 <nav><a href="#carte">La carte</a><a href="#reserver">Réserver</a><a href="#infos">Horaires & accès</a></nav>
 <button class="btn" type="button" data-open-resa>Réserver</button></div></header>
 <main id="top">
@@ -80,8 +85,9 @@ label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--mut)}input
 <h1>Le kebab<br>de Loyettes,<br><em>7j/7.</em></h1><p class="lead">Spécialités turques, viande halal, onze sauces au choix. Réservez votre commande en ligne et passez la récupérer sans attendre.</p>
 <div class="cta"><button class="btn" type="button" data-open-resa>Réserver ma commande →</button><a class="btn ghost" href="tel:0768636014">Appeler · 07 68 63 60 14</a></div></div>
 <figure class="facade photo"><img src="img/facade.jpg" alt="Façade du restaurant Les Deux Frères, rue du Bugey à Loyettes" fetchpriority="high"><figcaption>13 rue du Bugey, 01360 Loyettes</figcaption></figure>
-</div><div class="stats"><div class="stat"><b>4,3</b><span>sur Google · 340+ avis</span></div><div class="stat"><b>4,6</b><span>sur Uber Eats · 400+ notes</span></div><div class="stat"><b>Halal</b><span>viande certifiée</span></div></div></div></section>
+</div><div class="stats"><div class="stat"><b>4,3</b><span>sur Google · 340+ avis</span></div><div class="stat"><b>4,6</b><span>sur Uber Eats · 400+ notes</span></div><div class="stat"><b>Halal</b><span>spécialités turques</span></div></div></div></section>
 
+<div class="band" role="img" aria-label="Enseigne Les 2 Frères, restaurant kebab"><div class="wrap band-in"><span class="mk mk-xl" aria-label="Les 2 Frères"><span class="mk-les">Les</span><span class="mk-2">2</span><span class="mk-fr">Frères</span></span><div class="band-t"><b>Restaurant<br>Kebab</b><span>Spécialités turques · Viande halal · 7j/7</span></div></div></div>
 <section id="carte"><div class="wrap"><div class="sec-h rv"><h2>La carte</h2><p>Touchez « + » pour ajouter un plat à votre commande, puis réservez votre heure de retrait.</p></div>
 <div class="tabs" id="menu-tabs" role="tablist"></div><div class="menu-list" id="menu-list"></div></div></section>
 
