@@ -1,0 +1,111 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Central Food · Pizzas · Tacos · Burgers · Sandwichs à Loyettes</title><meta name="description" content="Central Food, pizzas · tacos · burgers · sandwichs à Loyettes. Carte, horaires et réservation de commande en ligne.">
+<meta name="theme-color" content="#f4efe6"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4efe6;--fg:#161412;--mut:#6b625a;--acc:#e8461e;--acc2:#1d5c3a;--card:#ffffff;--line:#e2d9cb;--fd:'Bricolage Grotesque',Impact,sans-serif;--fb:'Inter Tight',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--fb);overflow-x:hidden}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}img{max-width:100%;display:block}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.nav{position:fixed;inset:0 0 auto;z-index:40;transition:background .3s,box-shadow .3s}.nav.solid{background:color-mix(in srgb,var(--bg) 92%,transparent);box-shadow:0 1px 0 var(--line);backdrop-filter:blur(10px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{font:400 22px/1 var(--fd);letter-spacing:.02em;text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:10px}.brand i{width:34px;height:34px;border-radius:50%;background:var(--acc);display:grid;place-items:center;color:#fff;font-style:normal;font-size:14px}
+.nav nav{display:flex;gap:26px;font-weight:600;font-size:14px}.nav nav a{text-decoration:none;opacity:.8}.nav nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:#fff;font-weight:700;padding:14px 22px;border-radius:999px;text-decoration:none;transition:transform .2s var(--ease),box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px var(--acc)}.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--fg);box-shadow:inset 0 0 0 1.5px var(--line)}
+.nav .btn{padding:10px 18px;font-size:14px}
+.hero{padding:120px 0 70px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:end}
+.kicker{display:flex;align-items:center;gap:12px;font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:color-mix(in srgb,var(--acc2) 18%,transparent);color:var(--fg);font-size:12px;letter-spacing:.04em;text-transform:none}.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:#2fbf5b;box-shadow:0 0 0 4px #2fbf5b33}.pill.closed::before{background:#e0533a;box-shadow:0 0 0 4px #e0533a33}
+h1{font:400 clamp(52px,8.4vw,124px)/.98 var(--fd);text-transform:uppercase;letter-spacing:-.005em;margin:22px 0 26px}h1 em{font-style:normal;color:var(--acc)}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mut);max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.facade{aspect-ratio:4/5;border-radius:22px;overflow:hidden;position:relative;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.facade .sign{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:26px}
+.facade .awn{height:26%;background:repeating-linear-gradient(90deg,var(--acc) 0 34px,color-mix(in srgb,var(--acc) 70%,#000) 34px 68px);border-radius:12px;position:relative}
+.facade .awn::after{content:"";position:absolute;left:0;right:0;bottom:-16px;height:16px;background:radial-gradient(circle at 17px 0,var(--acc) 16px,transparent 17px) 0 0/34px 16px repeat-x}
+.facade .word{font:400 clamp(44px,5.4vw,78px)/1.02 var(--fd);text-transform:uppercase;text-align:center}.facade .word small{display:block;font:600 13px/1.4 var(--fb);letter-spacing:.2em;color:var(--mut);margin-top:12px}
+.facade .door{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:70px}
+.stat{padding:26px 0;display:flex;flex-direction:column;gap:4px}.stat+.stat{padding-left:26px;border-left:1px solid var(--line)}.stat b{font:400 clamp(30px,3.4vw,46px)/1 var(--fd);text-transform:uppercase}.stat span{color:var(--mut);font-size:14px}
+section{padding:90px 0}.sec-h{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px;flex-wrap:wrap}
+h2{font:400 clamp(40px,5.5vw,76px)/.92 var(--fd);text-transform:uppercase}.sec-h p{color:var(--mut);max-width:380px}
+.tabs{position:relative;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);margin-bottom:8px}.tabs::-webkit-scrollbar{display:none}
+.tab{white-space:nowrap;padding:14px 18px;font-weight:700;font-size:15px;color:var(--mut);transition:color .2s}.tab[aria-selected=true]{color:var(--fg)}
+.tab-ind{position:absolute;left:0;bottom:-1px;height:3px;background:var(--acc);border-radius:3px;transition:transform .35s var(--ease),width .35s var(--ease)}
+.cat-note{color:var(--mut);font-size:14px;padding:18px 0 4px}
+.menu-list{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+.dish{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 0;border-bottom:1px dashed var(--line);animation:up .45s var(--ease) both;animation-delay:var(--d)}
+.dish h3{font-size:18px;font-weight:700}.dish p{font-size:14px;color:var(--mut)}.dish-r{display:flex;align-items:center;gap:14px;flex-shrink:0}.price{font-weight:700;font-variant-numeric:tabular-nums}.price:not(:empty){white-space:nowrap}
+.add{width:38px;height:38px;border-radius:50%;background:var(--fg);color:var(--bg);font-size:22px;line-height:1;display:grid;place-items:center;transition:transform .15s var(--ease)}.add:active{transform:scale(.88)}.add.pop{animation:pop .35s var(--ease)}
+@keyframes pop{40%{transform:scale(1.25);background:var(--acc)}}@keyframes up{from{opacity:0;transform:translateY(10px)}}
+.resa{background:var(--acc);color:#fff;border-radius:28px;padding:clamp(34px,5vw,64px);display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.resa h2{color:#fff}.resa p{opacity:.9;margin-top:16px;max-width:460px}.resa ol{list-style:none;display:grid;gap:14px;counter-reset:s}.resa li{counter-increment:s;display:flex;gap:14px;align-items:center;font-weight:600}.resa li::before{content:counter(s);width:34px;height:34px;border-radius:50%;background:#fff;color:var(--acc);display:grid;place-items:center;font-weight:800;flex-shrink:0}
+.resa .btn{background:#fff;color:var(--acc);margin-top:26px}
+.quote{font:400 clamp(28px,3.6vw,48px)/1.08 var(--fd);text-transform:uppercase;max-width:980px}.quote-by{color:var(--mut);margin-top:16px;font-weight:600}
+.info{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}.box{background:var(--card);border-radius:20px;padding:28px;box-shadow:inset 0 0 0 1px var(--line)}.box h3{font:400 26px/1 var(--fd);text-transform:uppercase;margin-bottom:16px}
+.hours{list-style:none;display:grid;gap:8px;font-size:14px}.hours li{display:flex;justify-content:space-between;gap:10px}.hours li.today{color:var(--acc);font-weight:700}
+.box ul.x{list-style:none;display:grid;gap:10px}.box ul.x li::before{content:"→ ";color:var(--acc)}
+.box .big{font:400 30px/1.1 var(--fd);display:block;text-decoration:none;margin:4px 0 10px}
+footer{padding:40px 0 120px;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.cartbar{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:45;display:flex;align-items:center;gap:16px;background:var(--fg);color:var(--bg);padding:12px 14px 12px 22px;border-radius:999px;font-weight:700;box-shadow:0 18px 40px -12px #0008;width:min(440px,calc(100% - 28px));justify-content:space-between}
+.cartbar[hidden]{display:none}.cartbar.bump{animation:bump .4s var(--ease)}@keyframes bump{40%{transform:translateX(-50%) scale(1.04)}}.cartbar span.go{background:var(--acc);color:#fff;padding:10px 16px;border-radius:999px}
+.drawer{position:fixed;inset:0;z-index:60}.drawer .scrim{position:absolute;inset:0;background:#0009;opacity:0;transition:opacity .3s}.drawer.on .scrim{opacity:1}
+.panel{position:absolute;right:0;top:0;bottom:0;width:min(460px,100%);background:var(--bg);color:var(--fg);transform:translateX(100%);transition:transform .4s var(--ease);display:flex;flex-direction:column;overflow:auto}.drawer.on .panel{transform:none}
+.panel header{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--line)}.panel h3{font:400 30px/1 var(--fd);text-transform:uppercase}.x-btn{width:40px;height:40px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--line);font-size:20px}
+.panel .body{padding:20px 24px 28px;display:grid;gap:18px}
+#cart-lines{list-style:none;display:grid;gap:10px}#cart-lines li{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;font-size:15px}#cart-lines .empty{display:block;color:var(--mut)}
+.q{display:flex;align-items:center;gap:8px;font-weight:700}.q button{width:28px;height:28px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--line)}
+.tot{display:flex;justify-content:space-between;font-weight:800;padding-top:12px;border-top:1px solid var(--line)}
+label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--mut)}input,select,textarea{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 14px;width:100%}input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.seg{display:flex;gap:8px}.seg label{flex:1;cursor:pointer}.seg input{position:absolute;opacity:0}.seg span{display:block;text-align:center;padding:12px;border-radius:12px;box-shadow:inset 0 0 0 1px var(--line);color:var(--fg)}.seg input:checked+span{background:var(--fg);color:var(--bg)}
+#f-msg{color:var(--acc);font-weight:600;font-size:14px;min-height:1em}.submit{width:100%;justify-content:center}
+.done{text-align:center;padding:50px 24px;display:grid;gap:14px;justify-items:center}.done .ok{width:74px;height:74px;border-radius:50%;background:#2fbf5b;color:#fff;font-size:36px;display:grid;place-items:center;animation:pop .5s var(--ease)}.done b{font:400 40px/1 var(--fd)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}.rv.in{opacity:1;transform:none}
+@media (max-width:900px){.nav nav{display:none}.hero{padding-top:100px}.hero-grid,.resa,.info{grid-template-columns:1fr}.facade{aspect-ratio:16/11}.menu-list{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.stat+.stat{padding-left:0;border-left:0;border-top:1px solid var(--line)}section{padding:64px 0}}
+h1,h2,.brand,.facade .word,.stat b,.quote,.box h3,.panel h3,.done b,.box .big{font-weight:800!important;letter-spacing:-.035em!important}h1{font-size:clamp(46px,6.8vw,104px)!important;line-height:.95!important}.quote{text-transform:none!important;letter-spacing:-.03em!important}.brand{font-size:20px!important;text-transform:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<header class="nav"><div class="wrap"><a class="brand" href="#top"><i>CF</i>Central Food</a>
+<nav><a href="#carte">La carte</a><a href="#reserver">Réserver</a><a href="#infos">Horaires & accès</a></nav>
+<button class="btn" type="button" data-open-resa>Réserver</button></div></header>
+<main id="top">
+<section class="hero"><div class="wrap"><div class="hero-grid">
+<div><div class="kicker"><span>Loyettes · 388 rue du Bugey</span><span class="pill" id="open-pill">…</span></div>
+<h1>Pizzas, tacos<br>& burgers,<br><em>produits frais.</em></h1><p class="lead">Le fast-food le mieux noté de Loyettes. Commandez en ligne, choisissez votre heure, on prépare tout pour votre arrivée.</p>
+<div class="cta"><button class="btn" type="button" data-open-resa>Réserver ma commande →</button><a class="btn ghost" href="tel:0422918076">Appeler · 04 22 91 80 76</a></div></div>
+<div class="facade" aria-label="Emplacement photo de la façade"><div class="sign"><div class="awn"></div><div class="word">Central Food<small>PIZZAS · TACOS · BURGERS · SANDWICHS</small></div><div class="door"><span>388 rue du Bugey</span><span>Loyettes</span></div></div></div>
+</div><div class="stats"><div class="stat"><b>4,9</b><span>note Google</span></div><div class="stat"><b>Depuis 2019</b><span>à Loyettes</span></div><div class="stat"><b>Livraison</b><span>sur place · à emporter</span></div></div></div></section>
+
+<section id="carte"><div class="wrap"><div class="sec-h rv"><h2>La carte</h2><p>Touchez « + » pour ajouter un plat à votre commande, puis réservez votre heure de retrait.</p></div>
+<div class="tabs" id="menu-tabs" role="tablist"></div><div class="menu-list" id="menu-list"></div></div></section>
+
+<section id="reserver"><div class="wrap"><div class="resa rv"><div><h2>Réservez,<br>on prépare.</h2><p>Plus besoin d'attendre au comptoir : choisissez vos plats et votre heure, votre commande vous attend à l'arrivée.</p><button class="btn" type="button" data-open-resa>Réserver maintenant →</button></div>
+<ol><li>Choisissez vos plats</li><li>Indiquez l'heure de passage</li><li>Central Food reçoit votre commande en direct</li></ol></div></div></section>
+
+<section><div class="wrap rv"><p class="quote">« Enfin des bonnes pizzas à Loyettes et des super tacos, produits frais. Personne très agréable, service rapide et prix raisonnable. »</p><p class="quote-by">Avis client Google</p></div></section>
+
+<section id="infos"><div class="wrap"><div class="sec-h rv"><h2>Venir chez nous</h2></div><div class="info rv">
+<div class="box"><h3>Horaires</h3><ul class="hours" id="hours"></ul></div>
+<div class="box"><h3>Contact</h3><a class="big" href="tel:0422918076">04 22 91 80 76</a><p style="margin-top:14px">388 rue du Bugey, 01360 Loyettes</p><p style="margin-top:14px"><a href="https://www.google.com/maps/search/?api=1&query=Central+food+388+rue+du+Bugey+Loyettes" target="_blank" rel="noopener">Itinéraire Google Maps →</a></p></div>
+<div class="box"><h3>Services</h3><ul class="x"><li>Sur place, à emporter, livraison</li><li>Commande par téléphone</li><li>Accès fauteuil roulant</li></ul></div>
+</div></div></section>
+</main>
+<footer><div class="wrap"><span>© Central Food · 388 rue du Bugey, 01360 Loyettes</span><span><a href="gerant.html">Espace commerçant</a> · Site réalisé par Mazx web</span></div></footer>
+
+<button class="cartbar" id="cartbar" type="button" hidden><span><span id="cart-n">0</span> article(s) · <span id="cart-t">0,00 €</span></span><span class="go">Réserver →</span></button>
+<div class="drawer" id="drawer" hidden><div class="scrim" data-close></div><aside class="panel" role="dialog" aria-modal="true" aria-label="Réservation">
+<header><h3>Ma commande</h3><button class="x-btn" type="button" data-close aria-label="Fermer">×</button></header>
+<div id="resa-step" class="body"><ul id="cart-lines"></ul><div class="tot"><span>Total estimé</span><span id="cart-total">0,00 €</span></div>
+<form id="resa-form" novalidate style="display:grid;gap:14px">
+<div class="seg"><label><input type="radio" name="mode" value="À emporter" checked><span>À emporter</span></label><label><input type="radio" name="mode" value="Sur place"><span>Sur place</span></label></div>
+<div class="row"><label>Prénom<input name="prenom" autocomplete="given-name" required></label><label>Téléphone<input name="tel" type="tel" autocomplete="tel" inputmode="tel" required></label></div>
+<div class="row"><label>Heure de passage<select name="slot" id="f-slot"></select></label><label>Personnes<select name="pers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></label></div>
+<label>Précisions (sauce, sans oignon…)<textarea name="note" rows="2"></textarea></label>
+<p id="f-msg" aria-live="polite"></p><button class="btn submit" type="submit">Confirmer la réservation</button>
+<p style="font-size:12px;color:var(--mut);text-align:center">Paiement sur place. Vous recevrez un appel en cas de question.</p></form></div>
+<div id="done-step" class="done" hidden><div class="ok">✓</div><b id="done-id">#</b><p>Réservation envoyée à Central Food.</p><p id="done-slot" style="font-weight:700"></p><button class="btn" type="button" id="done-close">Parfait</button></div>
+</aside></div>
+<script>window.SHOP={"name": "Central Food", "key": "mz-cf", "topic": "mazxweb-cf-41f234e51c", "hours": {"lun": [["10:30", "14:30"], ["17:30", "23:00"]], "mar": [["10:30", "14:30"], ["17:30", "23:00"]], "mer": [["10:30", "14:30"], ["17:30", "23:00"]], "jeu": [["10:30", "14:30"], ["17:30", "23:00"]], "ven": [["10:30", "14:30"], ["17:30", "23:00"]], "sam": [["10:30", "14:30"], ["17:30", "23:00"]], "dim": [["17:30", "23:00"]]}, "menu": [{"cat": "Pizzas", "note": "Carte complète et tarifs à intégrer avec vous.", "items": [{"n": "Pizzas", "d": "Notre spécialité", "p": null}]}, {"cat": "Tacos", "items": [{"n": "Tacos", "d": "« Vraiment très bons et bien garnis »", "p": null}]}, {"cat": "Burgers", "items": [{"n": "Burgers", "p": null}]}, {"cat": "Sandwichs", "items": [{"n": "Sandwichs", "p": null}]}]};</script><script src="app.js" defer></script>
+</body></html>
