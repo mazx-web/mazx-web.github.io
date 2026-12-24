@@ -32,7 +32,7 @@ if($('#menu-tabs')){
     const b=tabs.querySelectorAll('.tab')[i];if(tabs.scrollWidth>tabs.clientWidth)tabs.scrollTo({left:b.offsetLeft-24,behavior:RM?'auto':'smooth'});
     const c=S.menu[i];list.innerHTML=(c.note?`<p class="cat-note">${c.note}</p>`:'')+c.items.map((it,k)=>`<article class="dish" style="--d:${k*40}ms"><div><h3>${it.n}</h3>${it.d?`<p>${it.d}</p>`:''}</div><div class="dish-r"><span class="price">${it.p!=null?eur(it.p):'Prix en boutique'}</span><button class="add" type="button" data-i="${i}" data-k="${k}" aria-label="Ajouter ${it.n}">+</button></div></article>`).join('')}
   list.addEventListener('click',e=>{const b=e.target.closest('.add');if(!b)return;const it=S.menu[b.dataset.i].items[b.dataset.k];
-    const ex=cart.find(x=>x.n===it.n);ex?ex.q++:cart.push({n:it.n,p:it.p,q:1});b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');renderCart(true)});
+    const nm=it.n+(it.d&&/pièce/.test(it.d)?' ('+it.d+')':'');const ex=cart.find(x=>x.n===nm);ex?ex.q++:cart.push({n:nm,p:it.p,q:1});b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');renderCart(true)});
   show(0);addEventListener('resize',place);document.fonts&&document.fonts.ready.then(place);
   // panier
   const bar=$('#cartbar'),drawer=$('#drawer');
