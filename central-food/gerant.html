@@ -16,8 +16,18 @@
 @media (max-width:640px){.sum{grid-template-columns:repeat(2,minmax(0,1fr))}.sum-main{grid-column:1/-1}}
 .count{display:inline-grid;place-items:center;min-width:30px;height:30px;border-radius:999px;background:var(--acc);color:#fff;font-weight:800;padding:0 8px}
 </style></head><body>
+<div id="lock" style="position:fixed;inset:0;z-index:99;background:var(--bg);display:grid;place-items:center;padding:20px">
+<div style="text-align:center;max-width:320px;width:100%"><h1 style="margin-bottom:6px">Central Food</h1><p style="color:var(--mut);margin-bottom:22px">Code gérant</p>
+<div id="dots" style="display:flex;gap:14px;justify-content:center;margin-bottom:26px"><i></i><i></i><i></i><i></i></div>
+<div id="pad" style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px"></div><p id="lerr" style="color:#ff6b5b;font-weight:700;min-height:1.5em;margin-top:14px"></p></div></div>
+<style>#dots i{width:16px;height:16px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--mut)}#dots i.on{background:var(--acc);box-shadow:none}#pad button{height:64px;border-radius:18px;background:var(--card);color:var(--fg);font:700 24px var(--fb);box-shadow:inset 0 0 0 1px var(--line)}#pad button:active{transform:scale(.95)}#dots.shake{animation:sh .4s}@keyframes sh{25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}</style>
+<script>(function(){var H='8f0cfcf1bcf30939982d16e816e987f34427a6529b25bc03961e4a000284bcca',K='mz-cf-ok',L=document.getElementById('lock');try{if(localStorage.getItem(K)===H){L.remove();return}}catch(e){}
+var v='',pad=document.getElementById('pad'),dots=document.querySelectorAll('#dots i');['1','2','3','4','5','6','7','8','9','','0','⌫'].forEach(function(k){var b=document.createElement('button');b.type='button';b.textContent=k;if(!k)b.style.visibility='hidden';b.onclick=function(){press(k)};pad.appendChild(b)});
+function draw(){dots.forEach(function(d,i){d.classList.toggle('on',i<v.length)})}
+async function press(k){if(k==='⌫'){v=v.slice(0,-1);draw();return}if(v.length>=4)return;v+=k;draw();if(v.length===4){var d=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('mazx:'+v));var x=[...new Uint8Array(d)].map(function(b){return b.toString(16).padStart(2,'0')}).join('');if(x===H){try{localStorage.setItem(K,H)}catch(e){}L.remove()}else{var D=document.getElementById('dots');D.classList.add('shake');document.getElementById('lerr').textContent='Code incorrect';setTimeout(function(){D.classList.remove('shake');v='';draw()},450)}}}
+addEventListener('keydown',function(e){if(document.getElementById('lock')&&/^[0-9]$/.test(e.key))press(e.key);if(e.key==='Backspace')press('⌫')})})();</script>
 <div class="top"><div><h1>Central Food <span>· Réservations</span></h1><p class="live" id="live"><span id="live-t">Connexion…</span></p></div>
-<div class="tools"><span class="count" id="count">0</span><button id="sound" type="button">Activer le son</button><a href="index.html" target="_blank">Voir le site</a></div></div>
+<div class="tools"><span class="count" id="count">0</span><button id="sound" type="button">Activer le son</button><a href="index.html" target="_blank">Voir le site</a><button type="button" onclick="try{localStorage.removeItem('mz-cf-ok')}catch(e){};location.reload()">Verrouiller</button></div></div>
 <div id="sum" class="sum"></div>
 <div id="orders"></div>
 <script>window.SHOP={"name": "Central Food", "key": "mz-cf", "topic": "mazxweb-cf-41f234e51c", "hours": {"lun": [["10:30", "14:30"], ["17:30", "23:00"]], "mar": [["10:30", "14:30"], ["17:30", "23:00"]], "mer": [["10:30", "14:30"], ["17:30", "23:00"]], "jeu": [["10:30", "14:30"], ["17:30", "23:00"]], "ven": [["10:30", "14:30"], ["17:30", "23:00"]], "sam": [["10:30", "14:30"], ["17:30", "23:00"]], "dim": [["17:30", "23:00"]]}, "menu": []};</script><script src="app.js?v=3" defer></script></body></html>
