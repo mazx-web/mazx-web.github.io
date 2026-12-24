@@ -55,8 +55,8 @@ if($('#menu-tabs')){
     const order={id:Math.random().toString(36).slice(2,6).toUpperCase(),at:Date.now(),prenom:f.prenom.value.trim(),tel:f.tel.value.trim(),slot:f.slot.value,mode:f.mode.value,pers:f.pers?f.pers.value:'',note:f.note.value.trim(),items:cart.map(x=>({...x})),total:t,unk,status:'nouvelle'};
     const btn=f.querySelector('[type=submit]');btn.disabled=true;btn.textContent='Envoi…';
     try{const L=JSON.parse(localStorage.getItem(S.key)||'[]');L.unshift(order);localStorage.setItem(S.key,JSON.stringify(L.slice(0,50)))}catch(_){}
-    try{await fetch('https://ntfy.sh/'+S.topic,{method:'POST',body:JSON.stringify(order)})}catch(_){}
-    $('#resa-step').hidden=true;$('#done-step').hidden=false;$('#done-id').textContent='#'+order.id;$('#done-slot').textContent=order.slot+' · '+order.mode;
+    let sent=false;for(let i=0;i<3&&!sent;i++){try{const r=await fetch('https://ntfy.sh/'+S.topic,{method:'POST',body:JSON.stringify(order),keepalive:true});sent=r.ok}catch(_){await new Promise(r=>setTimeout(r,800))}}
+    $('#resa-step').hidden=true;$('#done-step').hidden=false;$('#done-id').textContent='#'+order.id;$('#done-slot').textContent=order.slot+' · '+order.mode;const ds=$('#done-sent');if(ds){ds.textContent=sent?'Reçue par le restaurant ✓':'Envoi impossible (réseau). Appelez le restaurant.';ds.style.color=sent?'#2fbf5b':'#e0533a'}
     cart.length=0;renderCart();btn.disabled=false;btn.textContent='Confirmer la réservation';f.reset()});
   $('#done-close').addEventListener('click',()=>{close();setTimeout(()=>{$('#resa-step').hidden=false;$('#done-step').hidden=true},400)});
   // reveal
@@ -83,7 +83,9 @@ if($('#orders')){
   try{JSON.parse(localStorage.getItem(S.key)||'[]').forEach(o=>add(o,false))}catch(_){}
   fetch('https://ntfy.sh/'+S.topic+'/json?poll=1&since=24h').then(r=>r.text()).then(t=>{t.split('\n').forEach(l=>{try{const m=JSON.parse(l);if(m.event==='message')add(JSON.parse(m.message),false)}catch(_){}});render()}).catch(()=>{}).finally(()=>{first=false});
   let es;function connect(){try{es=new EventSource('https://ntfy.sh/'+S.topic+'/sse');es.onmessage=e=>{try{const m=JSON.parse(e.data);if(m.event==='message')add(JSON.parse(m.message),true)}catch(_){}};es.onopen=()=>{$('#live').classList.add('ok');$('#live-t').textContent='En direct'};es.onerror=()=>{$('#live').classList.remove('ok');$('#live-t').textContent='Reconnexion…'}}catch(_){}}
-  connect();addEventListener('storage',e=>{if(e.key===S.key){try{JSON.parse(e.newValue||'[]').forEach(o=>add(o,true))}catch(_){}}});
+  connect();let lastT=Math.floor(Date.now()/1000)-86400;
+  async function poll(){try{const r=await fetch('https://ntfy.sh/'+S.topic+'/json?poll=1&since='+lastT,{cache:'no-store'});const t=await r.text();$('#live').classList.add('ok');$('#live-t').textContent='En direct';t.split('\n').forEach(l=>{try{const m=JSON.parse(l);if(m.event==='message'){lastT=Math.max(lastT,m.time);add(JSON.parse(m.message),!first)}}catch(_){}})}catch(_){$('#live').classList.remove('ok');$('#live-t').textContent='Pas de connexion internet'}}
+  setInterval(poll,4000);addEventListener('storage',e=>{if(e.key===S.key){try{JSON.parse(e.newValue||'[]').forEach(o=>add(o,true))}catch(_){}}});
   $('#sound').addEventListener('click',()=>{ping();$('#sound').textContent='Son activé ✓'});
   render();
 }
