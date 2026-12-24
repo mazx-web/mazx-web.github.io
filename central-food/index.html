@@ -64,6 +64,11 @@ label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--mut)}input
 .done{text-align:center;padding:50px 24px;display:grid;gap:14px;justify-items:center}.done .ok{width:74px;height:74px;border-radius:50%;background:#2fbf5b;color:#fff;font-size:36px;display:grid;place-items:center;animation:pop .5s var(--ease)}.done b{font:400 40px/1 var(--fd)}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}.rv.in{opacity:1;transform:none}
 .facade.photo{margin:0;aspect-ratio:4/3.4}.facade.photo img{width:100%;height:100%;object-fit:cover}.facade.photo figcaption{position:absolute;left:14px;bottom:14px;background:#000b;color:#fff;font-size:12px;font-weight:600;padding:6px 10px;border-radius:999px}
+.mk{position:relative;display:inline-block;text-transform:none;letter-spacing:0;width:112px;height:44px;color:#fff;line-height:1}.mk-2{position:absolute;left:30px;top:-10px;font:700 58px/1 'Fredoka',sans-serif;color:var(--acc2);transform:skewX(-8deg);text-shadow:2px 2px 0 #0b3d66}.mk-les{position:absolute;left:0;top:2px;font:400 19px/1 'Kaushan Script',cursive;z-index:2;text-shadow:0 1px 2px #0008}.mk-fr{position:absolute;left:50px;top:20px;font:400 21px/1 'Kaushan Script',cursive;z-index:2;text-shadow:0 1px 2px #0008}
+.mk-xl{transform:scale(2.2);transform-origin:left center;margin-right:150px}
+.band{background:linear-gradient(#0003,#0003),repeating-linear-gradient(90deg,#6b4a32 0 46px,#5a3d29 46px 48px,#7a5639 48px 96px,#4f3524 96px 98px);border-top:10px solid var(--acc2);border-bottom:10px solid var(--acc2);box-shadow:inset 0 10px 0 #ffffff22;padding:52px 0}
+.band-in{display:flex;align-items:center;gap:48px;flex-wrap:wrap}.band-t b{display:block;font:400 clamp(34px,4.6vw,60px)/.95 var(--fd);text-transform:uppercase;color:#fff;letter-spacing:.02em}.band-t span{display:block;margin-top:10px;color:#f3e6d6;font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:13px}
+@media (max-width:600px){.mk-xl{transform:scale(1.6);margin-right:70px;margin-block:14px}.band-in{gap:28px}}
 .brand img.logo{height:40px;width:auto;border-radius:6px}
 .gal{display:grid;grid-template-columns:1fr 1fr;gap:16px}.gal figure{margin:0;border-radius:18px;overflow:hidden;background:#000;position:relative}.gal img{width:100%;height:auto}.gal figcaption{position:absolute;left:12px;bottom:12px;background:var(--acc);color:#fff;font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px}
 @media (max-width:900px){.gal{grid-template-columns:1fr}}
@@ -81,6 +86,7 @@ h1{font-size:clamp(46px,7vw,108px)!important;line-height:1!important;letter-spac
 <div class="cta"><button class="btn" type="button" data-open-resa>Réserver ma commande →</button><a class="btn ghost" href="tel:0422918076">Appeler · 04 22 91 80 76</a></div></div>
 <figure class="facade photo"><img src="img/facade.jpg" alt="Façade du restaurant Central Food, rue du Bugey à Loyettes" fetchpriority="high"><figcaption>388 rue du Bugey, 01360 Loyettes</figcaption></figure>
 </div><div class="stats"><div class="stat"><b>4,9</b><span>note Google</span></div><div class="stat"><b>L 11 € · XL 13 €</b><span>toutes nos pizzas</span></div><div class="stat"><b>Livraison</b><span>à domicile · 04 22 91 80 76</span></div></div></div></section>
+
 
 <section id="carte"><div class="wrap"><div class="sec-h rv"><h2>La carte</h2><p>Touchez « + » pour ajouter un plat à votre commande, puis réservez votre heure de retrait.</p></div>
 <div class="tabs" id="menu-tabs" role="tablist"></div><div class="menu-list" id="menu-list"></div></div></section>
