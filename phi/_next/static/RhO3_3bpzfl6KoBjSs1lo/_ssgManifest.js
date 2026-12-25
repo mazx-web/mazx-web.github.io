@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fcomment\u002F[etape]","\u002Fcours\u002F[groupe]\u002F[choix]","\u002Fcours\u002F[groupe]\u002F[choix]\u002Fbientot","\u002Flecon\u002F[lecon]\u002F[ecran]","\u002Fmatieres\u002F[matiere]","\u002Fmatieres\u002F[matiere]\u002Fbientot","\u002Frevision\u002F[lecon]\u002F[ecran]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

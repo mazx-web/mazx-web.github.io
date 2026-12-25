@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/2u-g_4sx8scww.js"
+3:"/phi/_next/static/chunks/36_s3urk5ts0b.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/40m6suotdo-sb.js"
+12:I[90887,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2btwlv_18qawu.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-4",{"lecon":{"id":"piles","nom":"Piles","matiere":"physique-chimie","chapitre":"Matière et matériaux","phrase":"Oxydoréduction et électrons.","objet":"pile","question":"Une pile est vide. A-t-elle perdu ses électrons ?","reponses":["Oui, ils sont partis","Non, ils sont toujours là"],"bonneReponse":1,"explication":"Les électrons sortent par une borne et reviennent par l'autre. La pile s'arrête quand un de ses réactifs est épuisé : l'oxydoréduction ne peut plus continuer.","motDuCours":"oxydoréduction","formule":"E = U × Q","debutDeReponse":"La pile s'arrête parce que…","reponseModele":"Les électrons font le tour du circuit et reviennent dans la pile. Elle s'arrête quand un des réactifs est épuisé.","cours":[{"titre":"L'idée","textes":["Dans une pile, deux réactifs s'échangent des électrons. On oblige ces électrons à passer par le fil : c'est le courant.","Ils sortent par la borne moins et reviennent par la borne plus."]},{"titre":"Les mots du cours","lettres":[{"lettre":"Réducteur","sens":"il perd des électrons, à la borne moins"},{"lettre":"Oxydant","sens":"il gagne des électrons, à la borne plus"},{"lettre":"Oxydation","sens":"perte d'électrons"},{"lettre":"Réduction","sens":"gain d'électrons"}],"textes":[]},{"titre":"La formule","formule":"E = U × Q","lettres":[{"lettre":"E","sens":"énergie stockée, en Wh"},{"lettre":"U","sens":"tension, en V"},{"lettre":"Q","sens":"capacité, en Ah"}],"textes":["Une batterie de téléphone de 3,8 V et 4 000 mAh : 3,8 × 4 = 15,2 Wh."],"piege":"Convertis les mAh en Ah : 4 000 mAh = 4 Ah."},{"titre":"Pour le bac","lettres":[{"lettre":"Pile","sens":"ne se recharge pas"},{"lettre":"Accumulateur","sens":"se recharge, la réaction se fait dans l'autre sens"},{"lettre":"Pile à combustible","sens":"reçoit ses réactifs en continu, comme le dihydrogène"}],"textes":[]}],"pointsCles":["les électrons reviennent dans la pile","un réactif est épuisé","la réaction s'arrête"],"autrement":"Pense à des skieurs sur un télésiège. Les skieurs font le tour et ne disparaissent pas. Tout s'arrête quand le moteur n'a plus de carburant.","exercice":{"question":"Une batterie de 12 V a une capacité de 2 000 mAh. Quelle énergie stocke-t-elle ?","solution":"2 000 mAh = 2 Ah, puis E = U × Q = 12 × 2 = 24 Wh."}},"numero":4}]],[["$","script","script-0",{"src":"/phi/_next/static/chunks/40m6suotdo-sb.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-4","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"piles","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2btwlv_18qawu.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/2u-g_4sx8scww.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/36_s3urk5ts0b.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Piles · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"RhO3_3bpzfl6KoBjSs1lo"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

@@ -1,0 +1,7 @@
+:HL["/phi/_next/static/chunks/2btwlv_18qawu.css","style"]
+:HL["/phi/_next/static/media/63422f770a947d45-s.p.0b-mzikr8-ae0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/phi/_next/static/media/9e6813202f725814-s.p.2qijkc4_gtkq0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"matiere","t":"d","k":"mathematiques","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"matieres","h":262240,"c":"$Q2"}]]
+0:{"b":"RhO3_3bpzfl6KoBjSs1lo","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
