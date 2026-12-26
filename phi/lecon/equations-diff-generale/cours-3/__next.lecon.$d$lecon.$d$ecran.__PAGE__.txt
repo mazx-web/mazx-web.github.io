@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/1g6p_yctd-typ.js"
+3:"/phi/_next/static/chunks/3n_e-aiy29i8m.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[90887,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/1ikjxjcpis7jj.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-3",{"lecon":{"id":"equations-diff-generale","nom":"Équations différentielles","matiere":"maths-generale","chapitre":"integrales-et-equations","phrase":"L'inconnue est une fonction.","objet":"tasse","question":"Un café refroidit d'autant plus vite qu'il est chaud. Sa température finit par…","reponses":["atteindre celle de la pièce","descendre en dessous de la pièce"],"bonneReponse":0,"explication":"Plus il s'approche de la température de la pièce, moins il perd de chaleur. La vitesse tend vers 0 : il se stabilise à cette température.","motDuCours":"équation différentielle","formule":"y' = a y + b","debutDeReponse":"Il s'arrête à la température de la pièce parce que…","reponseModele":"La vitesse de refroidissement dépend de l'écart avec la pièce. Quand l'écart devient nul, la température ne change plus.","cours":[{"titre":"L'idée","textes":["Une équation différentielle relie une fonction et sa dérivée. On cherche la fonction.","y' = a y : ce qui change vite dépend de ce qu'on a déjà."]},{"titre":"La formule","formule":"y(x) = C e^{ax} − b/a","lettres":[{"lettre":"y' = a y","sens":"y = C e^{ax}"},{"lettre":"y' = a y + b","sens":"y = C e^{ax} − b/a, si a ≠ 0"},{"lettre":"C","sens":"fixée par la valeur de départ"}],"textes":["−b/a est la solution constante : on la trouve en écrivant 0 = a y + b."]},{"titre":"Exemple","textes":["T' = −0,1 T + 2, avec T(0) = 80.","Solution constante : 0 = −0,1 T + 2, donc T = 20.","T(t) = C e^{−0,1t} + 20, avec C = 60. Quand t grandit, T tend vers 20 °C."],"piege":"Ajoute la solution constante avant de calculer C, pas après."},{"titre":"Pour le bac","lettres":[{"lettre":"y' = a y + f","sens":"solution particulière donnée + C e^{ax}"},{"lettre":"Vérifier","sens":"calcule y', puis a y + b : ils doivent être égaux"},{"lettre":"a < 0","sens":"la solution se stabilise à −b/a"}],"textes":["Euler : y(x + h) ≈ y(x) + h × y'(x). On avance à petits pas."]}],"pointsCles":["la vitesse dépend de l'écart","l'écart diminue","quand il est nul, plus rien ne change"],"autrement":"Une foule sort d'une salle : au début ça coule fort, puis de moins en moins, jusqu'à la salle vide.","exercice":{"question":"Résous y' = 2y − 6 avec y(0) = 5.","solution":["Solution constante : 0 = 2y − 6, donc y = 3.","y(x) = C e^{2x} + 3.","y(0) = C + 3 = 5, donc C = 2. y(x) = 2 e^{2x} + 3."]}},"numero":3}]],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-3","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"equations-diff-generale","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/1ikjxjcpis7jj.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/1g6p_yctd-typ.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3n_e-aiy29i8m.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Équations différentielles · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D, STMG et générale."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"yeT5JY-sZ0RSz_ORL9Dup"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

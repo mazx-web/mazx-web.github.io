@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/1g6p_yctd-typ.js"
+3:"/phi/_next/static/chunks/3n_e-aiy29i8m.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[90887,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/1ikjxjcpis7jj.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-3",{"lecon":{"id":"limites-de-fonctions","nom":"Limites de fonctions","matiere":"maths-generale","chapitre":"suites-et-limites","phrase":"Ce que fait la courbe au loin.","objet":"route","question":"f(x) = 1/x. Que fait la courbe quand x devient très grand ?","reponses":["Elle s'approche de l'axe horizontal","Elle coupe l'axe horizontal"],"bonneReponse":0,"explication":"1/10, 1/100, 1/1 000… Le résultat s'approche de 0, sans jamais valoir 0. L'axe horizontal est une asymptote.","motDuCours":"asymptote","formule":"lim f(x) = ℓ en +∞","debutDeReponse":"Elle s'approche de l'axe sans le toucher parce que…","reponseModele":"Quand x grandit, 1/x devient aussi petit qu'on veut, mais une division de 1 ne donne jamais 0. L'axe est une asymptote.","cours":[{"titre":"L'idée","textes":["Une limite dit où va la courbe : très loin à droite, très loin à gauche, ou près d'une valeur interdite.","Une asymptote est une droite dont la courbe s'approche autant qu'on veut."]},{"titre":"La méthode","formule":"lim e^{x} ÷ x^{n} = +∞   en +∞","lettres":[{"lettre":"Horizontale","sens":"f(x) → ℓ en ±∞ : asymptote y = ℓ"},{"lettre":"Verticale","sens":"f(x) → ±∞ en a : asymptote x = a"},{"lettre":"Comparer","sens":"l'exponentielle bat toutes les puissances"}],"textes":["Pour un quotient de polynômes : on factorise par le terme le plus fort."]},{"titre":"Exemple","textes":["f(x) = (2x + 1) ÷ (x − 3).","En +∞ : on factorise par x, la limite est 2. Asymptote y = 2.","En 3, par la droite : 7 ÷ 0^{+} donne +∞. Asymptote x = 3."],"piege":"Près d'une valeur interdite, étudie le signe : à gauche et à droite, la limite peut changer."},{"titre":"Pour le bac","lettres":[{"lettre":"e^{x}","sens":"0 en −∞, +∞ en +∞"},{"lettre":"x e^{x}","sens":"0 en −∞"},{"lettre":"Composée","sens":"on calcule la limite de l'intérieur d'abord"}],"textes":["Une courbe peut couper une asymptote horizontale. Elle ne coupe jamais une asymptote verticale."]}],"pointsCles":["1/x devient très petit","jamais égal à 0","l'axe est une asymptote"],"autrement":"Une route droite vers l'horizon : ses bords ont l'air de se toucher, mais ils ne se rejoignent jamais.","exercice":{"question":"Quelle est la limite de f(x) = (x² + 1) ÷ e^{x} en +∞ ?","solution":["C'est ∞ ÷ ∞ : une forme indéterminée.","On coupe : x² ÷ e^{x} + 1 ÷ e^{x}.","Par croissances comparées, chaque morceau tend vers 0. La limite est 0."]}},"numero":3}]],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-3","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"limites-de-fonctions","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/1ikjxjcpis7jj.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/1g6p_yctd-typ.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3n_e-aiy29i8m.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Limites de fonctions · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D, STMG et générale."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"yeT5JY-sZ0RSz_ORL9Dup"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

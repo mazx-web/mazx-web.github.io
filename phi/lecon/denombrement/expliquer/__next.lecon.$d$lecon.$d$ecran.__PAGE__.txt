@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/1g6p_yctd-typ.js"
+3:"/phi/_next/static/chunks/3n_e-aiy29i8m.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[9835,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/1ikjxjcpis7jj.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"denombrement","nom":"Dénombrer","matiere":"maths-generale","chapitre":"espace-et-denombrement","phrase":"Compter sans tout écrire.","objet":"cadenasacode","question":"Un cadenas a 3 roues, avec les chiffres de 0 à 9. Combien de codes possibles ?","reponses":["30","1 000"],"bonneReponse":1,"explication":"Pour chaque chiffre de la première roue, il y a 10 choix sur la deuxième, puis 10 sur la troisième. 10 × 10 × 10 = 1 000.","motDuCours":"k-uplet","formule":"n^{k}","debutDeReponse":"Il y a 1 000 codes parce que…","reponseModele":"À chaque roue, on a 10 choix, et les choix se multiplient. Avec 3 roues : 10 × 10 × 10 = 1 000 codes.","cours":[{"titre":"L'idée","textes":["On ne compte pas les cas un par un. On compte les choix, étape par étape.","« Et ensuite » : on multiplie. « Ou bien » : on additionne, si les cas ne se mélangent pas."]},{"titre":"La formule","formule":"n^{k}   ou   n × (n − 1) × …","lettres":[{"lettre":"n^{k}","sens":"k choix parmi n, avec répétition"},{"lettre":"n × (n − 1) × …","sens":"k facteurs : sans répétition, l'ordre compte"},{"lettre":"n!","sens":"n × (n − 1) × … × 1 : tous les ordres de n objets"}],"textes":["Un ensemble de n éléments a 2^{n} parties : chaque élément est dedans ou dehors."]},{"titre":"Exemple","textes":["Podium de 3 personnes parmi 8 : 8 × 7 × 6 = 336.","Ranger 5 livres : 5! = 5 × 4 × 3 × 2 × 1 = 120 façons.","Choisir ses garnitures parmi 6, autant qu'on veut : 2^{6} = 64 pizzas."],"piege":"Avant de calculer, demande-toi : l'ordre compte-t-il ? Peut-on répéter ?"},{"titre":"Pour le bac","lettres":[{"lettre":"k-uplet","sens":"une liste ordonnée, avec répétition possible"},{"lettre":"Arrangement","sens":"une liste ordonnée, sans répétition"},{"lettre":"Permutation","sens":"un ordre de tous les éléments : n!"}],"textes":["Dessine le début de l'arbre : il montre s'il faut multiplier."]}],"pointsCles":["10 choix par roue","les choix se multiplient","10 × 10 × 10"],"autrement":"3 pulls et 4 pantalons font 12 tenues : chaque pull va avec chacun des 4 pantalons.","exercice":{"question":"Un mot de passe a 2 lettres différentes, puis 2 chiffres quelconques. Combien de mots de passe possibles ?","solution":["Première lettre : 26 choix. Deuxième, différente : 25 choix.","Chaque chiffre : 10 choix, donc 10 × 10 = 100.","26 × 25 × 100 = 65 000 mots de passe."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"expliquer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"denombrement","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/1ikjxjcpis7jj.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/1g6p_yctd-typ.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3n_e-aiy29i8m.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Dénombrer · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D, STMG et générale."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"yeT5JY-sZ0RSz_ORL9Dup"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

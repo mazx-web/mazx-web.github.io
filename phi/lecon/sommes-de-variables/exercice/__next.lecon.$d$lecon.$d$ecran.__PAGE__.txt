@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/1g6p_yctd-typ.js"
+3:"/phi/_next/static/chunks/3n_e-aiy29i8m.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[94475,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/1ikjxjcpis7jj.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"sommes-de-variables","nom":"Sommes de variables","matiere":"maths-generale","chapitre":"probabilites-generale","phrase":"Additionner du hasard.","objet":"des","question":"On lance deux dés. La moyenne d'un dé est 3,5. Quelle est la moyenne de la somme ?","reponses":["7","12"],"bonneReponse":0,"explication":"Les moyennes s'additionnent : 3,5 + 3,5 = 7. Ça marche toujours, même si les deux hasards sont liés.","motDuCours":"linéarité","formule":"E(X + Y) = E(X) + E(Y)","debutDeReponse":"La moyenne est 7 parce que…","reponseModele":"L'espérance d'une somme est la somme des espérances. Chaque dé a une moyenne de 3,5, donc 3,5 + 3,5 = 7.","cours":[{"titre":"L'idée","textes":["Une variable compliquée est souvent une somme de variables simples.","Les espérances s'additionnent toujours. Les variances, seulement si les variables sont indépendantes."]},{"titre":"La formule","formule":"V(X + Y) = V(X) + V(Y)","lettres":[{"lettre":"E(aX)","sens":"a E(X)"},{"lettre":"V(aX)","sens":"a² V(X)"},{"lettre":"Écart type","sens":"σ = √V"}],"textes":["Pour un échantillon : S_{n} = X_{1} + … + X_{n} et M_{n} = S_{n}/n.","E(M_{n}) = E(X) et V(M_{n}) = V(X)/n."]},{"titre":"Exemple","textes":["Un dé : E = 3,5 et V = 35/12 ≈ 2,92.","Somme de 10 dés : E = 35, V ≈ 29,2, σ ≈ 5,4.","Moyenne de 10 dés : E = 3,5, V ≈ 0,292, σ ≈ 0,54."],"piege":"Les écarts types ne s'additionnent pas. Ce sont les variances qui s'additionnent."},{"titre":"Pour le bac","lettres":[{"lettre":"Bernoulli","sens":"E = p, V = p(1 − p)"},{"lettre":"Binomiale","sens":"somme de n Bernoulli : E = np, V = np(1 − p)"},{"lettre":"M_{n}","sens":"même moyenne, mais σ divisé par √n"}],"textes":["Précise « indépendantes » avant d'additionner des variances : c'est attendu."]}],"pointsCles":["les espérances s'additionnent","3,5 pour chaque dé","3,5 + 3,5 = 7"],"autrement":"Si tu gagnes en moyenne 5 € par jour et ton amie 8 €, à deux vous gagnez 13 € par jour en moyenne.","exercice":{"question":"X et Y sont indépendantes, avec V(X) = 9 et V(Y) = 16. Quel est l'écart type de X + Y ?","solution":["V(X + Y) = 9 + 16 = 25.","σ = √25 = 5.","Attention : 3 + 4 = 7 serait faux."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"exercice","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"sommes-de-variables","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/1ikjxjcpis7jj.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/1g6p_yctd-typ.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3n_e-aiy29i8m.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sommes de variables · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D, STMG et générale."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"yeT5JY-sZ0RSz_ORL9Dup"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

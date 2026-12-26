@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/1g6p_yctd-typ.js"
+3:"/phi/_next/static/chunks/3n_e-aiy29i8m.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[87412,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/1ikjxjcpis7jj.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"loi-binomiale-generale","nom":"Loi binomiale","matiere":"maths-generale","chapitre":"probabilites-generale","phrase":"Compter les succès.","objet":"galton","question":"Tu réponds au hasard à 10 questions vrai-faux. Avoir exactement 5 bonnes réponses, c'est…","reponses":["une chance sur deux","environ une chance sur quatre"],"bonneReponse":1,"explication":"5 est le résultat le plus probable, mais il y en a dix autres possibles. (10 5) ÷ 2^{10} = 252 ÷ 1 024 ≈ 0,25.","motDuCours":"loi binomiale","formule":"P(X = k) = (n k) p^{k} (1 − p)^{n−k}","debutDeReponse":"C'est environ une chance sur quatre parce que…","reponseModele":"Il y a 1 024 façons de répondre, et 252 donnent 5 bonnes réponses. 252 ÷ 1 024 ≈ 0,25.","cours":[{"titre":"L'idée","textes":["On répète n fois la même épreuve à deux issues, sans influence d'une fois sur l'autre. C'est un schéma de Bernoulli.","X compte les succès : X suit la loi binomiale B(n ; p)."]},{"titre":"La formule","formule":"P(X = k) = (n k) p^{k} (1 − p)^{n−k}","lettres":[{"lettre":"n","sens":"le nombre d'épreuves"},{"lettre":"p","sens":"la probabilité d'un succès"},{"lettre":"(n k)","sens":"le nombre de chemins à k succès"}],"textes":["Espérance : n p. Variance : n p (1 − p)."]},{"titre":"Exemple","textes":["Un tir réussit 7 fois sur 10. On tire 4 fois.","P(X = 3) = 4 × 0,7³ × 0,3 = 0,4116.","P(X ≥ 1) = 1 − 0,3^{4} = 0,9919."],"piege":"« Au moins un » : passe par le contraire, « aucun »."},{"titre":"Pour le bac","lettres":[{"lettre":"Justifier","sens":"répétées, identiques, indépendantes, deux issues"},{"lettre":"P(X ≤ k)","sens":"à la calculatrice, en mode cumulé"},{"lettre":"P(X > k)","sens":"1 − P(X ≤ k)"}],"textes":["Seuil : on augmente k ou n jusqu'à dépasser la valeur voulue, à la calculatrice ou en Python."]}],"pointsCles":["1 024 façons de répondre","252 donnent 5 bonnes réponses","environ 0,25"],"autrement":"Sur une planche de Galton, beaucoup de billes tombent au milieu, mais pas la moitié dans une seule case.","exercice":{"question":"Un avion a 100 places. On vend 102 billets. Chaque personne vient avec une probabilité de 0,9. Combien de personnes attend-on en moyenne, et quel est l'écart type ?","solution":["X suit la loi B(102 ; 0,9).","Espérance : 102 × 0,9 = 91,8 personnes.","Écart type : √(102 × 0,9 × 0,1) = √9,18 ≈ 3,03."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"explication","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"loi-binomiale-generale","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/1ikjxjcpis7jj.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/1g6p_yctd-typ.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3n_e-aiy29i8m.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Loi binomiale · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D, STMG et générale."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"yeT5JY-sZ0RSz_ORL9Dup"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

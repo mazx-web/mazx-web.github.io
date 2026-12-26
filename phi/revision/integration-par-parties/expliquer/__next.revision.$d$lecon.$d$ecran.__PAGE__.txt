@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/1g6p_yctd-typ.js"
+3:"/phi/_next/static/chunks/3n_e-aiy29i8m.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[9835,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/1ikjxjcpis7jj.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"integration-par-parties","nom":"Intégration par parties","matiere":"maths-generale","chapitre":"integrales-et-equations","phrase":"Échanger une intégrale contre une autre.","objet":"puzzle","question":"Pour intégrer x e^{x}, on peut dériver un des deux morceaux. Lequel ?","reponses":["x, car sa dérivée est plus simple","e^{x}, car il ne change pas"],"bonneReponse":0,"explication":"La dérivée de x vaut 1 : le x disparaît, et il reste une intégrale facile. Avec l'autre choix, tout devient plus compliqué.","motDuCours":"par parties","formule":"∫ u' v = [u v] − ∫ u v'","debutDeReponse":"On dérive x parce que…","reponseModele":"En dérivant x, on obtient 1. La nouvelle intégrale ne contient plus que e^{x}, qu'on sait calculer.","cours":[{"titre":"L'idée","textes":["La formule vient de la dérivée d'un produit : (uv)' = u'v + uv'.","On échange une intégrale difficile contre une plus simple."]},{"titre":"La formule","formule":"∫_{a}^{b} u' v = [u v]_{a}^{b} − ∫_{a}^{b} u v'","lettres":[{"lettre":"u'","sens":"le morceau qu'on sait intégrer"},{"lettre":"v","sens":"le morceau qu'on veut dériver"},{"lettre":"[u v]","sens":"u(b)v(b) − u(a)v(a)"}],"textes":["À dériver en premier : ln, puis les polynômes. À intégrer : e^{x}, sin, cos."]},{"titre":"Exemple","textes":["∫_{0}^{1} x e^{x} dx. On prend v = x et u' = e^{x}.","[x e^{x}] entre 0 et 1 = e. Et ∫_{0}^{1} e^{x} dx = e − 1.","Résultat : e − (e − 1) = 1."],"piege":"N'oublie pas le signe moins devant la deuxième intégrale."},{"titre":"Pour le bac","lettres":[{"lettre":"∫ ln(x)","sens":"on écrit 1 × ln(x), avec u' = 1"},{"lettre":"Deux fois","sens":"pour x² e^{x}, on recommence"},{"lettre":"Suite I_{n}","sens":"elle donne I_{n+1} avec I_{n}"}],"textes":["Écris les quatre fonctions, u, u', v, v', avant d'appliquer la formule."]}],"pointsCles":["la dérivée de x vaut 1","le x disparaît","l'intégrale devient facile"],"autrement":"Pour déplacer un meuble lourd, tu le démontes : deux morceaux simples au lieu d'un gros.","exercice":{"question":"Calcule ∫_{1}^{e} ln(x) dx.","solution":["On prend u' = 1 et v = ln(x), donc u = x et v' = 1/x.","[x ln(x)] entre 1 et e = e − 0 = e.","∫_{1}^{e} 1 dx = e − 1. Résultat : e − (e − 1) = 1."]}},"mode":"revision"}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"expliquer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"integration-par-parties","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/1ikjxjcpis7jj.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/1g6p_yctd-typ.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3n_e-aiy29i8m.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Intégration par parties · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D, STMG et générale."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"yeT5JY-sZ0RSz_ORL9Dup"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

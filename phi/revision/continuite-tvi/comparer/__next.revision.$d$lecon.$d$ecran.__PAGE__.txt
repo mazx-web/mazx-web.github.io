@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/1g6p_yctd-typ.js"
+3:"/phi/_next/static/chunks/3n_e-aiy29i8m.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[14244,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/1ikjxjcpis7jj.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"continuite-tvi","nom":"Continuité et TVI","matiere":"maths-generale","chapitre":"suites-et-limites","phrase":"Une courbe sans saut passe partout.","objet":"thermometre","question":"À 6 h il fait 4 °C, à midi 15 °C. Est-on sûr qu'il a fait exactement 10 °C entre-temps ?","reponses":["Oui, la température ne saute pas","Non, on ne peut pas savoir"],"bonneReponse":0,"explication":"La température est continue : pour aller de 4 à 15, elle passe par toutes les valeurs entre les deux, donc par 10.","motDuCours":"valeurs intermédiaires","formule":"f(x) = k","debutDeReponse":"Il a fait 10 °C parce que…","reponseModele":"La température change sans sauter. Comme 10 est entre 4 et 15, elle a forcément pris cette valeur au moins une fois.","cours":[{"titre":"L'idée","textes":["Une fonction continue se trace sans lever le crayon.","Si elle part de f(a) et arrive à f(b), elle passe par toutes les valeurs entre les deux. C'est le théorème des valeurs intermédiaires, ou TVI."]},{"titre":"La méthode","formule":"f(x) = k","lettres":[{"lettre":"Continue","sens":"la courbe n'a pas de saut"},{"lettre":"k entre f(a) et f(b)","sens":"il y a au moins une solution"},{"lettre":"Strictement monotone","sens":"il y a une seule solution"}],"textes":["Une fonction dérivable est continue. L'inverse est faux : |x| est continue en 0, mais pas dérivable."]},{"titre":"Exemple","textes":["f(x) = x³ + x − 1 sur [0 ; 1].","f est continue, et f'(x) = 3x² + 1 > 0 : elle est strictement croissante.","f(0) = −1 et f(1) = 1 : l'équation f(x) = 0 a une seule solution, proche de 0,68."],"piege":"Sans la stricte monotonie, tu n'as pas le droit de dire « une seule »."},{"titre":"Pour le bac","lettres":[{"lettre":"Dichotomie","sens":"on coupe l'intervalle en deux, on garde la bonne moitié"},{"lettre":"Rédaction","sens":"continue, strictement monotone, k entre f(a) et f(b)"}],"textes":["À chaque étape de dichotomie, l'intervalle est divisé par 2. En 10 étapes, il est environ 1 000 fois plus petit."]}],"pointsCles":["la température ne saute pas","10 est entre 4 et 15","elle passe par toutes les valeurs"],"autrement":"Tu montes du rez-de-chaussée au 3e par une rampe : tu passes forcément à la hauteur du 2e.","exercice":{"question":"f(x) = x³ + x − 1. Sa racine est-elle dans [0,6 ; 0,7] ?","solution":["f(0,6) = 0,216 + 0,6 − 1 = −0,184.","f(0,7) = 0,343 + 0,7 − 1 = 0,043.","Le signe change et f est continue : oui, la solution est entre 0,6 et 0,7."]}},"mode":"revision"}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"comparer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"continuite-tvi","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/1ikjxjcpis7jj.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/1g6p_yctd-typ.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3n_e-aiy29i8m.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Continuité et TVI · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D, STMG et générale."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"yeT5JY-sZ0RSz_ORL9Dup"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"
