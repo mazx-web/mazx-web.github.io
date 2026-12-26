@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25duo8epbucgk.js"
+3:"/phi/_next/static/chunks/3w4_d94x26qc3.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[14244,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"soutenements","nom":"Soutènements","matiere":"2i2d","chapitre":"ac","phrase":"Retenir la terre et l'eau.","objet":"barrage","question":"Un barrage retient de l'eau. Où doit-il être le plus épais ?","reponses":["En haut","En bas"],"bonneReponse":1,"explication":"La pression augmente avec la profondeur. En bas, l'eau pousse beaucoup plus fort. Pour un mur qui retient de la terre, c'est pareil.","motDuCours":"poussée","formule":"F = ½ × p × h","debutDeReponse":"Il est plus épais en bas parce que…","reponseModele":"Plus on descend, plus il y a d'eau au-dessus, donc plus la pression est grande. Le bas du barrage reçoit la poussée la plus forte. Il doit être plus épais pour résister.","cours":[{"titre":"L'idée","textes":["Un tas de terre veut s'étaler. Si on le coupe à la verticale, il pousse sur le mur qui le retient.","Le mur ne doit ni glisser, ni basculer, ni casser."]},{"titre":"Les formules","formule":"p = K × γ × h","lettres":[{"lettre":"p","sens":"pression en bas, en kN/m²"},{"lettre":"K","sens":"environ 1/3 pour la terre, 1 pour l'eau"},{"lettre":"γ","sens":"poids par m³ : 18 pour la terre, 10 pour l'eau, en kN/m³"},{"lettre":"h","sens":"hauteur retenue, en m"}],"textes":["Poussée par mètre de mur : F = ½ × p × h."]},{"titre":"Exemple","textes":["Un mur retient 3 m de terre.","En bas : p = 1/3 × 18 × 3 = 18 kN/m².","F = 0,5 × 18 × 3 = 27 kN par mètre de mur, à 1 m du bas (h ÷ 3)."],"piege":"Si l'eau de pluie s'accumule derrière le mur, elle pousse en plus. Il faut toujours un drainage."},{"titre":"Pour le bac","lettres":[{"lettre":"Mur poids","sens":"lourd et épais, il tient par sa masse"},{"lettre":"Mur en L","sens":"la terre appuie sur son pied et le retient"},{"lettre":"Paroi moulée","sens":"coulée dans le sol avant de creuser"},{"lettre":"Terre armée","sens":"des bandes tiennent la terre"}],"textes":["Hauteur doublée : la poussée est multipliée par 4."]}],"pointsCles":["la pression augmente avec la profondeur","en bas, ça pousse plus fort","il faut donc plus d'épaisseur"],"autrement":"Perce une bouteille d'eau en haut et en bas. Le jet du bas va bien plus loin : l'eau y est plus pressée.","exercice":{"question":"Un parking est creusé à 4 m de profondeur. Quelle est la poussée de la terre par mètre de mur ? Et si l'eau monte aussi jusqu'en haut ? Compte l'eau seule.","solution":["Terre : p = 1/3 × 18 × 4 = 24 kN/m². F = 0,5 × 24 × 4 = 48 kN par mètre.","Eau : p = 10 × 4 = 40 kN/m². F = 0,5 × 40 × 4 = 80 kN par mètre.","L'eau pousse plus fort que la terre : le drainage est essentiel."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"comparer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"soutenements","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25duo8epbucgk.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3w4_d94x26qc3.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Soutènements · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"KKACujlRFjXOYYg_CVkH7"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

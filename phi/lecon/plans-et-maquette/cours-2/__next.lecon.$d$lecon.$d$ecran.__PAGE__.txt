@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25duo8epbucgk.js"
+3:"/phi/_next/static/chunks/3w4_d94x26qc3.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[90887,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-2",{"lecon":{"id":"plans-et-maquette","nom":"Plans et maquette","matiere":"2i2d","chapitre":"ac","phrase":"Tout un bâtiment sur une feuille.","objet":"plan","question":"Sur un plan au 1/50, une porte mesure 1,8 cm. Quelle est sa vraie largeur ?","reponses":["90 cm","1,80 m"],"bonneReponse":0,"explication":"Au 1/50, tout est dessiné 50 fois plus petit. On multiplie donc par 50 : 1,8 × 50 = 90 cm.","motDuCours":"échelle","formule":"réel = plan × échelle","debutDeReponse":"Elle fait 90 cm parce que…","reponseModele":"L'échelle 1/50 veut dire que le dessin est 50 fois plus petit que la réalité. Je multiplie la mesure du plan par 50 : 1,8 × 50 = 90 cm.","cours":[{"titre":"L'idée","textes":["Un plan montre le bâtiment coupé à environ 1 m du sol, vu de dessus. Une coupe le montre tranché de haut en bas.","La maquette numérique fait mieux : c'est le bâtiment complet en 3D, avec toutes ses informations."]},{"titre":"La formule","formule":"réel = plan × échelle","lettres":[{"lettre":"1/500","sens":"plan de masse : le terrain"},{"lettre":"1/100 ou 1/50","sens":"plan d'étage"},{"lettre":"1/20 ou 1/10","sens":"détail : une fenêtre, un joint"},{"lettre":"Altitude","sens":"un niveau +3,00 est à 3 m au-dessus du zéro"}],"textes":[]},{"titre":"Exemple","textes":["Un séjour mesure 12 cm sur 8 cm, au 1/50.","En vrai : 12 × 50 = 600 cm et 8 × 50 = 400 cm.","Surface : 6 × 4 = 24 m²."],"piege":"Convertis les longueurs avant de calculer la surface. Au 1/50, une surface est 2 500 fois plus petite."},{"titre":"Pour le bac","lettres":[{"lettre":"BIM","sens":"une seule maquette, partagée par tous les métiers"},{"lettre":"Objet BIM","sens":"un mur sait son épaisseur, sa matière, son prix"},{"lettre":"Conflit","sens":"un tuyau traverse une poutre : le logiciel le signale"},{"lettre":"Visite virtuelle","sens":"vérifier les passages, la lumière, la sécurité"}],"textes":["Format d'échange entre logiciels : IFC."]}],"pointsCles":["le dessin est 50 fois plus petit","on multiplie par 50","1,8 × 50 = 90 cm"],"autrement":"Une petite voiture au 1/43 est 43 fois plus petite que la vraie. Un plan, c'est la même idée, mais à plat.","exercice":{"question":"Une rampe d'accès monte de 40 cm. Sa pente ne doit pas dépasser 5 %. Quelle longueur minimum ? Combien sur un plan au 1/100 ?","solution":["Pente = hauteur ÷ longueur, donc longueur = hauteur ÷ pente.","Longueur : 0,40 ÷ 0,05 = 8 m.","Sur le plan : 800 cm ÷ 100 = 8 cm."]}},"numero":2}]],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-2","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"plans-et-maquette","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25duo8epbucgk.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3w4_d94x26qc3.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Plans et maquette · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"KKACujlRFjXOYYg_CVkH7"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

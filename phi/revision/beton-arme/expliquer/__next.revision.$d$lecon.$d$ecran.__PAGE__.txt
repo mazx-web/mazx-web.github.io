@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25duo8epbucgk.js"
+3:"/phi/_next/static/chunks/3w4_d94x26qc3.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[9835,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"beton-arme","nom":"Béton armé","matiere":"2i2d","chapitre":"ac","phrase":"Deux matériaux qui s'entraident.","objet":"betonniere","question":"Une poutre en béton est posée sur deux poteaux. Où met-on les barres d'acier ?","reponses":["Surtout en haut","Surtout en bas"],"bonneReponse":1,"explication":"Quand la poutre plie, le bas s'étire et le haut se comprime. Le béton résiste très mal à l'étirement : l'acier le fait à sa place.","motDuCours":"armatures","formule":"M = q × L² ÷ 8","debutDeReponse":"On les met en bas parce que…","reponseModele":"Sous la charge, le bas de la poutre s'étire. Le béton supporte bien la compression, mais il se fissure vite quand on le tire. L'acier résiste très bien à la traction : on le place donc en bas.","cours":[{"titre":"L'idée","textes":["Le béton est fort en compression, mais environ 10 fois plus faible en traction.","L'acier est fort dans les deux cas, mais il est cher et il rouille. Dans le béton, il est protégé."]},{"titre":"La formule","formule":"M = q × L² ÷ 8","lettres":[{"lettre":"M","sens":"moment de flexion au milieu, en kN·m"},{"lettre":"q","sens":"charge par mètre, en kN/m"},{"lettre":"L","sens":"portée, en m"}],"textes":["Elle vaut pour une poutre posée sur deux appuis, avec une charge répartie. Plus M est grand, plus il faut d'acier."]},{"titre":"Exemple","textes":["Une poutre de 6 m porte 20 kN par mètre.","M = 20 × 6² ÷ 8 = 90 kN·m.","Avec une portée de 3 m, on aurait 22,5 kN·m : 4 fois moins."],"piege":"Pour un balcon, c'est l'inverse : le haut est tiré. Les aciers vont en haut."},{"titre":"Pour le bac","textes":["Essai d'écrasement : on casse un cylindre de béton après 28 jours. Résistance = force ÷ surface.","Un béton C25/30 résiste à 25 MPa sur cylindre et à 30 MPa sur cube.","Enrobage : quelques centimètres de béton autour de l'acier, contre la rouille et le feu."]}],"pointsCles":["le bas s'étire","le béton résiste mal à la traction","l'acier la reprend"],"autrement":"Plie une gomme entre tes doigts : les fissures s'ouvrent du côté qui s'étire. C'est là qu'il faut coudre.","exercice":{"question":"Une poutre de 5 m porte 16 kN par mètre. Les aciers sont à 0,4 m de la zone comprimée. Ils peuvent travailler à 435 MPa. Quelle section d'acier faut-il ?","solution":["M = 16 × 5² ÷ 8 = 50 kN·m.","Force dans les aciers : 50 ÷ 0,4 = 125 kN = 125 000 N.","Section : 125 000 ÷ 435 ≈ 287 mm²."]}},"mode":"revision"}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"expliquer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"beton-arme","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25duo8epbucgk.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3w4_d94x26qc3.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Béton armé · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"KKACujlRFjXOYYg_CVkH7"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

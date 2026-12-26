@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25duo8epbucgk.js"
+3:"/phi/_next/static/chunks/3w4_d94x26qc3.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[14244,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"fondations","nom":"Fondations","matiere":"2i2d","chapitre":"ac","phrase":"Ne pas s'enfoncer.","objet":"raquettes","question":"Pourquoi met-on des raquettes pour marcher dans la neige ?","reponses":["Le poids est mieux étalé","Elles rendent plus léger"],"bonneReponse":0,"explication":"Ton poids ne change pas. Mais il est réparti sur une plus grande surface. Chaque cm² de neige porte moins, donc tu t'enfonces moins.","motDuCours":"semelle","formule":"S = F ÷ σ","debutDeReponse":"On s'enfonce moins parce que…","reponseModele":"Le poids reste le même, mais la surface est bien plus grande. La pression sur la neige est donc plus petite. Une fondation fait la même chose pour un bâtiment.","cours":[{"titre":"L'idée","textes":["Un poteau est petit et porte beaucoup : seul, il percerait le sol. On élargit donc sa base avec une semelle.","Il faut aussi descendre assez bas pour éviter le gel, qui soulève le sol."]},{"titre":"La formule","formule":"S = F ÷ σ","lettres":[{"lettre":"S","sens":"surface de la semelle, en m²"},{"lettre":"F","sens":"charge qui arrive, en kN"},{"lettre":"σ","sens":"ce que le sol supporte, en kN/m²"}],"textes":["Ordre de grandeur : 200 kN/m² pour un sol moyen. 0,1 MPa = 100 kN/m²."]},{"titre":"Exemple","textes":["Un poteau apporte 320 kN. Le sol supporte 200 kN/m².","S = 320 ÷ 200 = 1,6 m².","Semelle carrée : côté = √1,6 ≈ 1,27 m. On prend 1,30 m."],"piege":"On arrondit toujours au-dessus. Et la semelle pèse aussi : il faut l'ajouter à la charge."},{"titre":"Pour le bac","lettres":[{"lettre":"Semelle isolée","sens":"sous un poteau"},{"lettre":"Semelle filante","sens":"sous un mur"},{"lettre":"Radier","sens":"une dalle sous tout le bâtiment"},{"lettre":"Pieux","sens":"longs, jusqu'au sol dur"}],"textes":["Superficielles si le bon sol est proche, profondes s'il est loin.","L'étude de sol donne la valeur de σ. Si un côté s'enfonce plus, les murs se fissurent."]}],"pointsCles":["le poids ne change pas","la surface est plus grande","la pression est plus petite"],"autrement":"Un talon aiguille marque le parquet, pas une basket. Même personne, mais pas la même surface.","exercice":{"question":"Un mur apporte 90 kN par mètre de longueur. Le sol supporte 150 kN/m². Quelle largeur de semelle filante ? Et si le sol ne supporte que 100 kN/m² ?","solution":["Pour 1 m de mur : S = 90 ÷ 150 = 0,60 m².","La semelle fait donc 0,60 m de large.","Avec 100 kN/m² : 90 ÷ 100 = 0,90 m de large."]}},"mode":"revision"}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"comparer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"fondations","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25duo8epbucgk.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3w4_d94x26qc3.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Fondations · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"KKACujlRFjXOYYg_CVkH7"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

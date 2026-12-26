@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25duo8epbucgk.js"
+3:"/phi/_next/static/chunks/3w4_d94x26qc3.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[9835,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"projet-de-construction","nom":"Projet de construction","matiere":"2i2d","chapitre":"ac","phrase":"Du premier dessin à la remise des clés.","objet":"grue","question":"On veut déplacer un mur. À quel moment est-ce le moins cher ?","reponses":["Pendant le chantier","Sur le plan"],"bonneReponse":1,"explication":"Sur le plan, il suffit de redessiner. Sur le chantier, il faut casser, évacuer et refaire. Plus on avance, plus un changement coûte cher.","motDuCours":"phases d'un projet","debutDeReponse":"C'est sur le plan parce que…","reponseModele":"Sur le plan, changer un mur demande seulement de redessiner. Pendant le chantier, il faut démolir, évacuer et reconstruire. Un changement coûte de plus en plus cher quand le projet avance.","cours":[{"titre":"L'idée","textes":["Un bâtiment coûte cher et dure longtemps. On ne fait donc pas tout d'un coup : on précise le projet étape par étape.","À chaque étape, on vérifie le besoin, le budget et les règles avant de continuer."]},{"titre":"Qui fait quoi ?","lettres":[{"lettre":"Maître d'ouvrage","sens":"le client : il commande et il paie"},{"lettre":"Maître d'œuvre","sens":"l'architecte : il conçoit et suit le chantier"},{"lettre":"Bureau d'études","sens":"il calcule la structure et l'énergie"},{"lettre":"Entreprises","sens":"elles construisent"},{"lettre":"Contrôleur, coordonnateur","sens":"ils vérifient la solidité et la sécurité"}],"textes":[]},{"titre":"Exemple","textes":["Une ville veut une école. La ville est le maître d'ouvrage.","Avant-projet sommaire (APS) : les grandes idées. Avant-projet détaillé (APD) : les plans précis et le prix.","Puis consultation des entreprises, exécution, réception."],"piege":"Maître d'ouvrage et maître d'œuvre : ce n'est pas la même personne. L'ouvrage, c'est ce qu'on commande."},{"titre":"Pour le bac","textes":["Les règles à respecter : plan local d'urbanisme, permis de construire, accessibilité, incendie, énergie (RE2020).","Pour justifier un choix : cite l'exigence, donne la valeur du projet, compare, conclus.","Le planning est un diagramme de Gantt. Le chemin critique donne la durée."]}],"pointsCles":["sur le plan, on redessine","sur le chantier, on casse et on refait","plus on avance, plus ça coûte"],"autrement":"Changer une phrase dans un brouillon, c'est facile. La changer quand le livre est imprimé, il faut tout réimprimer.","exercice":{"question":"Un projet est estimé à 800 000 €. Le mur à déplacer coûte 300 € au stade du plan, et 12 000 € au stade du chantier. Combien de fois plus ? Quelle part du budget ?","solution":["12 000 ÷ 300 = 40 fois plus cher.","12 000 ÷ 800 000 = 0,015.","Cela fait 1,5 % du budget, pour un seul mur."]}},"mode":"revision"}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"expliquer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"projet-de-construction","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25duo8epbucgk.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3w4_d94x26qc3.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Projet de construction · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"KKACujlRFjXOYYg_CVkH7"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

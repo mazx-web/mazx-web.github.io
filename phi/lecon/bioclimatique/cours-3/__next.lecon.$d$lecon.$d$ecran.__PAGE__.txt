@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25duo8epbucgk.js"
+3:"/phi/_next/static/chunks/3w4_d94x26qc3.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[90887,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-3",{"lecon":{"id":"bioclimatique","nom":"Bioclimatique","matiere":"2i2d","chapitre":"ac","phrase":"Construire avec le soleil.","objet":"tournesol","question":"En France, de quel côté mettre les grandes fenêtres pour profiter du soleil d'hiver ?","reponses":["Au nord","Au sud"],"bonneReponse":1,"explication":"En hiver, le soleil reste bas, au sud. Il entre loin dans la pièce et la chauffe. En été, il est haut : un petit toit suffit pour l'arrêter.","motDuCours":"apports solaires","formule":"ombre = débord × tan(hauteur du soleil)","debutDeReponse":"On les met au sud parce que…","reponseModele":"En hiver, le soleil est bas et au sud. Ses rayons entrent par les fenêtres et chauffent la pièce gratuitement. En été, il est haut, et une casquette au-dessus de la fenêtre le bloque.","cours":[{"titre":"L'idée","textes":["Avant d'ajouter des machines, on utilise ce que le lieu donne : soleil, vent, arbres, terrain.","Une maison bioclimatique capte la chaleur en hiver, la garde, et s'en protège en été."]},{"titre":"Les formules","formule":"ombre = débord × tan(hauteur du soleil)","lettres":[{"lettre":"Été, à midi","sens":"hauteur = 90° − latitude + 23,4°"},{"lettre":"Hiver, à midi","sens":"hauteur = 90° − latitude − 23,4°"},{"lettre":"débord","sens":"ce qui dépasse du mur, en m"}],"textes":["L'ombre se mesure vers le bas, à partir du débord."]},{"titre":"Exemple","textes":["À Paris, latitude 49°. Été : 90 − 49 + 23,4 = 64,4°. Hiver : 17,6°.","Pour protéger une fenêtre de 2 m en été : débord = 2 ÷ tan 64,4° ≈ 0,96 m.","En hiver, l'ombre fait 0,96 × tan 17,6° ≈ 0,30 m : le soleil entre."],"piege":"À l'est et à l'ouest, le soleil est bas, même en été. Une casquette ne suffit pas : il faut des volets."},{"titre":"Pour le bac","lettres":[{"lettre":"Compacité","sens":"moins de surface dehors, moins de pertes"},{"lettre":"Inertie","sens":"des murs lourds gardent la fraîcheur ou la chaleur"},{"lettre":"Pièces tampons","sens":"garage et cellier au nord"},{"lettre":"Ventilation naturelle","sens":"ouvrir la nuit, des deux côtés"},{"lettre":"Végétation","sens":"un arbre à feuilles fait de l'ombre l'été seulement"}],"textes":[]}],"pointsCles":["en hiver, le soleil est bas au sud","il entre et chauffe","en été, une casquette le bloque"],"autrement":"Un chat change de place : au soleil derrière la vitre en hiver, sous un arbre en été. La maison ne bouge pas, alors on la dessine bien.","exercice":{"question":"À Lyon, on prend une latitude de 45°. Une casquette dépasse de 0,80 m. Quelle ombre fait-elle en été et en hiver, à midi ? La fenêtre mesure 2 m.","solution":["Hauteur du soleil : 68,4° en été, 21,6° en hiver.","Été : 0,80 × tan 68,4° ≈ 2,02 m. Toute la fenêtre est à l'ombre.","Hiver : 0,80 × tan 21,6° ≈ 0,32 m. Presque tout le soleil entre."]}},"numero":3}]],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-3","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"bioclimatique","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25duo8epbucgk.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3w4_d94x26qc3.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Bioclimatique · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"KKACujlRFjXOYYg_CVkH7"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

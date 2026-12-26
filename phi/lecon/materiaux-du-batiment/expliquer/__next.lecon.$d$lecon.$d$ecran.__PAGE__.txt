@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25duo8epbucgk.js"
+3:"/phi/_next/static/chunks/3w4_d94x26qc3.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[9835,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"materiaux-du-batiment","nom":"Bois, acier, béton","matiere":"2i2d","chapitre":"ac","phrase":"Trois matières, trois caractères.","objet":"cabane","question":"Dans un incendie, qui tient le plus longtemps ?","reponses":["Une grosse poutre en bois","Une poutre en acier nue"],"bonneReponse":0,"explication":"Le bois brûle lentement, et le charbon de la surface protège le cœur. L'acier ne brûle pas, mais il devient mou vers 600 °C et plie.","motDuCours":"résistance au feu","formule":"m = ρ × V","debutDeReponse":"C'est la grosse poutre en bois parce que…","reponseModele":"Le bois brûle seulement en surface, et la couche de charbon protège l'intérieur, qui reste solide. L'acier chauffe vite dans toute son épaisseur. Vers 600 °C, il perd plus de la moitié de sa résistance.","cours":[{"titre":"L'idée","textes":["Aucun matériau n'est le meilleur partout. On choisit selon la portée, le poids, le feu, le prix, le délai et le climat.","Souvent, on les mélange : béton pour les fondations, bois pour les étages."]},{"titre":"Comparer","lettres":[{"lettre":"Béton","sens":"2 500 kg/m³, fort en compression, lourd, se coule en toute forme"},{"lettre":"Acier","sens":"7 850 kg/m³, très fort, portées longues, craint la rouille et le feu"},{"lettre":"Bois","sens":"environ 450 kg/m³, léger, isolant, craint l'eau et les insectes"}],"textes":[]},{"titre":"Exemple","formule":"m = ρ × V","textes":["Une poutre de 6 m en béton, 30 × 50 cm : 0,9 m³, donc 2 250 kg.","La même portée en bois, 20 × 50 cm : 0,6 m³, donc 270 kg.","Plus légère à transporter, et des fondations plus petites."],"piege":"Compare à service égal : la même portée et la même charge, pas le même volume."},{"titre":"Pour le bac","textes":["Fabriquer du ciment et de l'acier émet beaucoup de CO₂. En grandissant, un arbre en absorbe : le bois le garde tant qu'il ne brûle pas.","Pour choisir : matrice avec des critères notés et des coefficients.","Protéger l'acier du feu : peinture qui gonfle, plâtre ou béton."]}],"pointsCles":["le bois brûle en surface","le charbon protège le cœur","l'acier devient mou en chauffant"],"autrement":"Une grosse bûche met des heures à brûler. Une cuillère en métal laissée dans la flamme est vite brûlante d'un bout à l'autre.","exercice":{"question":"Une poutre contient 270 kg de bois sec. La moitié est du carbone. 12 g de carbone viennent de 44 g de CO₂. Combien de CO₂ garde-t-elle ?","solution":["Carbone : 270 × 0,5 = 135 kg.","CO₂ : 135 × 44 ÷ 12 = 495 kg.","La poutre garde donc environ une demi-tonne de CO₂."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"expliquer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"materiaux-du-batiment","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25duo8epbucgk.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3w4_d94x26qc3.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Bois, acier, béton · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"KKACujlRFjXOYYg_CVkH7"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

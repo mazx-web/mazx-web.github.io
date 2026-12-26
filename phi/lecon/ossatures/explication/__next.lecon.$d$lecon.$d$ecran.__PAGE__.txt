@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25duo8epbucgk.js"
+3:"/phi/_next/static/chunks/3w4_d94x26qc3.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[87412,["$2","$3","$11"],"default"]
+15:"ViewportBoundary"
+16:I[97367,["$2","$3"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"ossatures","nom":"Ossatures","matiere":"2i2d","chapitre":"ac","phrase":"Le squelette du bâtiment.","objet":"pont","question":"Tu fixes des barres avec une vis à chaque coin. Quelle forme ne se déforme pas ?","reponses":["Le carré","Le triangle"],"bonneReponse":1,"explication":"Pousse un carré : il s'écrase en losange. Un triangle ne peut pas changer de forme, sauf si une barre s'allonge ou casse.","motDuCours":"treillis","debutDeReponse":"C'est le triangle parce que…","reponseModele":"Avec trois longueurs fixées, il n'existe qu'un seul triangle possible. Un carré peut devenir un losange sans changer la longueur de ses barres. C'est pour ça que les ponts sont pleins de triangles.","cours":[{"titre":"L'idée","textes":["L'ossature porte tout : le poids des étages, les gens, la neige, le vent. Elle emmène ces charges jusqu'au sol.","Les murs, eux, peuvent seulement séparer et isoler."]},{"titre":"Les éléments","lettres":[{"lettre":"Poteau","sens":"vertical, il est comprimé"},{"lettre":"Poutre","sens":"horizontale, elle fléchit"},{"lettre":"Portique","sens":"deux poteaux et une poutre, rigides ensemble"},{"lettre":"Treillis","sens":"des triangles de barres, léger et long"},{"lettre":"Voile","sens":"un mur porteur en béton"},{"lettre":"Câble","sens":"il ne travaille qu'en traction"}],"textes":[]},{"titre":"Exemple","formule":"h ≈ L ÷ 12 (béton) ou L ÷ 20 (acier)","lettres":[{"lettre":"h","sens":"hauteur de la poutre"},{"lettre":"L","sens":"portée, entre deux appuis"}],"textes":["Pour une portée de 6 m : 600 ÷ 12 = 50 cm en béton, 600 ÷ 20 = 30 cm en acier."],"piege":"C'est un premier ordre de grandeur. Il faut toujours vérifier ensuite par le calcul."},{"titre":"Pour le bac","textes":["Dans un treillis, les barres sont soit tirées, soit comprimées. Une barre tirée peut être très fine.","Une poutre continue, posée sur trois appuis, plie moins que deux poutres séparées : chaque côté aide l'autre.","Mais sur l'appui du milieu, c'est le dessus de la poutre qui est tiré."]}],"pointsCles":["un carré peut devenir un losange","un triangle a une seule forme possible","c'est la base du treillis"],"autrement":"Un tabouret à trois pieds ne boite jamais, même sur un sol bosselé. Trois points, c'est toujours stable. Trois barres, c'est pareil.","exercice":{"question":"Une passerelle franchit 18 m. Quelle hauteur de poutre prévoir en acier (L ÷ 20) ? Et avec un treillis (L ÷ 12) ? Le treillis est plus haut : quel est son intérêt ?","solution":["Poutre en acier : 18 ÷ 20 = 0,90 m.","Treillis : 18 ÷ 12 = 1,50 m.","Il est surtout fait de vide : il utilise moins d'acier, donc il est plus léger."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],"$L13"]}],"p":"$@14","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"explication","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"ossatures","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25duo8epbucgk.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3w4_d94x26qc3.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ossatures · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$8"}},"u":"$@1c","b":"KKACujlRFjXOYYg_CVkH7"}
+1d:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","$L1d",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
+8:300
+1e:null
+1c:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

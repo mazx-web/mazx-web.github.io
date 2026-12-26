@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25duo8epbucgk.js"
+3:"/phi/_next/static/chunks/3w4_d94x26qc3.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[94475,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"reseaux-de-fluides","nom":"Réseaux de fluides","matiere":"2i2d","chapitre":"ac","phrase":"Faire venir l'eau et l'air.","objet":"chateaudeau","question":"Pourquoi garde-t-on l'eau d'une ville en haut d'une tour ?","reponses":["Pour donner de la pression","Pour la garder fraîche"],"bonneReponse":0,"explication":"L'eau du haut pousse celle du bas. Elle arrive donc au robinet avec de la pression, même si les pompes s'arrêtent.","motDuCours":"pression","formule":"p = ρ × g × h","debutDeReponse":"C'est pour la pression parce que…","reponseModele":"Plus l'eau est haute, plus elle appuie sur celle qui est en dessous. Cette pression la pousse jusqu'aux robinets sans pompe. La nuit, on remplit le réservoir pour le lendemain.","cours":[{"titre":"L'idée","textes":["Un bâtiment est branché à des réseaux humides (eau potable, eaux usées, pluie) et à des réseaux secs (électricité, fibre).","À l'intérieur, il faut aussi faire circuler l'air et parfois l'eau chaude."]},{"titre":"Les formules","formule":"p = ρ × g × h","lettres":[{"lettre":"p","sens":"pression, en Pa (1 bar = 100 000 Pa)"},{"lettre":"ρ","sens":"1 000 kg/m³ pour l'eau"},{"lettre":"h","sens":"hauteur d'eau, en m"}],"textes":["Débit : Q = v × S, en m³/s.","À retenir : 10 m d'eau donnent environ 1 bar."]},{"titre":"Exemple","textes":["Un réservoir est 30 m plus haut que ta maison.","p = 1 000 × 9,81 × 30 = 294 300 Pa, soit environ 2,9 bar.","Les tuyaux freinent l'eau et font perdre 0,5 bar : il reste 2,4 bar."],"piege":"Les pertes de charge augmentent avec la longueur, la vitesse et les coudes."},{"titre":"Pour le bac","lettres":[{"lettre":"Maillé","sens":"plusieurs chemins : l'eau arrive même si un tuyau casse"},{"lettre":"Ramifié","sens":"un seul chemin : moins cher, plus fragile"},{"lettre":"Gravitaire","sens":"les eaux usées descendent avec une pente"},{"lettre":"VMC double flux","sens":"l'air qui sort réchauffe l'air qui entre"}],"textes":["Réseau de chaleur : une seule chaufferie pour tout un quartier."]}],"pointsCles":["l'eau du haut pousse celle du bas","cela crée de la pression","l'eau arrive sans pompe"],"autrement":"Bois avec une paille pliée vers le bas : une fois lancée, l'eau descend toute seule. La hauteur fait le travail.","exercice":{"question":"L'eau circule à 1,5 m/s dans un tuyau de 20 mm de diamètre. Quel est le débit, en litres par minute ? Combien de temps pour remplir une baignoire de 140 L ?","solution":["S = π × 0,010² ≈ 0,000314 m².","Q = 1,5 × 0,000314 ≈ 0,000471 m³/s, soit environ 28 L/min.","Temps : 140 ÷ 28 = 5 min."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"exercice","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"reseaux-de-fluides","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25duo8epbucgk.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3w4_d94x26qc3.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Réseaux de fluides · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"KKACujlRFjXOYYg_CVkH7"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"
