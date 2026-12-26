@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/2n_6xja82w4ey.js"
+3:"/phi/_next/static/chunks/2znd4bvt1813b.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[9835,["$2","$3","$11"],"default"]
+15:"ViewportBoundary"
+16:I[97367,["$2","$3"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/1tob1pzmxl04i.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"loi-binomiale","nom":"Loi binomiale","matiere":"mathematiques","chapitre":"probabilites","phrase":"Compter les succès.","objet":"galton","question":"Tu lances 10 fois une pièce. Quelle est la chance d'avoir exactement 5 piles ?","reponses":["Environ 1 sur 2","Environ 1 sur 4"],"bonneReponse":1,"explication":"5 est le résultat le plus probable, mais 4 et 6 arrivent presque aussi souvent. Sur 1 024 séries possibles, 252 donnent 5 piles : environ 25 %.","motDuCours":"loi binomiale","formule":"E(X) = n × p","debutDeReponse":"C'est environ 1 chance sur 4 parce que…","reponseModele":"5 est le résultat le plus probable, mais pas le seul : 4 et 6 arrivent presque aussi souvent. Sur 1 024 séries, 252 donnent 5 piles, soit environ 1 sur 4.","cours":[{"titre":"L'idée","textes":["On répète n fois la même épreuve. Les essais ne s'influencent pas. Chaque essai donne un succès ou un échec.","X compte les succès. X suit une loi binomiale, notée B(n, p)."]},{"titre":"La formule","formule":"P(X = k) = N × p^{k} × (1 − p)^{n − k}","lettres":[{"lettre":"n","sens":"nombre d'essais"},{"lettre":"p","sens":"probabilité d'un succès"},{"lettre":"k","sens":"nombre de succès voulu"},{"lettre":"N","sens":"nombre de chemins avec k succès, « k parmi n »"}],"textes":["La calculatrice donne directement « k parmi n » et P(X = k)."]},{"titre":"Exemple","textes":["On lance 4 fois un dé. Succès : faire 6, donc p = 1/6.","Exactement un 6 : 4 chemins. P = 4 × 1/6 × (5/6)^{3} ≈ 0,39.","Au moins un 6 : 1 − (5/6)^{4} ≈ 0,52."],"piege":"« Au moins un », c'est 1 moins « aucun »."},{"titre":"Pour le bac","formule":"E(X) = n × p","textes":["Pour justifier, écris trois choses : la même épreuve répétée, des essais indépendants, deux issues.","Triangle de Pascal : chaque nombre est la somme des deux au-dessus. Ligne 4 : 1, 4, 6, 4, 1. Il donne « k parmi n »."]}],"pointsCles":["5 est le plus probable","4 et 6 arrivent presque aussi souvent","environ 1 chance sur 4"],"autrement":"Une bille tombe à travers des clous. À chaque clou, elle va à gauche ou à droite. Beaucoup de chemins mènent au milieu, très peu mènent au bord.","exercice":{"question":"Une usine fabrique énormément d'ampoules, et 5 % sont mauvaises. On en prend 10 au hasard. Quelle est la probabilité qu'elles soient toutes bonnes ? Combien de mauvaises en moyenne ?","solution":["On répète 10 fois la même épreuve, avec p = 0,05. Le stock est très grand, donc les essais sont comme indépendants.","Aucune mauvaise : P(X = 0) = 0,95^{10} ≈ 0,60.","En moyenne : E(X) = 10 × 0,05 = 0,5 ampoule mauvaise."]}},"mode":"revision"}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]],"$L13"]}],"p":"$@14","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"expliquer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"loi-binomiale","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/1tob1pzmxl04i.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/2n_6xja82w4ey.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/2znd4bvt1813b.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Loi binomiale · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$8"}},"u":"$@1c","b":"Onnm22SDGwa25sXvfCUiG"}
+1d:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","$L1d",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
+8:300
+1e:null
+1c:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

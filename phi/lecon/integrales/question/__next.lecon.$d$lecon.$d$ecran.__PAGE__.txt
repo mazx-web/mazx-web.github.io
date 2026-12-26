@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/2n_6xja82w4ey.js"
+3:"/phi/_next/static/chunks/2znd4bvt1813b.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[12581,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/1tob1pzmxl04i.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"integrales","nom":"Intégrales","matiere":"mathematiques","chapitre":"calcul-integral","phrase":"L'aire sous une courbe.","objet":"aire","question":"Tu roules à 10 m/s pendant 5 s. Sur la courbe de la vitesse en fonction du temps, où lit-on la distance ?","reponses":["C'est la hauteur de la courbe","C'est l'aire sous la courbe"],"bonneReponse":1,"explication":"Distance = vitesse × durée = 10 × 5 = 50 m. Sur le dessin, c'est hauteur × largeur : l'aire du rectangle sous la courbe.","motDuCours":"intégrale","formule":"∫_{a}^{b} f(x) dx","debutDeReponse":"La distance est l'aire sous la courbe parce que…","reponseModele":"La distance, c'est la vitesse fois la durée. Sur le dessin, c'est la hauteur fois la largeur, donc l'aire du rectangle sous la courbe.","cours":[{"titre":"L'idée","textes":["L'intégrale d'une fonction positive, c'est l'aire entre sa courbe et l'axe horizontal.","Si la courbe n'est pas droite, on la remplit de rectangles. Plus ils sont fins, plus le total est juste."]},{"titre":"La formule","formule":"A = ∫_{a}^{b} f(x) dx","lettres":[{"lettre":"a et b","sens":"le début et la fin"},{"lettre":"f(x)","sens":"la hauteur de la courbe"},{"lettre":"dx","sens":"la largeur d'un rectangle très fin"}],"textes":["Si la courbe est sous l'axe, l'aire compte en négatif."]},{"titre":"Exemple","textes":["f(x) = 2x + 1 entre 0 et 3 : l'aire est un trapèze.","f(0) = 1 et f(3) = 7. Aire : (1 + 7) × 3 ÷ 2 = 12.","Avec 3 rectangles : 1 + 3 + 5 = 9. C'est moins, car ils laissent des trous."],"piege":"Les unités se multiplient : des watts fois des secondes donnent des joules."},{"titre":"Pour le bac","lettres":[{"lettre":"Relation de Chasles","sens":"l'aire de a à c, c'est l'aire de a à b plus celle de b à c"},{"lettre":"Linéarité","sens":"on peut sortir un nombre et couper une somme"},{"lettre":"Entre deux courbes","sens":"aire = ∫_{a}^{b} (f(x) − g(x)) dx, si f est au-dessus de g"}],"textes":[]}],"pointsCles":["distance = vitesse × durée","hauteur × largeur","c'est une aire"],"autrement":"Pour mesurer une feuille d'arbre, tu la poses sur un quadrillage et tu comptes les carreaux. Avec des carreaux plus petits, tu es plus précis.","exercice":{"question":"La puissance d'un appareil monte de 0 à 600 W en 10 s, en ligne droite, puis reste à 600 W pendant 20 s. Quelle énergie a-t-il reçue ?","solution":["L'énergie est l'aire sous la courbe de la puissance.","Un triangle : 10 × 600 ÷ 2 = 3 000 J. Un rectangle : 20 × 600 = 12 000 J.","En tout : 15 000 J."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"question","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"integrales","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/1tob1pzmxl04i.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/2n_6xja82w4ey.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/2znd4bvt1813b.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Intégrales · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"Onnm22SDGwa25sXvfCUiG"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

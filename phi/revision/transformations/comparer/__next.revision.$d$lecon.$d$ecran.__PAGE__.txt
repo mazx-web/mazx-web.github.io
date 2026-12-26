@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/2n_6xja82w4ey.js"
+3:"/phi/_next/static/chunks/2znd4bvt1813b.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[14244,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/1tob1pzmxl04i.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"transformations","nom":"Transformations","matiere":"mathematiques","chapitre":"complexes","phrase":"Glisser, agrandir et tourner.","objet":"moulinet","question":"Dans le plan complexe, que fait un point quand on le multiplie par i ?","reponses":["Il s'éloigne du centre","Il fait un quart de tour"],"bonneReponse":1,"explication":"i est à une distance de 1, avec un angle de 90°. Multiplier par i garde la distance et ajoute 90° à l'angle.","motDuCours":"rotation","formule":"z′ = e^{iθ} × z","debutDeReponse":"Il fait un quart de tour parce que…","reponseModele":"Multiplier, c'est multiplier les distances et ajouter les angles. i a une distance de 1 et un angle de 90°. Le point reste à la même distance et tourne de 90°.","cours":[{"titre":"L'idée","textes":["Un calcul sur les nombres complexes devient un mouvement. Additionner fait glisser. Multiplier fait tourner ou agrandit.","Quatre quarts de tour ramènent au départ : i × i × i × i = 1. Comme les quatre ailes du moulinet."]},{"titre":"Les formules","lettres":[{"lettre":"z′ = z + b","sens":"translation : le point glisse"},{"lettre":"z′ = k × z","sens":"homothétie : il s'éloigne ou se rapproche, k est réel"},{"lettre":"z′ = e^{iθ} × z","sens":"rotation d'angle θ autour de l'origine"}],"textes":[]},{"titre":"Exemple","textes":["On part de z = 3 + i.","z × i = 3i + i² = −1 + 3i : un quart de tour.","z + 2 = 5 + i : il glisse de 2 vers la droite.","z × 2 = 6 + 2i : il est 2 fois plus loin."],"piege":"i² = −1. N'oublie pas de le remplacer."},{"titre":"Pour le bac","textes":["Pour reconnaître z′ = a × z, regarde a. S'il est réel, c'est une homothétie.","Si son module est 1, c'est une rotation. Son angle est l'argument de a.","z′ = −z est les deux à la fois : une homothétie de rapport −1, et un demi-tour."]}],"pointsCles":["i a une distance de 1","son angle est de 90°","on ajoute les angles"],"autrement":"Sur une horloge, en 15 minutes, la grande aiguille fait un quart de tour. Elle garde la même longueur. Multiplier par i fait pareil, mais dans l'autre sens.","exercice":{"question":"On fait tourner le point z = 2 de 60° autour de l'origine. Quelle est sa nouvelle position ?","solution":["60° = π ÷ 3 radians, donc z′ = 2 × e^{iπ/3}.","cos(π ÷ 3) = 1/2 et sin(π ÷ 3) = √3 ÷ 2.","z′ = 1 + i√3."]}},"mode":"revision"}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"comparer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"transformations","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/1tob1pzmxl04i.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/2n_6xja82w4ey.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/2znd4bvt1813b.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Transformations · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"Onnm22SDGwa25sXvfCUiG"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

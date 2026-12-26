@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/2n_6xja82w4ey.js"
+3:"/phi/_next/static/chunks/2znd4bvt1813b.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[94475,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/1tob1pzmxl04i.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"probabilites-conditionnelles","nom":"Probabilités conditionnelles","matiere":"mathematiques","chapitre":"probabilites","phrase":"Quand une information change tout.","objet":"parapluie","question":"Il pleut 3 jours sur 10. S'il pleut, le bus est en retard 1 fois sur 2. Sinon, 1 fois sur 10. Il est en retard : pleut-il ?","reponses":["Sans doute oui","Sans doute non"],"bonneReponse":0,"explication":"Sur 100 jours, il y a 15 retards avec la pluie et 7 sans. Donc 15 retards sur 22 tombent un jour de pluie : environ 68 %.","motDuCours":"probabilité conditionnelle","formule":"P_{A}(B) = P(A ∩ B) ÷ P(A)","debutDeReponse":"Il pleut sans doute parce que…","reponseModele":"Sur 100 jours, il pleut 30 jours, dont 15 avec retard. Il ne pleut pas 70 jours, dont 7 avec retard. Sur 22 retards, 15 sont des jours de pluie.","cours":[{"titre":"L'idée","textes":["Une information change une probabilité. Savoir que le bus est en retard rend la pluie plus probable.","P_{A}(B) se lit « probabilité de B sachant A »."]},{"titre":"La formule","formule":"P_{A}(B) = P(A ∩ B) ÷ P(A)","lettres":[{"lettre":"P(A)","sens":"probabilité de A"},{"lettre":"P(A ∩ B)","sens":"probabilité d'avoir A et B ensemble"},{"lettre":"P_{A}(B)","sens":"probabilité de B quand on sait que A est arrivé"}],"textes":["Sur un arbre, on multiplie le long d'un chemin : P(A ∩ B) = P(A) × P_{A}(B)."]},{"titre":"Exemple","textes":["Pluie et retard : 0,3 × 0,5 = 0,15. Retard sans pluie : 0,7 × 0,1 = 0,07.","Retard en tout : 0,15 + 0,07 = 0,22.","Pluie sachant retard : 0,15 ÷ 0,22 ≈ 0,68."],"piege":"« Retard sachant pluie » vaut 0,5. « Pluie sachant retard » vaut 0,68. Ce n'est pas la même chose."},{"titre":"Pour le bac","lettres":[{"lettre":"Probabilités totales","sens":"on additionne tous les chemins de l'arbre qui mènent à B"},{"lettre":"Indépendance","sens":"P_{A}(B) = P(B) : savoir A ne change rien pour B"}],"textes":["Sur un arbre, les branches qui partent d'un même point font 1 en tout."]}],"pointsCles":["15 retards avec la pluie","7 retards sans pluie","15 sur 22"],"autrement":"Tu trouves une flaque dans le couloir. Elle vient d'un parapluie ou d'une fuite. La cause la plus probable est celle qui laisse le plus souvent une flaque.","exercice":{"question":"La machine A fabrique 60 % des pièces, dont 2 % ont un défaut. La machine B fabrique le reste, dont 5 % ont un défaut. Quelle est la probabilité d'un défaut ? Une pièce a un défaut : vient-elle plutôt de B ?","solution":["A et défaut : 0,60 × 0,02 = 0,012. B et défaut : 0,40 × 0,05 = 0,020.","Défaut en tout : 0,012 + 0,020 = 0,032, soit 3,2 %.","B sachant défaut : 0,020 ÷ 0,032 = 0,625. Oui, à 62,5 %."]}}}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"exercice","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"probabilites-conditionnelles","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/1tob1pzmxl04i.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/2n_6xja82w4ey.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/2znd4bvt1813b.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Probabilités conditionnelles · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"Onnm22SDGwa25sXvfCUiG"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

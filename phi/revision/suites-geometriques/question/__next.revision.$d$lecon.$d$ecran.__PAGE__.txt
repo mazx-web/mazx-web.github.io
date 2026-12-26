@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/2n_6xja82w4ey.js"
+3:"/phi/_next/static/chunks/2znd4bvt1813b.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[12581,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/1tob1pzmxl04i.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"suites-geometriques","nom":"Suites géométriques","matiere":"mathematiques","chapitre":"suites","phrase":"Multiplier toujours par le même nombre.","objet":"poupees","question":"Tu plies une feuille en deux, encore et encore, 10 fois. Combien d'épaisseurs y a-t-il ?","reponses":["20","1 024"],"bonneReponse":1,"explication":"Chaque pli multiplie par 2. Après 10 plis : 2^{10} = 1 024 épaisseurs. En vrai, la feuille devient vite impossible à plier !","motDuCours":"suite géométrique","formule":"u_{n} = u_{0} × q^{n}","debutDeReponse":"Il y a 1 024 épaisseurs parce que…","reponseModele":"À chaque pli, on multiplie par 2, on n'ajoute pas 2. Après 10 plis, on a multiplié dix fois par 2 : 2^{10} = 1 024.","cours":[{"titre":"L'idée","textes":["Dans une suite géométrique, on multiplie toujours par le même nombre : la raison.","Une hausse de 5 % par an, c'est × 1,05 chaque année. C'est donc une suite géométrique."]},{"titre":"La formule","formule":"u_{n} = u_{0} × q^{n}","lettres":[{"lettre":"u_{n}","sens":"terme numéro n"},{"lettre":"u_{0}","sens":"premier terme"},{"lettre":"q","sens":"raison, le nombre par lequel on multiplie"}],"textes":["Avec u_{0} positif : si q est plus grand que 1, la suite monte. Si q est entre 0 et 1, elle descend."]},{"titre":"Exemple","textes":["Tu places 1 000 € à 3 % par an : q = 1,03.","Après 5 ans : 1 000 × 1,03^{5} ≈ 1 159 €."],"piege":"5 ans à 3 %, ce n'est pas 15 %. Les intérêts rapportent aussi des intérêts."},{"titre":"Pour le bac","formule":"S = u_{0} × (1 − q^{n}) ÷ (1 − q)","lettres":[{"lettre":"S","sens":"somme des n premiers termes, à partir de u_{0}"},{"lettre":"q","sens":"raison, différente de 1"}],"textes":["Moyenne géométrique de deux nombres positifs a et b : √(a × b).","Trois nombres positifs se suivent si celui du milieu est la moyenne géométrique des deux autres."]}],"pointsCles":["on multiplie à chaque fois","par 2","dix fois de suite"],"autrement":"Une rumeur : chaque personne la raconte à deux autres. Au début, ça va lentement. Puis tout le lycée est au courant d'un coup.","exercice":{"question":"Une machine achetée 8 000 € perd 20 % de sa valeur chaque année. Combien vaut-elle après 3 ans ?","solution":["Perdre 20 %, c'est multiplier par 0,80 : q = 0,80.","u_{3} = 8 000 × 0,80^{3} = 8 000 × 0,512.","Elle vaut 4 096 €."]}},"mode":"revision"}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"question","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"suites-geometriques","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/1tob1pzmxl04i.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/2n_6xja82w4ey.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/2znd4bvt1813b.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Suites géométriques · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"Onnm22SDGwa25sXvfCUiG"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

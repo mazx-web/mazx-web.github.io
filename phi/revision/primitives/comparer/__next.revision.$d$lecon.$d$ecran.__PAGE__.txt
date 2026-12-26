@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/2n_6xja82w4ey.js"
+3:"/phi/_next/static/chunks/2znd4bvt1813b.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[14244,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/1tob1pzmxl04i.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"primitives","nom":"Primitives","matiere":"mathematiques","chapitre":"calcul-integral","phrase":"Dériver à l'envers.","objet":"compteur","question":"La dérivée de x² est 2x. Quelles fonctions ont 2x pour dérivée ?","reponses":["Seulement x²","x², mais aussi x² + 5"],"bonneReponse":1,"explication":"La dérivée de 5 est 0, donc x² + 5 a la même dérivée que x². Il y a une infinité de primitives. Elles diffèrent d'un nombre.","motDuCours":"primitive","formule":"∫_{a}^{b} f(x) dx = F(b) − F(a)","debutDeReponse":"x² + 5 marche aussi parce que…","reponseModele":"La dérivée d'un nombre seul est 0. Si j'ajoute 5 à x², la dérivée est toujours 2x. Il y a donc une infinité de primitives.","cours":[{"titre":"L'idée","textes":["Chercher une primitive, c'est dériver à l'envers. Le compteur donne la vitesse, la primitive redonne la distance.","Il manque une information : le kilométrage au départ. C'est la constante."]},{"titre":"La formule","formule":"∫_{a}^{b} f(x) dx = F(b) − F(a)","lettres":[{"lettre":"f","sens":"la fonction de départ"},{"lettre":"F","sens":"une primitive de f : F′ = f"},{"lettre":"a et b","sens":"le début et la fin"}],"textes":["Avec une primitive, plus besoin de rectangles pour calculer une aire."]},{"titre":"Exemple","textes":["Calculer ∫_{0}^{3} (2x + 1) dx. Une primitive est F(x) = x² + x.","F(3) − F(0) = (9 + 3) − 0 = 12."],"piege":"C'est F(b) − F(a), jamais l'inverse. Et vérifie F en la dérivant."},{"titre":"Pour le bac","lettres":[{"lettre":"x^{n}","sens":"x^{n + 1} ÷ (n + 1)"},{"lettre":"1 ÷ x","sens":"ln(x), pour x > 0"},{"lettre":"1 ÷ x²","sens":"−1 ÷ x"},{"lettre":"e^{kx}","sens":"e^{kx} ÷ k"},{"lettre":"cos(x)","sens":"sin(x)"},{"lettre":"sin(x)","sens":"−cos(x)"}],"textes":["À gauche, la fonction. À droite, une primitive."]}],"pointsCles":["la dérivée de 5 est 0","x² + 5 a la même dérivée","il y en a une infinité"],"autrement":"Un ami te dit : « j'ai marché 3 km vers le nord ». Tu connais son trajet, mais pas où il est. Il doit te dire d'où il est parti.","exercice":{"question":"Calcule ∫_{1}^{2} (3x² − 4x) dx.","solution":["Une primitive : F(x) = x^{3} − 2x².","F(2) = 8 − 8 = 0 et F(1) = 1 − 2 = −1.","F(2) − F(1) = 0 − (−1) = 1."]}},"mode":"revision"}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"comparer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"primitives","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/1tob1pzmxl04i.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/2n_6xja82w4ey.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/2znd4bvt1813b.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Primitives · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"Onnm22SDGwa25sXvfCUiG"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"
