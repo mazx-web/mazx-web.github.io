@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/3brzsxapqpj0j.js"
+3:"/phi/_next/static/chunks/0zhcf7q41aha8.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[87412,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"sans-fil","nom":"Sans fil","matiere":"2i2d","chapitre":"sin","phrase":"Loin, vite, ou longtemps.","objet":"talkie","question":"Un capteur dans un champ envoie une mesure par heure, à 5 km. Quelle radio choisir ?","reponses":["Une radio lente, longue portée","Du Wi-Fi, très rapide"],"bonneReponse":0,"explication":"Une mesure, c'est quelques octets : pas besoin d'aller vite. Le Wi-Fi ne va pas à 5 km dans ce cas, et il viderait la pile.","motDuCours":"portée","formule":"autonomie = capacité ÷ courant moyen","debutDeReponse":"Je choisis la radio lente parce que…","reponseModele":"Le message est tout petit, donc la vitesse ne compte pas. Il faut aller loin et consommer peu. Une radio lente à longue portée fait exactement ça.","cours":[{"titre":"L'idée","textes":["L'émetteur change le signal en onde radio. Le récepteur fait l'inverse.","On ne peut pas tout avoir : aller vite, aller loin et consommer peu. Il faut choisir."]},{"titre":"Les familles","lettres":[{"lettre":"RFID, NFC","sens":"quelques cm : badge, paiement"},{"lettre":"Bluetooth","sens":"environ 10 m : casque, montre"},{"lettre":"Zigbee","sens":"environ 10 à 100 m : maison connectée"},{"lettre":"Wi-Fi","sens":"environ 50 m, rapide : vidéo"},{"lettre":"LoRa","sens":"plusieurs km, très lent : capteurs"}],"textes":[]},{"titre":"Exemple","formule":"autonomie = capacité ÷ courant moyen","textes":["Une pile de 2 400 mAh. Le capteur consomme 0,1 mA en moyenne.","2 400 ÷ 0,1 = 24 000 h.","24 000 ÷ 24 = 1 000 jours, soit presque 3 ans."],"piege":"Le secret, c'est de dormir : l'appareil n'allume sa radio que quelques secondes."},{"titre":"Pour le bac","textes":["Pour justifier un choix, compare quatre choses : portée, débit, consommation, prix.","Un objet connecté suit toujours la même chaîne : capteur, carte, radio, serveur, téléphone.","Pense à la sécurité : un message radio peut être écouté par tout le monde. Il faut le chiffrer."]}],"pointsCles":["le message est tout petit","il faut aller loin","il faut consommer peu"],"autrement":"Pour envoyer un mot par jour à un ami lointain, une carte postale suffit. Pas besoin de lui envoyer un camion.","exercice":{"question":"Un capteur consomme 40 mA pendant 2 s chaque heure, et 0,01 mA le reste du temps. Sa pile fait 1 000 mAh. Combien de temps tient-il ?","solution":["Moyenne de l'envoi : 40 × 2 ÷ 3 600 ≈ 0,022 mA. Avec le sommeil : 0,022 + 0,01 ≈ 0,032 mA.","Autonomie : 1 000 ÷ 0,032 ≈ 31 000 h.","31 000 ÷ 8 760 ≈ 3,5 ans."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"explication","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"sans-fil","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/3brzsxapqpj0j.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/0zhcf7q41aha8.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sans fil · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"TytATZWpQeMYgzzAKHuy4"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

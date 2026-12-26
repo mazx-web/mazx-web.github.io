@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/3brzsxapqpj0j.js"
+3:"/phi/_next/static/chunks/0zhcf7q41aha8.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[87412,["$2","$3","$11"],"default"]
+15:"ViewportBoundary"
+16:I[97367,["$2","$3"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"interfaces","nom":"Interfaces","matiere":"2i2d","chapitre":"sin","phrase":"Se comprendre sans mode d'emploi.","objet":"manette","question":"Tu appuies sur un bouton et rien ne change à l'écran. Que fais-tu ?","reponses":["J'attends calmement","J'appuie encore"],"bonneReponse":1,"explication":"Presque tout le monde appuie encore, car on croit que ça n'a pas marché. Une bonne interface répond tout de suite, même avec un simple voyant.","motDuCours":"retour utilisateur","debutDeReponse":"On appuie encore parce que…","reponseModele":"Sans réponse, on pense que l'appui n'a pas marché. Une bonne interface répond tout de suite : un son, une couleur ou une vibration.","cours":[{"titre":"L'idée","textes":["L'interface homme-machine (IHM), c'est tout ce qui permet de commander et de comprendre un produit : boutons, écran, voix, vibrations.","Une bonne interface se comprend sans explication."]},{"titre":"Les règles","lettres":[{"lettre":"Retour","sens":"chaque action a une réponse visible"},{"lettre":"Clarté","sens":"peu de choix, des mots simples"},{"lettre":"Contraste","sens":"lisible en plein soleil et pour tous"},{"lettre":"Taille","sens":"des boutons assez grands pour le doigt"},{"lettre":"Erreur","sens":"on peut annuler"}],"textes":[]},{"titre":"Exemple","textes":["Une page web qui commande une lampe.","HTML écrit le contenu : <button>Allumer</button>. CSS choisit la couleur et la taille.","Un programme sur le serveur, en PHP ou en Python, envoie l'ordre à la lampe."],"piege":"Une couleur seule ne suffit pas : certaines personnes ne distinguent pas le rouge du vert. Ajoute un mot ou une forme."},{"titre":"Pour le bac","lettres":[{"lettre":"HTML","sens":"le contenu de la page"},{"lettre":"CSS","sens":"l'apparence"},{"lettre":"JavaScript","sens":"ce qui bouge dans le navigateur"},{"lettre":"PHP","sens":"ce qui se calcule sur le serveur"}],"textes":["On te demande souvent de critiquer une interface. Parle de la personne : où est-elle, a-t-elle des gants, est-elle pressée ?"]}],"pointsCles":["sans réponse, on croit que ça n'a pas marché","une bonne interface répond tout de suite","un son, une couleur ou une vibration"],"autrement":"Quand tu parles à quelqu'un qui ne hoche jamais la tête, tu répètes. Un hochement suffit pour savoir qu'il a compris.","exercice":{"question":"Une borne de train affiche 12 boutons de 5 mm, gris clair sur blanc. Rien ne se passe pendant 4 s après un appui. Donne trois améliorations.","solution":["Moins de boutons par écran, et plus grands, environ 10 mm.","Un vrai contraste : du texte foncé sur un fond clair.","Une réponse immédiate : le bouton change de couleur et un message dit « en cours »."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],"$L13"]}],"p":"$@14","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"explication","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"interfaces","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/3brzsxapqpj0j.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/0zhcf7q41aha8.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Interfaces · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$8"}},"u":"$@1c","b":"TytATZWpQeMYgzzAKHuy4"}
+1d:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","$L1d",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
+8:300
+1e:null
+1c:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/3brzsxapqpj0j.js"
+3:"/phi/_next/static/chunks/0zhcf7q41aha8.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[14244,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"diagramme-d-etats","nom":"Diagramme d'états","matiere":"2i2d","chapitre":"sin","phrase":"La même action, un effet différent.","objet":"tourniquet","question":"Un tourniquet de métro est bloqué. Tu pousses la barre sans valider ton ticket. Que fait-il ?","reponses":["Il tourne","Il reste bloqué"],"bonneReponse":1,"explication":"Pousser n'a d'effet que s'il est débloqué. Il faut d'abord valider. Sa réaction dépend de l'état où il se trouve.","motDuCours":"état","debutDeReponse":"Il reste bloqué parce que…","reponseModele":"Dans l'état « bloqué », pousser ne change rien. Seul un ticket valide le fait passer à l'état « débloqué ». Là, pousser le fait tourner.","cours":[{"titre":"L'idée","textes":["Un système est toujours dans un seul état à la fois : arrêt, marche, alarme…","Un événement le fait passer d'un état à un autre. C'est une transition."]},{"titre":"Lire le diagramme","lettres":[{"lettre":"Rond noir","sens":"le départ"},{"lettre":"Rectangle arrondi","sens":"un état"},{"lettre":"Flèche","sens":"une transition"},{"lettre":"événement [condition]","sens":"ce qu'il faut pour passer la flèche"},{"lettre":"entry / do / exit","sens":"ce qu'on fait en entrant, pendant, et en sortant"}],"textes":[]},{"titre":"Exemple","textes":["Tourniquet. Bloqué, puis ticket valide : débloqué.","Débloqué, puis passage : bloqué.","Débloqué, puis 10 s sans passage : bloqué aussi."],"piege":"Si aucune flèche ne part d'un état pour un événement, cet événement est ignoré."},{"titre":"Pour le bac","lettres":[{"lettre":"Séquence","sens":"qui envoie quel message à qui, de haut en bas"},{"lettre":"Activités","sens":"la suite des actions, avec des choix"},{"lettre":"États","sens":"les situations du système"}],"textes":["Pour programmer un diagramme d'états : une variable « etat », puis un « si » par état."]}],"pointsCles":["pousser ne change rien quand il est bloqué","il faut un ticket valide","sa réaction dépend de son état"],"autrement":"Le bouton de ton téléphone : écran éteint, il l'allume. Écran allumé, il l'éteint. Même bouton, deux effets.","exercice":{"question":"Une lampe a un bouton. États : éteinte, faible, forte. Chaque appui passe à l'état suivant, et après « forte », elle s'éteint. Départ : éteinte. Où est-elle après 5 appuis ?","solution":["Appuis 1, 2, 3 : faible, forte, éteinte.","Après 3 appuis, elle revient au départ. Il reste 5 − 3 = 2 appuis.","Appuis 4 et 5 : faible, puis forte. Elle est forte."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"comparer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"diagramme-d-etats","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/3brzsxapqpj0j.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/0zhcf7q41aha8.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Diagramme d'états · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"TytATZWpQeMYgzzAKHuy4"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

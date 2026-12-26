@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/3brzsxapqpj0j.js"
+3:"/phi/_next/static/chunks/0zhcf7q41aha8.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[12581,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"paquets","nom":"Paquets et protocoles","matiere":"2i2d","chapitre":"sin","phrase":"Des boîtes dans des boîtes.","objet":"colis","question":"Tu envoies une grosse photo. Comment voyage-t-elle sur Internet ?","reponses":["En un seul bloc","En petits paquets"],"bonneReponse":1,"explication":"Elle est coupée en milliers de paquets. Chacun porte une adresse. S'il en manque un, on renvoie seulement celui-là.","motDuCours":"encapsulation","debutDeReponse":"Elle voyage en petits paquets parce que…","reponseModele":"La photo est coupée en paquets, chacun avec l'adresse d'arrivée. Si un paquet se perd, on renvoie seulement celui-là. Et d'autres messages peuvent passer entre eux.","cours":[{"titre":"L'idée","textes":["Un protocole est une règle commune pour se comprendre. Sur Internet, il y en a plusieurs, posés les uns sur les autres.","Chaque couche met le message dans une boîte avec son étiquette. C'est l'encapsulation."]},{"titre":"Les couches","lettres":[{"lettre":"Application","sens":"HTTP, FTP : ce qu'on veut faire"},{"lettre":"Transport","sens":"TCP ou UDP : le numéro de port"},{"lettre":"Internet","sens":"IP : l'adresse d'arrivée"},{"lettre":"Accès réseau","sens":"Ethernet, Wi-Fi : l'adresse MAC"}],"textes":["Le modèle OSI est plus détaillé : il a 7 couches."]},{"titre":"Exemple","textes":["Une photo de 3 000 000 octets. Un paquet transporte 1 460 octets utiles.","3 000 000 ÷ 1 460 ≈ 2 054,8 : il faut 2 055 paquets."],"piege":"On arrondit toujours au-dessus : le dernier paquet n'est pas plein, mais il existe."},{"titre":"Pour le bac","lettres":[{"lettre":"TCP","sens":"vérifie que tout arrive, dans l'ordre : web, fichiers"},{"lettre":"UDP","sens":"plus rapide, sans vérifier : appel vidéo, jeu"},{"lettre":"HTTP","sens":"port 80"},{"lettre":"HTTPS","sens":"port 443, chiffré"}],"textes":["À l'arrivée, on ouvre les boîtes dans l'ordre inverse : MAC, IP, TCP, puis HTTP."]}],"pointsCles":["la photo est coupée en paquets","chaque paquet porte une adresse","on renvoie seulement celui qui manque"],"autrement":"Pour déménager, tu fais des cartons numérotés avec ton adresse dessus. Si l'un se perd, tu sais lequel.","exercice":{"question":"Un message de 1 000 octets reçoit 20 octets de TCP, 20 octets d'IP et 18 octets d'Ethernet. Quelle part du total est utile ?","solution":["Total : 1 000 + 20 + 20 + 18 = 1 058 octets.","Part utile : 1 000 ÷ 1 058 ≈ 0,945.","Environ 94,5 % est utile. Le reste, ce sont les étiquettes."]}},"mode":"revision"}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"question","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"paquets","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/3brzsxapqpj0j.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/0zhcf7q41aha8.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Paquets et protocoles · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"TytATZWpQeMYgzzAKHuy4"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

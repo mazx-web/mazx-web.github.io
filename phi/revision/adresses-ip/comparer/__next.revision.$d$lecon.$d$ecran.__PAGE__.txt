@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/3brzsxapqpj0j.js"
+3:"/phi/_next/static/chunks/0zhcf7q41aha8.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[14244,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"adresses-ip","nom":"Adresses IP","matiere":"2i2d","chapitre":"sin","phrase":"Trouver une machine parmi d'autres.","objet":"boiteauxlettres","question":"Deux ordinateurs du même réseau ont la même adresse IP. Que se passe-t-il ?","reponses":["Les messages se perdent","Ils se partagent le travail"],"bonneReponse":0,"explication":"Le réseau ne sait plus à qui livrer. C'est comme deux maisons avec la même adresse : le courrier arrive n'importe où.","motDuCours":"adresse IP","formule":"nombre de machines = 2^{32 − n} − 2","debutDeReponse":"Les messages se perdent parce que…","reponseModele":"L'adresse IP sert à livrer le message à une seule machine. Si deux machines ont la même, le réseau ne sait plus laquelle choisir. C'est un conflit d'adresses.","cours":[{"titre":"L'idée","textes":["Une adresse IPv4 est faite de 4 nombres, de 0 à 255. En tout, 32 bits. Exemple : 192.168.1.25.","Une partie dit le réseau, comme une rue. L'autre dit la machine, comme un numéro."]},{"titre":"Le masque","formule":"nombre de machines = 2^{32 − n} − 2","lettres":[{"lettre":"/n","sens":"les n premiers bits donnent le réseau"},{"lettre":"/24","sens":"c'est le masque 255.255.255.0"},{"lettre":"− 2","sens":"on enlève l'adresse du réseau et celle de diffusion"}],"textes":[]},{"titre":"Exemple","textes":["192.168.1.25 /24. Le réseau est 192.168.1.0.","L'adresse de diffusion est 192.168.1.255 : elle parle à tout le monde.","Il reste 2^{8} − 2 = 254 adresses pour les machines."],"piege":"Deux machines se parlent directement seulement si elles ont la même partie réseau."},{"titre":"Pour le bac","lettres":[{"lettre":"Adresse IP","sens":"logique : on peut la changer"},{"lettre":"Adresse MAC","sens":"physique : 48 bits, donnée à la fabrication"},{"lettre":"Privée","sens":"10.x.x.x, 172.16 à 172.31, 192.168.x.x"}],"textes":["Pour trouver le réseau : adresse ET masque, bit par bit.","IPv6 a 128 bits, car il n'y a plus assez d'adresses IPv4."]}],"pointsCles":["l'adresse désigne une seule machine","le réseau ne sait plus laquelle choisir","c'est un conflit d'adresses"],"autrement":"192.168.1 est le nom de la rue, 25 est le numéro. Le facteur trouve d'abord la rue, puis la maison.","exercice":{"question":"Une machine a l'adresse 10.0.0.70 /26. Quel est son réseau, son adresse de diffusion et le nombre de machines possibles ?","solution":["/26 laisse 32 − 26 = 6 bits : des blocs de 2^{6} = 64 adresses, qui commencent à 0, 64, 128, 192.","70 est entre 64 et 127. Réseau : 10.0.0.64. Diffusion : 10.0.0.127.","Machines possibles : 64 − 2 = 62."]}},"mode":"revision"}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"comparer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"adresses-ip","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/3brzsxapqpj0j.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/0zhcf7q41aha8.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Adresses IP · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"TytATZWpQeMYgzzAKHuy4"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

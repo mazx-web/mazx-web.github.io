@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/3brzsxapqpj0j.js"
+3:"/phi/_next/static/chunks/0zhcf7q41aha8.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[87412,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"signaux","nom":"Signaux","matiere":"2i2d","chapitre":"sin","phrase":"Lire un message dans une courbe.","objet":"phare","question":"Un phare s'allume 1 seconde, puis reste éteint 3 secondes, et recommence. Quelle est sa période ?","reponses":["3 secondes","4 secondes"],"bonneReponse":1,"explication":"La période est la durée d'un cycle complet : allumé, puis éteint. 1 + 3 = 4 secondes. Les marins reconnaissent un phare à son rythme.","motDuCours":"période","formule":"f = 1 ÷ T","debutDeReponse":"Sa période est de 4 secondes parce que…","reponseModele":"La période est le temps avant que tout recommence. Il faut compter la partie allumée et la partie éteinte : 1 + 3 = 4 secondes.","cours":[{"titre":"L'idée","textes":["Un signal est une grandeur qui change dans le temps et qui porte une information.","Il peut être logique (deux niveaux), analogique (toutes les valeurs) ou numérique (une suite de nombres)."]},{"titre":"Les formules","formule":"f = 1 ÷ T et α = t_{haut} ÷ T","lettres":[{"lettre":"T","sens":"période, en s"},{"lettre":"f","sens":"fréquence, en Hz : le nombre de cycles par seconde"},{"lettre":"t_{haut}","sens":"temps passé au niveau haut, en s"},{"lettre":"α","sens":"rapport cyclique, entre 0 et 1"}],"textes":["L'amplitude est la hauteur du signal, en volts."]},{"titre":"Exemple","textes":["Une LED est commandée 500 fois par seconde, allumée 0,5 ms à chaque fois.","T = 1 ÷ 500 = 2 ms. α = 0,5 ÷ 2 = 0,25.","L'œil ne voit pas le clignotement. Il voit une lumière plus faible."],"piege":"Convertis les ms en s avant de calculer une fréquence."},{"titre":"Pour le bac","formule":"U_{moyenne} = α × U_{max}","textes":["C'est la MLI (PWM en anglais) : on règle un moteur ou une lampe en changeant α, pas la tension.","Sur un écran d'oscilloscope : T = nombre de carreaux × durée d'un carreau.","Un signal compliqué est une somme de signaux simples. Le spectre montre leurs fréquences."]}],"pointsCles":["un cycle complet","allumé et éteint","1 + 3 = 4 secondes"],"autrement":"Pour mesurer ta respiration, tu comptes l'inspiration et l'expiration. Un seul des deux, ce n'est pas un cycle.","exercice":{"question":"Un moteur reçoit un signal de 0 à 12 V. Sa période est de 5 ms et il est haut pendant 3 ms. Fréquence, rapport cyclique et tension moyenne ?","solution":["f = 1 ÷ 0,005 = 200 Hz.","α = 3 ÷ 5 = 0,6.","U moyenne = 0,6 × 12 = 7,2 V."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"explication","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"signaux","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/3brzsxapqpj0j.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/0zhcf7q41aha8.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Signaux · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"TytATZWpQeMYgzzAKHuy4"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

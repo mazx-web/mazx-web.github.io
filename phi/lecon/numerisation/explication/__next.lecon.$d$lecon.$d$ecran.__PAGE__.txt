@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/3brzsxapqpj0j.js"
+3:"/phi/_next/static/chunks/0zhcf7q41aha8.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[87412,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"numerisation","nom":"Numérisation","matiere":"2i2d","chapitre":"sin","phrase":"Du signal au nombre.","objet":"camera","question":"Tu agrandis beaucoup une photo prise avec un téléphone. Que finis-tu par voir ?","reponses":["Des petits carrés","Toujours plus de détails"],"bonneReponse":0,"explication":"Une photo numérique est un tableau de carrés, les pixels. Entre deux pixels, rien n'a été enregistré. Numériser, c'est choisir ce qu'on garde.","motDuCours":"quantum","formule":"q = pleine échelle ÷ 2^{n}","debutDeReponse":"On voit des petits carrés parce que…","reponseModele":"La photo est faite d'un nombre limité de pixels. Chacun a une seule couleur. Entre deux pixels, rien n'est enregistré, donc on ne peut pas voir plus.","cours":[{"titre":"L'idée","textes":["Un programme ne comprend que des nombres. Le convertisseur (CAN) change une tension en nombre.","Il fait deux choses : il prend une mesure de temps en temps, puis il l'arrondit."]},{"titre":"La formule","formule":"q = pleine échelle ÷ 2^{n}","lettres":[{"lettre":"q","sens":"quantum : la plus petite marche, en V"},{"lettre":"Pleine échelle","sens":"la plus grande tension acceptée, en V"},{"lettre":"n","sens":"nombre de bits"}],"textes":["Nombre obtenu : N = tension ÷ q, arrondi à l'entier en dessous."]},{"titre":"Exemple","textes":["Un CAN de 10 bits, de 0 à 5 V. 2^{10} = 1 024 marches.","q = 5 ÷ 1 024 ≈ 0,0049 V, soit 4,9 mV.","Pour 2 V : 2 ÷ 0,00488 ≈ 409,6, donc N = 409."],"piege":"Un bit de plus, c'est deux fois plus de marches, pas une de plus."},{"titre":"Pour le bac","formule":"f_{e} > 2 × f_{max}","lettres":[{"lettre":"f_{e}","sens":"nombre de mesures par seconde, en Hz"},{"lettre":"f_{max}","sens":"la plus haute fréquence du signal"}],"textes":["C'est la règle de Shannon. Un CD prend 44 100 mesures par seconde, car on entend jusqu'à 20 000 Hz.","Débit = f_{e} × n. Compresser sans perte (ZIP) garde tout. Avec perte (JPEG, MP3), on enlève ce qui se voit ou s'entend peu."]}],"pointsCles":["un nombre limité de pixels","chaque pixel a une couleur","rien entre deux pixels"],"autrement":"Avec une règle en centimètres, tu notes 7 cm ou 8 cm, jamais 7,3. Avec des millimètres, tu es plus précis. Les bits sont tes graduations.","exercice":{"question":"Un capteur donne 10 mV par degré. On le lit avec un CAN de 12 bits, de 0 à 3,3 V. Quelle est la plus petite variation de température visible ?","solution":["Nombre de marches : 2^{12} = 4 096.","q = 3,3 ÷ 4 096 ≈ 0,0008 V, soit 0,8 mV.","0,8 ÷ 10 = 0,08 degré."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"explication","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"numerisation","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/3brzsxapqpj0j.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/0zhcf7q41aha8.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Numérisation · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"TytATZWpQeMYgzzAKHuy4"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

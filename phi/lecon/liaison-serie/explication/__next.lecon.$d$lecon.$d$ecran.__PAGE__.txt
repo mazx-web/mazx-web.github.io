@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/3brzsxapqpj0j.js"
+3:"/phi/_next/static/chunks/0zhcf7q41aha8.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[87412,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"liaison-serie","nom":"Liaison série","matiere":"2i2d","chapitre":"sin","phrase":"Un bit après l'autre.","objet":"train","question":"Un fil ne porte qu'un bit à la fois. Comment envoyer un octet avec un seul fil ?","reponses":["Un bit après l'autre","Les 8 bits d'un coup"],"bonneReponse":0,"explication":"Les bits passent en file, comme les wagons d'un train. On ajoute un bit au début et un à la fin pour savoir où commence l'octet.","motDuCours":"trame","formule":"durée = nombre de bits ÷ débit","debutDeReponse":"On les envoie l'un après l'autre parce que…","reponseModele":"Un fil n'a qu'une seule valeur à la fois : 0 ou 1. On envoie donc les 8 bits en file, avec un bit de début et un bit de fin autour.","cours":[{"titre":"L'idée","textes":["En série, les bits passent un par un sur le même fil. C'est simple, et ça marche sur de longues distances.","Les deux appareils doivent utiliser la même vitesse. Sinon, le message est illisible."]},{"titre":"La trame","lettres":[{"lettre":"Repos","sens":"le fil reste à 1"},{"lettre":"Start","sens":"un bit à 0 : « attention, ça commence »"},{"lettre":"Données","sens":"souvent 8 bits, le poids faible en premier"},{"lettre":"Parité","sens":"un bit pour repérer une erreur, facultatif"},{"lettre":"Stop","sens":"un bit à 1 : « c'est fini »"}],"textes":[]},{"titre":"Exemple","formule":"durée = nombre de bits ÷ débit","textes":["9 600 bit/s, 8 bits de données, pas de parité, 1 stop.","Une trame fait 1 + 8 + 1 = 10 bits.","Durée : 10 ÷ 9 600 ≈ 1,04 ms. On envoie 960 octets par seconde."],"piege":"Compte aussi le start et le stop, pas seulement les 8 bits."},{"titre":"Pour le bac","lettres":[{"lettre":"Synchrone","sens":"un fil d'horloge donne le rythme"},{"lettre":"Asynchrone","sens":"pas d'horloge, même vitesse réglée des deux côtés"},{"lettre":"Half duplex","sens":"chacun parle à son tour"},{"lettre":"Full duplex","sens":"les deux parlent en même temps"}],"textes":["Parité paire : le nombre total de 1 doit être pair.","Branche TX sur RX, RX sur TX, et relie les deux masses."]}],"pointsCles":["un fil n'a qu'une valeur à la fois","les bits passent en file","un bit de début et un bit de fin"],"autrement":"À la caisse, un seul passage : les clients avancent un par un. Avec huit caisses, ils passeraient ensemble. La liaison série n'a qu'une caisse.","exercice":{"question":"On envoie 2 304 octets à 115 200 bit/s, avec 8 bits de données, sans parité et 1 stop. Combien de temps faut-il ?","solution":["Une trame fait 1 + 8 + 1 = 10 bits.","Total : 2 304 × 10 = 23 040 bits.","Durée : 23 040 ÷ 115 200 = 0,2 s."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"explication","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"liaison-serie","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/3brzsxapqpj0j.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/0zhcf7q41aha8.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Liaison série · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"TytATZWpQeMYgzzAKHuy4"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"
