@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/2cdwdpyqq-4je.js"
+3:"/phi/_next/static/chunks/2wm8nbbsf45yi.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[12581,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"regulation","nom":"Régulation","matiere":"2i2d","chapitre":"ee","phrase":"Mesurer, comparer, corriger.","objet":"drone","question":"Le vent pousse un drone sur le côté. Comment reste-t-il au même endroit ?","reponses":["Il attend que ça passe","Il mesure l'écart et corrige"],"bonneReponse":1,"explication":"Des dizaines de fois par seconde, il compare où il est et où il doit être. Dès qu'il y a un écart, il change la vitesse de ses hélices.","motDuCours":"boucle fermée","formule":"écart = consigne − mesure","debutDeReponse":"Il corrige parce que…","reponseModele":"Ses capteurs mesurent sa position. Il la compare à la position demandée. S'il y a un écart, il accélère certaines hélices pour revenir, et il recommence sans arrêt.","cours":[{"titre":"L'idée","textes":["En boucle ouverte, on donne un ordre sans vérifier : un grille-pain compte le temps, il ne regarde pas le pain.","En boucle fermée, on mesure le résultat et on corrige."]},{"titre":"Les mots à connaître","formule":"écart = consigne − mesure","lettres":[{"lettre":"Consigne","sens":"ce qu'on veut"},{"lettre":"Mesure","sens":"ce qu'on a, donné par un capteur"},{"lettre":"Correcteur","sens":"décide quoi faire selon l'écart"},{"lettre":"Perturbation","sens":"ce qui dérange : vent, porte ouverte"}],"textes":[]},{"titre":"Exemple","textes":["Consigne : 10 m de hauteur. Mesure : 8 m. Écart : 2 m.","Réglage : 5 % de puissance en plus par mètre d'écart. Le drone ajoute 10 %."],"piege":"Si on corrige trop fort, il dépasse, revient, dépasse encore : il oscille."},{"titre":"Pour le bac","lettres":[{"lettre":"Régulation","sens":"la consigne ne change pas : chauffage à 19 °C"},{"lettre":"Asservissement","sens":"la mesure suit une consigne qui bouge : direction assistée"},{"lettre":"Stabilité","sens":"il ne se met pas à osciller"},{"lettre":"Précision","sens":"l'écart final est petit"},{"lettre":"Rapidité","sens":"il arrive vite"}],"textes":[]}],"pointsCles":["il mesure sa position","il la compare à la consigne","il corrige l'écart"],"autrement":"Sous la douche, tu sens l'eau trop froide, tu tournes un peu, tu sens encore. Ta main est le capteur, et tu es le correcteur.","exercice":{"question":"Consigne d'un four : 200 °C. La température monte jusqu'à 215 °C, puis se stabilise à 198 °C. Quel est l'écart final ? De combien dépasse-t-elle sa valeur finale, en % ?","solution":["Écart final : 200 − 198 = 2 °C.","Dépassement : 215 − 198 = 17 °C.","En pourcentage : 17 ÷ 198 ≈ 0,086, soit 8,6 %."]}},"mode":"revision"}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"question","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"regulation","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/2cdwdpyqq-4je.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/2wm8nbbsf45yi.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Régulation · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"s9T1sqF7oasptZfjXC5mR"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

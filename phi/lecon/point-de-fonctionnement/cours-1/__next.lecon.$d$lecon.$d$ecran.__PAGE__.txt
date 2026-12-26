@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/2cdwdpyqq-4je.js"
+3:"/phi/_next/static/chunks/2wm8nbbsf45yi.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[90887,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-1",{"lecon":{"id":"point-de-fonctionnement","nom":"Point de fonctionnement","matiere":"2i2d","chapitre":"ee","phrase":"Là où la source et la charge se mettent d'accord.","objet":"pompe","question":"Une pompe remplit un réservoir. On monte le réservoir plus haut. Que devient le débit ?","reponses":["Il baisse","Il reste le même"],"bonneReponse":0,"explication":"Pousser l'eau plus haut demande plus de pression. La pompe n'a pas une puissance infinie : elle en envoie donc moins par seconde.","motDuCours":"point de fonctionnement","debutDeReponse":"Il baisse parce que…","reponseModele":"Plus le réservoir est haut, plus la pompe doit donner de pression. Or une pompe qui donne plus de pression fournit moins de débit. L'équilibre se fait donc à un débit plus faible.","cours":[{"titre":"L'idée","textes":["La source a sa courbe : ce qu'elle peut donner. La charge a la sienne : ce qu'elle demande.","Le système se place tout seul là où les deux courbes se croisent."]},{"titre":"La méthode","lettres":[{"lettre":"Source","sens":"pompe, batterie, panneau, moteur"},{"lettre":"Charge","sens":"tuyau, lampe, roue"}],"textes":["1. Je trace la courbe de la source. 2. Je trace celle de la charge, avec les mêmes axes. 3. Je lis le point où elles se croisent. 4. Je vérifie qu'il est dans la zone permise."]},{"titre":"Exemple","textes":["Une batterie de 12 V avec 0,5 Ω de résistance interne. Une lampe de 5,5 Ω.","I = 12 ÷ (0,5 + 5,5) = 2 A. U = 12 − 0,5 × 2 = 11 V.","Point de fonctionnement : 11 V et 2 A."],"piege":"La tension aux bornes n'est pas 12 V : la batterie en perd un peu à l'intérieur."},{"titre":"Pour le bac","textes":["Un panneau solaire a un point où sa puissance est maximale. Un convertisseur, le MPPT, cherche ce point sans arrêt.","Si la charge change, le point se déplace. Si le vent ou le soleil change, il se déplace aussi.","Optimiser, c'est amener ce point là où le rendement est le meilleur."]}],"pointsCles":["plus haut demande plus de pression","à plus de pression, la pompe donne moins de débit","un équilibre se forme"],"autrement":"À vélo, sur le plat, tu vas vite. En montée, tu ralentis, jusqu'à une vitesse que tes jambes peuvent tenir. C'est ton point de fonctionnement.","exercice":{"question":"Une pompe suit H = 20 − 2 × Q. Le circuit demande H = 8 + Q. H est en m, Q en m³/h. Quel est le point de fonctionnement ?","solution":["Au croisement : 20 − 2 × Q = 8 + Q.","12 = 3 × Q, donc Q = 4 m³/h.","H = 8 + 4 = 12 m. Vérification : 20 − 2 × 4 = 12."]}},"numero":1}]],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-1","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"point-de-fonctionnement","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/2cdwdpyqq-4je.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/2wm8nbbsf45yi.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Point de fonctionnement · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"s9T1sqF7oasptZfjXC5mR"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

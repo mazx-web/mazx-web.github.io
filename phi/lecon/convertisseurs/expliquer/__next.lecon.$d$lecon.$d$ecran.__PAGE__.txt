@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/2cdwdpyqq-4je.js"
+3:"/phi/_next/static/chunks/2wm8nbbsf45yi.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[9835,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"convertisseurs","nom":"Convertisseurs","matiere":"2i2d","chapitre":"ee","phrase":"Donner à chacun sa bonne tension.","objet":"chargeur","question":"La prise donne du courant alternatif. Ton téléphone veut du continu. Qui fait le changement ?","reponses":["Le chargeur","La batterie"],"bonneReponse":0,"explication":"Le chargeur contient de l'électronique qui transforme 230 V alternatifs en 5 V continus. La batterie, elle, ne sait que stocker du continu.","motDuCours":"convertisseur statique","formule":"U_{s} = α × U_{e}","debutDeReponse":"C'est le chargeur parce que…","reponseModele":"Il reçoit 230 V alternatifs et donne environ 5 V continus. La batterie ne peut stocker que du continu, elle ne peut pas faire cette conversion.","cours":[{"titre":"L'idée","textes":["La source et l'appareil ne parlent presque jamais la même langue : alternatif ou continu, haute ou basse tension.","Un convertisseur fait la traduction, avec très peu de pertes et sans pièce qui bouge."]},{"titre":"Les familles","lettres":[{"lettre":"Redresseur","sens":"alternatif vers continu : chargeur"},{"lettre":"Onduleur","sens":"continu vers alternatif : panneau solaire vers réseau"},{"lettre":"Hacheur","sens":"continu vers continu : vitesse d'un moteur"},{"lettre":"Gradateur","sens":"alternatif vers alternatif : variateur de lampe"},{"lettre":"Transformateur","sens":"change la tension alternative"}],"textes":[]},{"titre":"Exemple","formule":"U_{s} = α × U_{e}","lettres":[{"lettre":"α","sens":"rapport cyclique, entre 0 et 1"}],"textes":["Un hacheur est branché sur une batterie de 48 V. Avec α = 0,25, il donne en moyenne 48 × 0,25 = 12 V."],"piege":"Un transformateur ne marche pas en continu. Pour changer une tension continue, il faut un hacheur."},{"titre":"Pour le bac","lettres":[{"lettre":"Tout ou rien","sens":"relais, contacteur : marche ou arrêt"},{"lettre":"Progressif","sens":"hacheur, variateur : tous les niveaux"}],"textes":["Pour choisir, demande-toi : qu'est-ce qui entre ? qu'est-ce qui sort ? faut-il régler ?","Un pont en H permet de faire tourner un moteur dans les deux sens."]}],"pointsCles":["la prise donne de l'alternatif","le chargeur donne du continu","la batterie ne stocke que du continu"],"autrement":"Un interprète entre deux personnes : il ne change pas l'idée, il change la langue.","exercice":{"question":"Un chargeur donne 5 V et 3 A. Son rendement est de 85 %. Quelle puissance prend-il à la prise ? Combien perd-il en chaleur ?","solution":["Puissance utile : 5 × 3 = 15 W.","Puissance prise : 15 ÷ 0,85 ≈ 17,6 W.","Chaleur : 17,6 − 15 = 2,6 W. C'est pour ça qu'il est tiède."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":"$L14"}]]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"expliquer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"convertisseurs","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/2cdwdpyqq-4je.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/2wm8nbbsf45yi.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Convertisseurs · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"s9T1sqF7oasptZfjXC5mR"}
+14:["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]
+8:300
+1e:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

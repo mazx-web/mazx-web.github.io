@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/2cdwdpyqq-4je.js"
+3:"/phi/_next/static/chunks/2wm8nbbsf45yi.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[87412,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"recuperation","nom":"Récupération","matiere":"2i2d","chapitre":"ee","phrase":"Freiner sans gaspiller.","objet":"trottinette","question":"Tu descends une côte en trottinette électrique et tu freines. Que peut faire le moteur ?","reponses":["Recharger la batterie","Seulement chauffer"],"bonneReponse":0,"explication":"Un moteur électrique peut marcher à l'envers : les roues le font tourner, et il produit de l'électricité. En plus, ça freine.","motDuCours":"réversibilité","formule":"E = ½ × m × v²","debutDeReponse":"Il peut recharger la batterie parce que…","reponseModele":"Un moteur électrique est réversible. En descente, les roues le font tourner, et il devient une génératrice. Il produit de l'électricité qui repart vers la batterie, et cela freine.","cours":[{"titre":"L'idée","textes":["Un frein classique change le mouvement en chaleur : cette énergie est perdue.","Si toute la chaîne peut marcher dans les deux sens, on peut en récupérer une partie."]},{"titre":"Les formules","formule":"E = ½ × m × v² et E = m × g × h","lettres":[{"lettre":"m","sens":"masse, en kg"},{"lettre":"v","sens":"vitesse, en m/s"},{"lettre":"g","sens":"9,81 N/kg"},{"lettre":"h","sens":"hauteur descendue, en m"}],"textes":["Énergie récupérée = énergie disponible × rendement."]},{"titre":"Exemple","textes":["Une trottinette et sa pilote, 90 kg, à 25 km/h, soit 6,94 m/s.","E = 0,5 × 90 × 6,94² ≈ 2 170 J.","Avec 60 % de rendement : 1 300 J récupérés, soit 0,36 Wh. C'est peu, mais ça s'ajoute à chaque arrêt."],"piege":"La vitesse est au carré : à 50 km/h, il y a 4 fois plus d'énergie qu'à 25."},{"titre":"Pour le bac","textes":["Quatre cas pour un moteur : il avance ou recule, il pousse ou il freine. C'est le schéma des quatre quadrants.","Pour récupérer, tout doit être réversible : la transmission, le moteur, le convertisseur et le stockage.","Une vis sans fin bloque souvent le retour. Dans ce cas, on ne récupère rien."]}],"pointsCles":["le moteur est réversible","les roues le font tourner","il produit de l'électricité"],"autrement":"Une dynamo de vélo et un moteur, c'est la même machine. Donne-lui du courant, elle tourne. Fais-la tourner, elle donne du courant.","exercice":{"question":"Un ascenseur de 500 kg descend de 20 m. Sa chaîne d'énergie a un rendement de 70 %. Combien de Wh récupère-t-on ?","solution":["E = 500 × 9,81 × 20 = 98 100 J.","Récupéré : 98 100 × 0,70 = 68 670 J.","En Wh : 68 670 ÷ 3 600 ≈ 19 Wh."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"explication","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"recuperation","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/2cdwdpyqq-4je.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/2wm8nbbsf45yi.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Récupération · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"s9T1sqF7oasptZfjXC5mR"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

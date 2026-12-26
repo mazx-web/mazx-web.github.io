@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/2cdwdpyqq-4je.js"
+3:"/phi/_next/static/chunks/2wm8nbbsf45yi.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[87412,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"verins","nom":"Vérins","matiere":"2i2d","chapitre":"ee","phrase":"Pousser fort avec un liquide.","objet":"pelleteuse","question":"Deux vérins reçoivent la même pression. Lequel pousse le plus fort ?","reponses":["Le plus long","Le plus large"],"bonneReponse":1,"explication":"La pression appuie sur chaque cm² du piston. Plus le piston est large, plus il y a de cm², donc plus la force est grande.","motDuCours":"pression","formule":"F = p × S","debutDeReponse":"C'est le plus large parce que…","reponseModele":"La force est la pression multipliée par la surface du piston. La longueur change seulement la distance parcourue. Le plus large a la plus grande surface, donc il pousse le plus fort.","cours":[{"titre":"L'idée","textes":["Un vérin est un tube avec un piston. On envoie de l'air ou de l'huile d'un côté, et la tige sort.","Air comprimé (pneumatique) : rapide et propre. Huile (hydraulique) : très puissant et précis."]},{"titre":"La formule","formule":"F = p × S","lettres":[{"lettre":"F","sens":"force, en N"},{"lettre":"p","sens":"pression, en MPa (1 bar = 0,1 MPa)"},{"lettre":"S","sens":"surface du piston, en mm²"}],"textes":["Pour un piston rond de diamètre D : S = π × D² ÷ 4."]},{"titre":"Exemple","textes":["Le bras d'une pelleteuse : 200 bar, piston de 50 mm.","S = π × 50² ÷ 4 ≈ 1 963 mm². p = 20 MPa.","F = 20 × 1 963 ≈ 39 300 N. C'est le poids de 4 tonnes."],"piege":"Quand la tige rentre, elle prend de la place : la surface utile, donc la force, est plus petite."},{"titre":"Pour le bac","lettres":[{"lettre":"Compresseur ou pompe","sens":"fournit la pression"},{"lettre":"Distributeur","sens":"envoie le fluide d'un côté ou de l'autre"},{"lettre":"Vérin simple effet","sens":"le fluide pousse, un ressort ramène"},{"lettre":"Vérin double effet","sens":"le fluide pousse dans les deux sens"}],"textes":["Vitesse de la tige : v = débit ÷ surface.","Distributeur 5/2 : 5 trous et 2 positions."]}],"pointsCles":["force = pression × surface","la longueur change seulement la distance","le plus large a la plus grande surface"],"autrement":"Avec ta main à plat, tu pousses plus d'eau dans la piscine qu'avec un doigt. La surface change tout.","exercice":{"question":"Un vérin pneumatique de diamètre 40 mm reçoit de l'air à 6 bar. Il doit pousser avec 600 N au moins. Convient-il ?","solution":["S = π × 40² ÷ 4 ≈ 1 257 mm². p = 0,6 MPa.","F = 0,6 × 1 257 ≈ 754 N.","754 N est plus grand que 600 N : il convient."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"explication","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"verins","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/2cdwdpyqq-4je.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/2wm8nbbsf45yi.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Vérins · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"s9T1sqF7oasptZfjXC5mR"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"
