@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25rj2bc0e_f_i.js"
+3:"/phi/_next/static/chunks/3ls3kl2iu3qgm.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[87412,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"impots-et-redistribution","nom":"Impôts et inégalités","matiere":"economie","chapitre":"politiques-economiques","phrase":"Une marche de plus, un taux de plus.","objet":"escalier","question":"Léo passe juste au-dessus du palier à 30 %. Toute sa paie est-elle taxée à 30 % ?","reponses":["Oui","Non, seulement ce qui dépasse le palier"],"bonneReponse":1,"explication":"L'impôt sur le revenu marche par tranches. Chaque taux ne touche que la part du revenu dans sa tranche. Gagner plus ne fait jamais perdre d'argent.","motDuCours":"impôt progressif","debutDeReponse":"Un impôt progressif réduit les inégalités parce que…","reponseModele":"Son taux augmente avec le revenu. Les plus riches paient donc une plus grande part de ce qu'ils gagnent. Après l'impôt, l'écart entre riches et pauvres est plus petit.","cours":[{"titre":"L'idée","textes":["L'impôt sert à payer les services publics. Il peut aussi réduire les écarts entre les gens.","Tout dépend de la façon dont il est calculé."]},{"titre":"Trois sortes","lettres":[{"lettre":"Progressif","sens":"le taux monte avec le revenu : impôt sur le revenu"},{"lettre":"Proportionnel","sens":"le même taux pour tous : CSG, pour la plupart des salariés"},{"lettre":"Direct","sens":"payé à l'État par la personne : impôt sur le revenu"},{"lettre":"Indirect","sens":"caché dans le prix : la TVA"}],"textes":[]},{"titre":"Exemple","textes":["Un barème simplifié : 0 % jusqu'à 10 000 €, 10 % de 10 000 à 30 000 €, 30 % au-dessus.","Pour 40 000 € : 0, puis 0,10 × 20 000 = 2 000 €, puis 0,30 × 10 000 = 3 000 €. Total : 5 000 €.","Taux moyen : 5 000 ÷ 40 000 = 12,5 %. Pourtant la dernière tranche est à 30 %."],"piege":"Le taux de la dernière tranche s'appelle le taux marginal. Ce n'est pas ce que la personne paie sur tout son revenu."},{"titre":"Pour le bac","textes":["La TVA a le même taux pour tous. Mais elle pèse plus sur les pauvres : ils dépensent presque tout leur revenu.","Exemple : 200 € de TVA par mois, c'est 20 % d'un revenu de 1 000 €, et 4 % d'un revenu de 5 000 €.","La redistribution verticale utilise les deux côtés : des impôts progressifs et des aides pour les plus modestes."]}],"pointsCles":["des tranches","le taux monte avec le revenu","les écarts diminuent"],"autrement":"Un escalier : chaque marche a son prix. Monter sur la troisième ne change pas le prix des deux premières.","exercice":{"question":"Avec le même barème, calcule l'impôt et le taux moyen pour 20 000 € et pour 60 000 €. L'impôt est-il progressif ?","solution":["Pour 20 000 € : 0,10 × 10 000 = 1 000 €. Taux moyen : 1 000 ÷ 20 000 = 5 %.","Pour 60 000 € : 2 000 + 0,30 × 30 000 = 2 000 + 9 000 = 11 000 €.","Taux moyen : 11 000 ÷ 60 000 = environ 18,3 %.","Le taux moyen monte avec le revenu : l'impôt est progressif."]}}}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"explication","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"impots-et-redistribution","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25rj2bc0e_f_i.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3ls3kl2iu3qgm.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Impôts et inégalités · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"miif14IEKr7i30i120_rt"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

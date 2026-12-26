@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25rj2bc0e_f_i.js"
+3:"/phi/_next/static/chunks/3ls3kl2iu3qgm.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[90887,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-3",{"lecon":{"id":"contrat-de-travail","nom":"Le contrat de travail","matiere":"droit","chapitre":"travail-salarie","phrase":"Un travail, un salaire, et quelqu'un qui dirige.","objet":"pointeuse","question":"Un livreur a signé « travailleur indépendant ». Mais l'appli fixe ses horaires, ses trajets et le punit. Est-il salarié ?","reponses":["Peut-être bien, le juge regarde les faits","Non, il a signé indépendant"],"bonneReponse":0,"explication":"Le nom du contrat ne suffit pas. Si quelqu'un donne des ordres, contrôle et punit, il y a un lien de subordination : c'est un contrat de travail.","motDuCours":"lien de subordination","formule":"travail + salaire + subordination","debutDeReponse":"On reconnaît un contrat de travail à…","reponseModele":"On le reconnaît à trois choses : un travail, un salaire et un lien de subordination. Le lien de subordination veut dire que l'employeur donne des ordres, contrôle et peut sanctionner.","cours":[{"titre":"L'idée","formule":"travail + salaire + subordination","textes":["Le plus important est le dernier : travailler sous l'autorité de quelqu'un.","Un plombier que tu appelles travaille pour toi, mais il s'organise comme il veut. Il a un contrat d'entreprise, pas un contrat de travail."]},{"titre":"Le chef peut","lettres":[{"lettre":"Diriger","sens":"organiser le travail et donner des ordres"},{"lettre":"Réglementer","sens":"écrire le règlement intérieur"},{"lettre":"Sanctionner","sens":"avertissement, mise à pied, licenciement"}],"textes":["En échange, l'employeur doit payer, fournir le travail et protéger la santé. Le salarié doit travailler et être loyal."]},{"titre":"Exemple","textes":["Sofia garde un magasin de 9 h à 17 h. Le gérant fixe ses pauses et note ses retards. Elle touche 1 600 € par mois.","Travail : garder le magasin. Salaire : 1 600 €. Subordination : horaires imposés et contrôle.","Les trois éléments sont là : c'est un contrat de travail, même sans papier signé."],"piege":"Être payé ne suffit pas pour être salarié. Un artisan est payé aussi, mais personne ne le dirige."},{"titre":"Pour le bac","textes":["Pourquoi c'est important ? Le salarié a le droit du travail : salaire minimum, congés, protection contre le licenciement. L'indépendant, non.","Cherche dans le document les ordres, le contrôle et les sanctions. Cite-les.","Un juge peut requalifier un faux contrat d'indépendant en contrat de travail."]}],"pointsCles":["un travail","un salaire","des ordres"],"autrement":"Dans une équipe, le joueur suit l'entraîneur : il est sous son autorité. L'arbitre est payé aussi, mais il ne reçoit pas d'ordres de l'entraîneur.","exercice":{"question":"Une photographe fait les photos d'un catalogue. Elle choisit ses jours, utilise son matériel, facture 900 €, et travaille pour 6 autres clients. Quel est son contrat ?","solution":["Un travail : oui. Une rémunération : oui, 900 €.","Subordination : non. Elle choisit ses jours et utilise son matériel.","Il manque un élément. C'est un contrat d'entreprise, pas un contrat de travail."]}},"numero":3}]],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-3","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"contrat-de-travail","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25rj2bc0e_f_i.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3ls3kl2iu3qgm.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Le contrat de travail · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"miif14IEKr7i30i120_rt"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

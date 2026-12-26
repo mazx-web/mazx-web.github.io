@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25rj2bc0e_f_i.js"
+3:"/phi/_next/static/chunks/3ls3kl2iu3qgm.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[90887,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-2",{"lecon":{"id":"politique-monetaire","nom":"La monnaie","matiere":"economie","chapitre":"politiques-economiques","phrase":"Quand le crédit est moins cher, on achète plus.","objet":"robinet","question":"La banque centrale monte ses taux. Que devient ton projet d'acheter une maison à crédit ?","reponses":["Il coûte plus cher","Il coûte moins cher"],"bonneReponse":0,"explication":"Les banques répercutent la hausse : les crédits coûtent plus cher. On emprunte moins, on achète moins, et les prix montent moins vite.","motDuCours":"taux d'intérêt","debutDeReponse":"La banque centrale agit sur l'économie grâce…","reponseModele":"Elle agit grâce au taux d'intérêt. Si elle le baisse, le crédit est moins cher : on achète et on investit plus. Si elle le monte, on emprunte moins, et la hausse des prix ralentit.","cours":[{"titre":"L'idée","textes":["La politique monétaire règle la quantité d'argent et le prix du crédit.","Dans la zone euro, c'est la Banque centrale européenne, la BCE, qui décide. Pas les gouvernements."]},{"titre":"Le mécanisme","lettres":[{"lettre":"Taux en baisse","sens":"crédit moins cher → plus d'achats → plus d'activité"},{"lettre":"Taux en hausse","sens":"crédit plus cher → moins d'achats → prix plus calmes"},{"lettre":"Inflation","sens":"la hausse générale des prix"}],"textes":["Le premier but de la BCE est la stabilité des prix : une inflation de 2 % à moyen terme."]},{"titre":"Exemple","textes":["Une entreprise emprunte 50 000 € pendant un an.","À 2 % : 0,02 × 50 000 = 1 000 € d'intérêts. À 5 % : 0,05 × 50 000 = 2 500 €.","La machine rapporte 1 800 €. À 2 %, elle l'achète. À 5 %, elle renonce."],"piege":"Quand l'inflation passe de 6 % à 2 %, les prix ne baissent pas. Ils montent encore, mais moins vite."},{"titre":"Pour le bac","textes":["Ne confonds pas : budget = gouvernement. Monnaie = banque centrale.","Une seule politique monétaire pour tous les pays de l'euro. C'est un problème quand l'un est en crise et que l'autre va trop vite.","Des règles communes sur les déficits complètent le système."]}],"pointsCles":["la BCE décide","taux bas : relancer","taux hauts : calmer les prix"],"autrement":"Un robinet : on l'ouvre et l'argent coule vers les projets. On le ferme un peu quand ça déborde.","exercice":{"question":"Un prix moyen passe de 80 € à 84 €, puis à 85,68 €. Calcule l'inflation chaque année. Les prix ont-ils baissé la deuxième année ?","solution":["Première année : (84 − 80) ÷ 80 = 0,05, soit 5 %.","Deuxième année : (85,68 − 84) ÷ 84 = 0,02, soit 2 %.","Les prix n'ont pas baissé : ils ont monté moins vite.","On parle de ralentissement de l'inflation."]}},"numero":2}]],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-2","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"politique-monetaire","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25rj2bc0e_f_i.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3ls3kl2iu3qgm.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"La monnaie · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"miif14IEKr7i30i120_rt"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

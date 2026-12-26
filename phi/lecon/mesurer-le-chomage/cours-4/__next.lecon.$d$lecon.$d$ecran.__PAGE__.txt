@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25rj2bc0e_f_i.js"
+3:"/phi/_next/static/chunks/3ls3kl2iu3qgm.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[90887,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-4",{"lecon":{"id":"mesurer-le-chomage","nom":"Mesurer le chômage","matiere":"economie","chapitre":"emploi-et-chomage","phrase":"Sans travail ne veut pas dire chômeur.","objet":"thermometre","question":"Un étudiant ne travaille pas et ne cherche pas. Est-il chômeur ?","reponses":["Oui, il n'a pas d'emploi","Non, il est inactif"],"bonneReponse":1,"explication":"Pour être chômeur, il faut être sans travail, en chercher un, et être disponible. L'étudiant ne cherche pas : il est inactif.","motDuCours":"population active","formule":"taux de chômage = chômeurs ÷ actifs × 100","debutDeReponse":"Le taux de chômage se calcule…","reponseModele":"On divise le nombre de chômeurs par la population active, puis on multiplie par 100. La population active, ce sont ceux qui travaillent et ceux qui cherchent. On n'y met pas les étudiants ni les retraités.","cours":[{"titre":"L'idée","textes":["La population se partage en deux. Les actifs : ils ont un emploi ou ils en cherchent un. Les inactifs : étudiants, retraités, personnes au foyer.","Un chômeur est donc un actif."]},{"titre":"Les 3 taux","formule":"taux de chômage = chômeurs ÷ actifs × 100","lettres":[{"lettre":"Chômage","sens":"chômeurs ÷ population active"},{"lettre":"Activité","sens":"actifs ÷ population en âge de travailler"},{"lettre":"Emploi","sens":"personnes en emploi ÷ population en âge de travailler"}],"textes":["En âge de travailler : en général de 15 à 64 ans."],"piege":"Le taux de chômage ne se divise pas par toute la population. C'est l'erreur la plus fréquente."},{"titre":"Exemple","textes":["Une ville a 40 000 habitants de 15 à 64 ans : 27 000 travaillent, 3 000 cherchent.","Actifs : 27 000 + 3 000 = 30 000. Chômage : 3 000 ÷ 30 000 = 10 %.","Activité : 30 000 ÷ 40 000 = 75 %. Emploi : 27 000 ÷ 40 000 = 67,5 %."]},{"titre":"Pour le bac","textes":["Chômeur selon le BIT : sans emploi, disponible dans les deux semaines, et qui a cherché dans le dernier mois.","En France, à l'été 2026 : taux de chômage 8,2 %, taux d'emploi 69,1 % (Insee, 3e trimestre).","Attention : si des gens arrêtent de chercher, le chômage baisse sans un seul emploi en plus. Regarde aussi le taux d'emploi."]}],"pointsCles":["actifs = emploi + chômeurs","chômeurs ÷ actifs","emploi ÷ 15-64 ans"],"autrement":"Dans une course, on compte ceux qui courent et ceux qui attendent sur la ligne. Pas les spectateurs.","exercice":{"question":"Une région a 500 000 personnes de 15 à 64 ans, dont 150 000 inactives. 28 000 sont au chômage. Calcule les trois taux.","solution":["Actifs : 500 000 − 150 000 = 350 000. Activité : 350 000 ÷ 500 000 = 70 %.","Chômage : 28 000 ÷ 350 000 = 8 %.","En emploi : 350 000 − 28 000 = 322 000. Emploi : 322 000 ÷ 500 000 = 64,4 %."]}},"numero":4}]],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-4","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"mesurer-le-chomage","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25rj2bc0e_f_i.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3ls3kl2iu3qgm.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Mesurer le chômage · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"miif14IEKr7i30i120_rt"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

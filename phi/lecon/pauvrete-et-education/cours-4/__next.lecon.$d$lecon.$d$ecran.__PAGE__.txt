@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25rj2bc0e_f_i.js"
+3:"/phi/_next/static/chunks/3ls3kl2iu3qgm.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[90887,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-4",{"lecon":{"id":"pauvrete-et-education","nom":"Pauvreté et école","matiere":"economie","chapitre":"croissance-durable","phrase":"Manquer de tout, ou avoir moins que les autres.","objet":"crayon","question":"En France, on est « pauvre » à partir de quel revenu ?","reponses":["Le même que partout dans le monde","Un seuil calculé avec le revenu des autres Français"],"bonneReponse":1,"explication":"C'est la pauvreté relative : moins de 60 % du niveau de vie médian. Dans un pays plus riche, le seuil est plus haut.","motDuCours":"pauvreté relative","debutDeReponse":"La pauvreté absolue et la pauvreté relative…","reponseModele":"La pauvreté absolue, c'est ne pas pouvoir manger, se loger ou se soigner. La pauvreté relative, c'est vivre avec beaucoup moins que les autres habitants de son pays. La première recule dans le monde, la seconde reste.","cours":[{"titre":"L'idée","textes":["Il y a deux façons de compter la pauvreté. Elles ne racontent pas la même histoire.","Il faut toujours dire laquelle on utilise."]},{"titre":"Deux mesures","lettres":[{"lettre":"Absolue","sens":"un seuil fixe : 3 dollars par jour (Banque mondiale)"},{"lettre":"Relative","sens":"un seuil qui dépend du pays : 60 % de la médiane"},{"lettre":"Médiane","sens":"la moitié des gens a plus, l'autre moitié a moins"}],"textes":["En France, en 2024 : un seuil de 1 337 € par mois pour une personne seule, et 15,4 % de la population en dessous (Insee)."]},{"titre":"Exemple","textes":["Un pays a un niveau de vie médian de 1 500 € par mois. Seuil : 0,60 × 1 500 = 900 €.","Dix ans après, la médiane est de 2 000 €. Seuil : 1 200 €.","Quelqu'un passe de 850 € à 1 100 €. Il vit mieux, mais il est toujours sous le seuil."],"piege":"Si tout le monde devient deux fois plus riche, la pauvreté relative ne change pas. Les écarts sont restés les mêmes."},{"titre":"Pour le bac","textes":["L'école fait baisser la pauvreté : meilleur métier, meilleure santé, et les enfants vont plus loin à leur tour.","Pour le pays : des gens formés inventent, donc plus de croissance. C'est un cercle qui monte.","La croissance aide, mais ne suffit pas. Tout dépend de la façon dont elle est partagée."]}],"pointsCles":["absolue : manquer de l'essentiel","relative : loin des autres","l'école aide à en sortir"],"autrement":"Avoir 8 de moyenne quand la classe a 9, ou quand elle a 16 : même note, pas la même place.","exercice":{"question":"Sept personnes gagnent par mois : 700, 1 000, 1 300, 1 600, 1 900, 2 500 et 6 000 €. Trouve la médiane, le seuil à 60 %, et le taux de pauvreté.","solution":["Dans l'ordre, celle du milieu est la quatrième : 1 600 €.","Seuil : 0,60 × 1 600 = 960 €.","Une seule personne est en dessous : 700 €.","Taux : 1 ÷ 7 = environ 14,3 %."]}},"numero":4}]],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-4","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"pauvrete-et-education","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25rj2bc0e_f_i.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3ls3kl2iu3qgm.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Pauvreté et école · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"miif14IEKr7i30i120_rt"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25rj2bc0e_f_i.js"
+3:"/phi/_next/static/chunks/3ls3kl2iu3qgm.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[87412,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"libre-echange-ou-protection","nom":"Ouvrir ou protéger ?","matiere":"economie","chapitre":"commerce-mondial","phrase":"Lever la barrière, ou la baisser.","objet":"barriere","question":"Un pays met une taxe de 25 % sur les vélos importés. Qui paie, au final ?","reponses":["Seulement les fabricants étrangers","Souvent les clients du pays"],"bonneReponse":1,"explication":"Le magasin paie plus cher et monte ses prix. Les usines du pays sont protégées, mais les clients perdent du pouvoir d'achat.","motDuCours":"protectionnisme","debutDeReponse":"Le libre-échange et le protectionnisme s'opposent…","reponseModele":"Le libre-échange ouvre les frontières : prix plus bas, plus de choix, mais des emplois menacés. Le protectionnisme protège les entreprises du pays avec des taxes ou des règles, mais les prix montent et les autres pays peuvent répondre.","cours":[{"titre":"L'idée","textes":["Libre-échange : les produits passent sans obstacle. Protectionnisme : le pays met des obstacles.","Autarcie : le pays vit sans aucun échange. C'est très rare, et cela rend pauvre."]},{"titre":"Les obstacles","lettres":[{"lettre":"Tarifaire","sens":"le droit de douane : une taxe à l'entrée"},{"lettre":"Quota","sens":"une quantité maximale"},{"lettre":"Normes","sens":"des règles de sécurité ou d'étiquetage"},{"lettre":"Subvention","sens":"l'État aide ses entreprises"},{"lettre":"Contenu local","sens":"une part doit être fabriquée sur place"}],"textes":["Tout ce qui n'est pas une taxe s'appelle une barrière non tarifaire."]},{"titre":"Exemple","textes":["Un vélo étranger coûte 400 €. Un vélo du pays coûte 460 €.","Taxe de 25 % : 400 × 1,25 = 500 €. Le vélo du pays devient le moins cher.","Les usines du pays vendent plus. Mais le client paie 460 € au lieu de 400 €."],"piege":"Une norme n'est pas toujours du protectionnisme caché. Interdire un jouet dangereux, c'est protéger les enfants."},{"titre":"Pour le bac","textes":["Pour le libre-échange : prix, choix, chaque pays fait ce qu'il fait le mieux.","Pour la protection : aider une industrie jeune, garder des produits vitaux comme les médicaments, se défendre contre un concurrent qui triche.","Le risque : une guerre commerciale. L'autre pays taxe à son tour, et tout le monde perd."]}],"pointsCles":["ouvrir : prix plus bas","protéger : emplois du pays","taxes et quotas"],"autrement":"À la cantine, tu échanges ton dessert contre des frites. Si chacun garde tout, personne n'a son plat préféré.","exercice":{"question":"Un pays importe 50 000 machines à 300 €. Il met une taxe de 20 %. Les importations tombent à 30 000. Combien rapporte la taxe ? Quel est le nouveau prix ?","solution":["Taxe par machine : 0,20 × 300 = 60 €. Nouveau prix : 360 €.","Recette : 30 000 × 60 = 1 800 000 €.","Les importations baissent de 20 000 machines : (30 000 − 50 000) ÷ 50 000 = −40 %.","L'État gagne de l'argent, mais les acheteurs paient 60 € de plus."]}}}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"explication","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"libre-echange-ou-protection","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25rj2bc0e_f_i.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3ls3kl2iu3qgm.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ouvrir ou protéger ? · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"miif14IEKr7i30i120_rt"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

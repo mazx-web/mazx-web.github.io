@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25rj2bc0e_f_i.js"
+3:"/phi/_next/static/chunks/3ls3kl2iu3qgm.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[90887,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-2",{"lecon":{"id":"libertes-au-travail","nom":"Libertés au travail","matiere":"droit","chapitre":"travail-salarie","phrase":"On garde ses droits en passant la porte.","objet":"camera","question":"Un employeur peut-il filmer un salarié en secret, toute la journée ?","reponses":["Non, il doit prévenir et rester mesuré","Oui, il est chez lui"],"bonneReponse":0,"explication":"Un salarié garde sa vie privée au travail. On peut filmer une caisse contre le vol, mais il faut prévenir, et ne pas viser quelqu'un sans arrêt.","motDuCours":"justifié et proportionné","debutDeReponse":"L'employeur peut limiter une liberté si…","reponseModele":"Il peut le faire si c'est justifié par le travail à faire, et proportionné au but. Exemple : interdire les bijoux près d'une machine, oui. Les interdire dans un bureau, non.","cours":[{"titre":"L'idée","textes":["Le salarié obéit pour son travail, pas pour sa vie. Il reste un citoyen.","Mais certaines tâches demandent des limites. La loi cherche l'équilibre."]},{"titre":"Le test","lettres":[{"lettre":"Justifié ?","sens":"la tâche demande vraiment cette limite"},{"lettre":"Proportionné ?","sens":"la limite ne va pas plus loin que le but"}],"textes":["Il faut deux oui. Un seul non, et l'interdiction n'est pas valable."]},{"titre":"Exemples","lettres":[{"lettre":"Charlotte","sens":"obligatoire en cuisine : oui, pour l'hygiène"},{"lettre":"Barbe","sens":"interdite dans un magasin de jeux : non"},{"lettre":"Messages","sens":"marqués « personnel » : le chef ne les ouvre pas comme il veut"},{"lettre":"La critique","sens":"permise, mais pas l'insulte ni le mensonge"}],"textes":[],"piege":"La liberté d'expression s'arrête à l'abus. Le salarié a aussi un devoir de loyauté : il ne donne pas les secrets de l'entreprise."},{"titre":"Pour le bac","textes":["Cite la règle : une limite doit être justifiée par la nature de la tâche et proportionnée au but recherché.","Puis applique : quelle tâche ? quel but ? existe-t-il un moyen plus doux ?","Avec le numérique, la question revient tout le temps : géolocalisation, messagerie, réseaux sociaux."]}],"pointsCles":["le salarié garde ses libertés","une limite justifiée","et proportionnée"],"autrement":"Au lycée, on peut t'interdire ton téléphone pendant le contrôle. On ne peut pas te dire quoi écouter chez toi.","exercice":{"question":"Une entreprise installe un GPS dans les camionnettes. Il reste allumé le soir et le week-end, alors que les salariés gardent la camionnette. Est-ce permis ?","solution":["Le but : suivre les livraisons. C'est justifié pendant le travail.","Le soir et le week-end, il n'y a pas de livraison. Le GPS suit la vie privée.","C'est plus que nécessaire : ce n'est pas proportionné.","Il faut pouvoir l'éteindre hors du travail, et avoir prévenu les salariés."]}},"numero":2}]],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-2","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"libertes-au-travail","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25rj2bc0e_f_i.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3ls3kl2iu3qgm.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Libertés au travail · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"miif14IEKr7i30i120_rt"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

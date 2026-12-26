@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25rj2bc0e_f_i.js"
+3:"/phi/_next/static/chunks/3ls3kl2iu3qgm.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[90887,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-1",{"lecon":{"id":"rompre-le-contrat","nom":"Quitter son travail","matiere":"droit","chapitre":"travail-salarie","phrase":"Démission, licenciement, accord : trois portes.","objet":"porte","question":"Un patron dit à un salarié : « Tu es viré, ne reviens pas demain. » Est-ce légal ?","reponses":["Oui, c'est lui le chef","Non, il faut une raison et une procédure"],"bonneReponse":1,"explication":"Pour licencier, il faut une cause réelle et sérieuse, un entretien et une lettre qui explique. Sinon, le salarié peut aller aux prud'hommes.","motDuCours":"cause réelle et sérieuse","debutDeReponse":"La loi encadre le licenciement parce que…","reponseModele":"Perdre son travail est grave, et l'employeur est le plus fort. La loi exige donc une vraie raison, une procédure, et souvent une indemnité. Le salarié peut demander à un juge de vérifier.","cours":[{"titre":"L'idée","textes":["Un CDI n'a pas de date de fin. Mais on peut le rompre.","Tout dépend de qui le veut : le salarié, l'employeur, ou les deux."]},{"titre":"Les portes","lettres":[{"lettre":"Démission","sens":"le salarié part. Il respecte un préavis"},{"lettre":"Licenciement","sens":"l'employeur décide. Il doit avoir une cause"},{"lettre":"Rupture","sens":"conventionnelle : les deux sont d'accord"},{"lettre":"La retraite","sens":"fin de carrière"}],"textes":["Il existe aussi une rupture conventionnelle collective : un accord d'entreprise ouvre des départs volontaires."]},{"titre":"Exemple","textes":["Léa est licenciée après 6 ans, pour une raison non grave. Son salaire est de 2 000 €.","Indemnité minimale : un quart de mois par année. 2 000 ÷ 4 = 500 €. Et 500 × 6 = 3 000 €.","Elle reçoit aussi ses congés non pris, et elle fait un préavis. Elle a droit à l'assurance chômage si elle a assez travaillé."],"piege":"Motif personnel : lié au salarié, comme une faute. Motif économique : lié à l'entreprise, comme de graves difficultés. Ce n'est pas la même chose."},{"titre":"Pour le bac","textes":["La procédure du licenciement personnel : une lettre de convocation, un entretien, puis une lettre qui donne le motif.","Réelle : les faits sont vrais et vérifiables. Sérieuse : ils sont assez graves pour rompre le contrat.","Rupture conventionnelle : un entretien, une signature, 15 jours pour changer d'avis, puis l'administration vérifie."]}],"pointsCles":["une cause vraie et sérieuse","un entretien et une lettre","une indemnité"],"autrement":"Pour exclure un joueur, l'arbitre doit voir une vraie faute et montrer le carton. Il ne peut pas le faire parce qu'il n'aime pas sa coiffure.","exercice":{"question":"Paul, cuisinier, est licencié. La lettre dit : « Je n'ai plus confiance. » Aucun fait n'est cité. Le licenciement est-il valable ?","solution":["La règle : il faut une cause réelle et sérieuse.","Réelle ? Aucun fait précis n'est donné. On ne peut rien vérifier.","La condition manque. Le licenciement est sans cause réelle et sérieuse.","Paul peut saisir le conseil de prud'hommes et demander une indemnité."]}},"numero":1}]],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-1","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"rompre-le-contrat","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25rj2bc0e_f_i.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3ls3kl2iu3qgm.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Quitter son travail · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"miif14IEKr7i30i120_rt"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

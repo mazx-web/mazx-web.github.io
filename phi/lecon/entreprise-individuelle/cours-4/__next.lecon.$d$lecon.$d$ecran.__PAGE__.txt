@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25rj2bc0e_f_i.js"
+3:"/phi/_next/static/chunks/3ls3kl2iu3qgm.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[90887,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-4",{"lecon":{"id":"entreprise-individuelle","nom":"Entreprendre seul","matiere":"droit","chapitre":"entreprendre","phrase":"Simple à créer, mais que risque-t-on ?","objet":"boiteaoutils","question":"Un artisan seul fait faillite. Ses fournisseurs peuvent-ils prendre sa voiture familiale ?","reponses":["En principe non, depuis 2022","Oui, tout ce qu'il possède"],"bonneReponse":0,"explication":"Depuis la loi de 2022, les biens du métier et les biens personnels sont séparés automatiquement. Avant, l'artisan risquait tout.","motDuCours":"patrimoine","debutDeReponse":"Le risque de l'entreprise individuelle, c'était…","reponseModele":"L'entrepreneur et son entreprise sont la même personne. Avant, il risquait donc tous ses biens. La loi a peu à peu protégé sa maison, puis séparé ses biens personnels de ses biens professionnels.","cours":[{"titre":"L'idée","textes":["Chacun est libre de créer son activité. La forme la plus simple est l'entreprise individuelle : une personne, peu de papiers.","L'entreprise n'est pas une nouvelle personne juridique. C'est l'entrepreneur lui-même."]},{"titre":"Le patrimoine","lettres":[{"lettre":"Patrimoine","sens":"tout ce qu'on possède et tout ce qu'on doit"},{"lettre":"Unicité","sens":"l'ancien principe : une personne, un seul patrimoine"},{"lettre":"La maison","sens":"la résidence principale est insaisissable par les fournisseurs"},{"lettre":"Affectation","sens":"mettre à part les biens utiles au métier"}],"textes":["Depuis mai 2022, la séparation est automatique : un patrimoine professionnel, un patrimoine personnel."]},{"titre":"Exemple","textes":["Rosa est menuisière. Pour le métier : machines 12 000 €, camionnette 9 000 €. À elle : voiture 7 000 €, épargne 5 000 €.","Elle doit 26 000 € à ses fournisseurs. Ils peuvent saisir 12 000 + 9 000 = 21 000 €.","Sa voiture et son épargne sont protégées."],"piege":"Une banque peut demander à l'entrepreneur de renoncer à cette protection pour un prêt. Il faut réfléchir avant de signer."},{"titre":"Pour le bac","textes":["L'autre solution : créer une EURL, une société avec un seul associé. C'est une nouvelle personne, avec son propre patrimoine.","Entreprise individuelle : simple, peu de frais, on décide seul. Mais difficile de réunir beaucoup d'argent.","Le programme parle encore de l'ancien système. Explique l'ancien risque, puis dis ce que la loi de 2022 a changé."]}],"pointsCles":["une seule personne","des biens séparés depuis 2022","simple à créer"],"autrement":"Imagine deux tiroirs : un pour le métier, un pour la maison. Avant, tout était dans le même tiroir.","exercice":{"question":"Hugo veut ouvrir un food-truck, seul. Il a peu d'argent, une maison, et veut aller vite. Que lui conseiller ?","solution":["Il est seul et veut du simple : l'entreprise individuelle convient.","Sa maison : elle est protégée contre les fournisseurs. Et ses biens personnels sont séparés depuis 2022.","Attention : si sa banque lui demande de renoncer à cette protection, il risque plus.","S'il veut un associé plus tard, il pourra passer en société."]}},"numero":4}]],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-4","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"entreprise-individuelle","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25rj2bc0e_f_i.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3ls3kl2iu3qgm.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Entreprendre seul · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"miif14IEKr7i30i120_rt"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

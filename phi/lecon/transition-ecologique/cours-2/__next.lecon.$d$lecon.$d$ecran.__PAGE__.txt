@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25rj2bc0e_f_i.js"
+3:"/phi/_next/static/chunks/3ls3kl2iu3qgm.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[90887,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-2",{"lecon":{"id":"transition-ecologique","nom":"La transition écologique","matiere":"economie","chapitre":"croissance-durable","phrase":"Changer les règles pour changer les habitudes.","objet":"eolienne","question":"Pour qu'une usine pollue moins, quel moyen marche ?","reponses":["Seulement interdire","Seulement taxer","Plusieurs moyens ensemble"],"bonneReponse":2,"explication":"Une norme fixe une limite, une taxe donne envie de faire mieux, une aide permet de s'équiper. Souvent, on les combine.","motDuCours":"transition écologique","debutDeReponse":"Pour réussir la transition, l'État peut…","reponseModele":"Il peut interdire ou fixer des normes, taxer ce qui pollue, aider ce qui est propre, ou créer un marché de droits à polluer. Chaque outil change la production, la consommation et l'investissement.","cours":[{"titre":"L'idée","textes":["La transition écologique, c'est passer à une façon de vivre et de produire qui respecte la planète.","Elle passe par l'énergie, le logement, les transports et l'alimentation."]},{"titre":"Les outils","lettres":[{"lettre":"La norme","sens":"une limite obligatoire : émissions d'une voiture"},{"lettre":"La taxe","sens":"le pollueur paie pour chaque tonne"},{"lettre":"L'aide","sens":"une prime pour isoler sa maison"},{"lettre":"Le marché","sens":"des quotas de CO_{2} qu'on achète et qu'on vend"}],"textes":[]},{"titre":"Exemple","textes":["Une usine rejette 1 000 tonnes de CO_{2}. La taxe est de 60 € par tonne : elle paie 60 000 €.","Un filtre à 35 000 € par an évite 700 tonnes. Taxe restante : 300 × 60 = 18 000 €.","Total avec filtre : 35 000 + 18 000 = 53 000 €. C'est moins que 60 000 € : elle l'installe."],"piege":"Une taxe sur l'essence pèse plus sur ceux qui n'ont pas de bus. Sans aide pour eux, la mesure est injuste et mal acceptée."},{"titre":"Pour le bac","textes":["Effets sur la production : des métiers disparaissent, d'autres naissent. Sur la consommation : on change ses achats. Sur l'investissement : on s'équipe.","La norme est simple et sûre. La taxe laisse chacun choisir. L'aide coûte cher à l'État.","Choisis un outil, donne un avantage et une limite."]}],"pointsCles":["normes","taxes et quotas","aides"],"autrement":"Pour que ta chambre soit rangée, tes parents peuvent l'exiger, te priver d'écran, ou te récompenser. Souvent, ils font les trois.","exercice":{"question":"Usine A : éviter une tonne lui coûte 20 €. Usine B : 90 €. Chacune doit réduire de 100 tonnes. Un quota se vend 50 €. Que vont-elles faire ?","solution":["Sans échange : A paie 2 000 €, B paie 9 000 €. Total : 11 000 €.","Avec le marché : A réduit de 200 tonnes pour 4 000 €, et vend 100 quotas à 50 € : +5 000 €.","B achète ces 100 quotas : 5 000 € au lieu de 9 000 €.","Même baisse de 200 tonnes, mais le coût réel est de 4 000 € au lieu de 11 000 €."]}},"numero":2}]],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-2","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"transition-ecologique","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25rj2bc0e_f_i.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3ls3kl2iu3qgm.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"La transition écologique · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"miif14IEKr7i30i120_rt"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/25rj2bc0e_f_i.js"
+3:"/phi/_next/static/chunks/3ls3kl2iu3qgm.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[94475,["$2","$3","$11"],"default"]
+15:"ViewportBoundary"
+16:I[97367,["$2","$3"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"cycles-economiques","nom":"Les hauts et les bas","matiere":"economie","chapitre":"politiques-economiques","phrase":"L'économie monte, ralentit, chute, repart.","objet":"montagnesrusses","question":"La production d'un pays passe de +3 % à +1 %. Est-ce une récession ?","reponses":["Non, elle monte encore","Oui, elle baisse"],"bonneReponse":0,"explication":"À +1 %, on produit encore plus que l'année d'avant. La croissance ralentit, mais la production ne baisse pas. Une récession, c'est un taux négatif.","motDuCours":"cycle économique","debutDeReponse":"Un cycle économique, c'est…","reponseModele":"C'est une suite de phases qui se répètent : l'expansion, la crise, la récession, puis la reprise. L'État essaie de rendre ces mouvements moins forts.","cours":[{"titre":"L'idée","textes":["L'activité d'un pays ne monte pas en ligne droite. Elle va par vagues.","On suit le PIB : la valeur de tout ce qui est produit en un an."]},{"titre":"Les phases","lettres":[{"lettre":"Expansion","sens":"la production monte, on embauche"},{"lettre":"Crise","sens":"le moment où tout se retourne"},{"lettre":"Récession","sens":"la production baisse"},{"lettre":"Dépression","sens":"la baisse est longue et profonde"},{"lettre":"Reprise","sens":"la production repart"}],"textes":[]},{"titre":"Exemple","textes":["Un pays produit 400 milliards, puis 412, puis 404.","Première année : (412 − 400) ÷ 400 = 0,03, soit +3 %. C'est une expansion.","Deuxième année : (404 − 412) ÷ 412 = −0,019, soit environ −1,9 %. C'est une récession."],"piege":"« La croissance baisse » et « la production baisse » ne veulent pas dire la même chose. Regarde le signe du taux."},{"titre":"Pour le bac","textes":["Politique conjoncturelle : agir vite, pour quelques mois, contre une crise. Politique structurelle : changer les choses en profondeur, pour longtemps, comme l'école ou la recherche.","Politique contracyclique : aider quand ça va mal, freiner quand ça va trop vite.","Sur une courbe, repère les sommets et les creux, puis nomme les phases."]}],"pointsCles":["expansion","crise et récession","puis reprise"],"autrement":"Une montagne russe : on monte, on bascule, on descend, on remonte. L'État voudrait des bosses plus douces.","exercice":{"question":"PIB d'un pays, en milliards : 250, 260, 262, 254. Calcule les trois taux et nomme chaque moment.","solution":["De 250 à 260 : 10 ÷ 250 = +4 %. Expansion.","De 260 à 262 : 2 ÷ 260 = environ +0,8 %. La croissance ralentit.","De 262 à 254 : −8 ÷ 262 = environ −3,1 %. Récession.","Le sommet est à 262 : la crise se place juste après."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],"$L13"]}],"p":"$@14","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"exercice","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"cycles-economiques","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/25rj2bc0e_f_i.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3ls3kl2iu3qgm.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Les hauts et les bas · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$8"}},"u":"$@1c","b":"miif14IEKr7i30i120_rt"}
+1d:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","$L1d",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
+8:300
+1e:null
+1c:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"
