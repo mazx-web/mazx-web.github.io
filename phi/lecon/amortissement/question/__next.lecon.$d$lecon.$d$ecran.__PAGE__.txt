@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/1j-byx9fuf8-l.js"
+3:"/phi/_next/static/chunks/3eu7nzczxdmhh.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[12581,["$2","$3","$11"],"default"]
+15:"ViewportBoundary"
+16:I[97367,["$2","$3"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"amortissement","nom":"L'amortissement","matiere":"management","chapitre":"gestion-et-finance","phrase":"Un camion perd de la valeur chaque année.","objet":"camion","question":"Un camion coûte 50 000 € et servira 5 ans. Quelle charge compte-t-on chaque année ?","reponses":["50 000 € la première année","10 000 € par an"],"bonneReponse":1,"explication":"Le camion sert pendant 5 ans. On partage donc son coût sur 5 ans : 50 000 ÷ 5 = 10 000 € par an. C'est l'amortissement.","motDuCours":"amortissement","formule":"A = V ÷ n","debutDeReponse":"On partage le coût du camion parce que…","reponseModele":"Il est utilisé pendant plusieurs années. Chaque année, il s'use et perd de la valeur. L'amortissement compte cette perte comme une charge, année par année.","cours":[{"titre":"L'idée","textes":["Un bien qui sert plus d'un an, comme une machine, est une immobilisation. On l'écrit à l'actif, pas dans les charges.","Ensuite, on compte sa perte de valeur un peu chaque année."]},{"titre":"Les formules","formule":"A = V ÷ n","lettres":[{"lettre":"A","sens":"amortissement d'une année, en euros"},{"lettre":"V","sens":"coût d'acquisition hors taxe, avec le transport et l'installation"},{"lettre":"n","sens":"durée d'utilisation, en années"},{"lettre":"VNC","sens":"valeur nette comptable : V − ce qui est déjà amorti"}],"textes":["Si on prévoit de revendre le bien à la fin, on enlève d'abord ce prix de revente."]},{"titre":"Exemple","textes":["Camion : 48 000 € HT, plus 2 000 € d'aménagement. V = 50 000 €.","Durée : 5 ans. A = 50 000 ÷ 5 = 10 000 € par an.","Après 3 ans : amorti 30 000 €. VNC = 50 000 − 30 000 = 20 000 €."],"piege":"L'amortissement est une charge, mais aucun argent ne sort de la banque. L'argent est sorti le jour de l'achat."},{"titre":"Pour le bac","textes":["Bien acheté en cours d'année : on compte seulement la partie de l'année où il a servi.","Pour un stock ou une créance qui risque de perdre de la valeur, on parle de dépréciation. C'est le principe de prudence.","Si on vend le bien, on compare le prix de vente à la VNC."]}],"pointsCles":["le bien sert plusieurs années","il perd de la valeur","une charge chaque année"],"autrement":"Tu achètes un vélo 300 € et tu le gardes 3 ans. C'est comme s'il te coûtait 100 € par an.","exercice":{"question":"Une machine de 24 000 € est mise en service le 1er octobre. Elle servira 4 ans. Calcule l'amortissement de la première année, qui finit le 31 décembre.","solution":["Une année entière : 24 000 ÷ 4 = 6 000 €.","La machine a servi 3 mois sur 12.","6 000 × 3 ÷ 12 = 1 500 €."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],"$L13"]}],"p":"$@14","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"question","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"amortissement","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/1j-byx9fuf8-l.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3eu7nzczxdmhh.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"L'amortissement · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$8"}},"u":"$@1c","b":"X6-5WjMiO6M3hT7M0AnDU"}
+1d:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","$L1d",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
+8:300
+1e:null
+1c:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

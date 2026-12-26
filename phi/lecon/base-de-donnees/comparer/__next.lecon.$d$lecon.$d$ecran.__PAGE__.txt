@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/1j-byx9fuf8-l.js"
+3:"/phi/_next/static/chunks/3eu7nzczxdmhh.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[14244,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"base-de-donnees","nom":"Interroger une base","matiere":"management","chapitre":"sig","phrase":"Poser une question à un million de lignes.","objet":"classeur","question":"Deux clients s'appellent Martin. Comment la base les distingue-t-elle ?","reponses":["Par un numéro unique","Par l'ordre alphabétique"],"bonneReponse":0,"explication":"Chaque client a un identifiant unique : c'est la clé primaire. Deux personnes peuvent avoir le même nom, jamais le même identifiant.","motDuCours":"clé primaire","debutDeReponse":"Il faut une clé primaire parce que…","reponseModele":"Elle identifie chaque ligne sans erreur. Le nom ne suffit pas, car plusieurs personnes peuvent avoir le même. Une autre table peut ensuite utiliser cette clé pour faire le lien : c'est une clé étrangère.","cours":[{"titre":"L'idée","textes":["Une base relationnelle, ce sont des tableaux reliés entre eux. Chaque information est écrite une seule fois.","On l'interroge avec un langage : SQL."]},{"titre":"Le vocabulaire","lettres":[{"lettre":"Relation","sens":"un tableau : CLIENT, COMMANDE"},{"lettre":"Attribut","sens":"une colonne : nom, ville, date"},{"lettre":"Primaire","sens":"clé qui identifie chaque ligne"},{"lettre":"Étrangère","sens":"clé qui renvoie vers un autre tableau, notée avec #"},{"lettre":"Domaine","sens":"les valeurs permises : un prix est un nombre positif"}],"textes":["CLIENT (numCli, nom, ville). COMMANDE (numCom, date, montant, #numCli)."]},{"titre":"Exemple","formule":"SELECT … FROM … WHERE …","textes":["Les clients de Lyon : SELECT nom FROM CLIENT WHERE ville = 'Lyon' ;","Le nombre de commandes de plus de 100 € : SELECT COUNT(*) FROM COMMANDE WHERE montant > 100 ;","Relier les deux tableaux : … WHERE CLIENT.numCli = COMMANDE.numCli"],"piege":"Si tu oublies de relier les tableaux, la base mélange tous les clients avec toutes les commandes."},{"titre":"Pour le bac","textes":["Traduis la question : quelles colonnes ? (SELECT) quels tableaux ? (FROM) quelles conditions ? (WHERE).","Pour un total par groupe : SELECT ville, COUNT(*) FROM CLIENT GROUP BY ville ;","Data lake, ou lac de données : on y verse des données de toutes sortes, puis des programmes cherchent des liens."]}],"pointsCles":["identifier chaque ligne","le nom ne suffit pas","relier les tableaux"],"autrement":"Au vestiaire, on te donne un numéro. Deux manteaux noirs se ressemblent, deux numéros jamais.","exercice":{"question":"Table PRODUIT (ref, libelle, prix, stock). Écris la requête qui donne le libellé et le prix des produits dont le stock est plus petit que 10.","solution":["Colonnes voulues : libelle et prix. Tableau : PRODUIT. Condition : stock < 10.","SELECT libelle, prix FROM PRODUIT","WHERE stock < 10 ;"]}}}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"comparer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"base-de-donnees","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/1j-byx9fuf8-l.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3eu7nzczxdmhh.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Interroger une base · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"X6-5WjMiO6M3hT7M0AnDU"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

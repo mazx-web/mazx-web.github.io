@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/1j-byx9fuf8-l.js"
+3:"/phi/_next/static/chunks/3eu7nzczxdmhh.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[87412,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"sante-et-securite","nom":"Santé et sécurité","matiere":"management","chapitre":"rh-et-communication","phrase":"Protéger, c'est une obligation.","objet":"casque","question":"Un ouvrier refuse son casque. Son patron laisse faire. Qui est en faute ?","reponses":["Seulement l'ouvrier","Le patron aussi"],"bonneReponse":1,"explication":"L'employeur doit protéger la santé et la sécurité. Fournir le casque ne suffit pas : il doit aussi le faire porter.","motDuCours":"prévention","debutDeReponse":"L'employeur doit agir avant l'accident parce que…","reponseModele":"La loi l'oblige à protéger la santé des salariés, dans leur corps et dans leur tête. Prévenir évite la souffrance, et coûte moins cher qu'un accident : arrêts, remplacements, retards.","cours":[{"titre":"L'idée","textes":["Il y a des risques qu'on voit, comme une machine, et des risques qu'on ne voit pas, comme le stress.","La règle est la même : on les repère, on les évite, on informe."]},{"titre":"Le vocabulaire","lettres":[{"lettre":"Accident","sens":"du travail : il arrive à cause ou à l'occasion du travail"},{"lettre":"Maladie","sens":"professionnelle : elle vient peu à peu, à cause du travail"},{"lettre":"TMS","sens":"troubles musculo-squelettiques : dos, épaules, poignets"},{"lettre":"RPS","sens":"risques psychosociaux : stress, épuisement, violence"},{"lettre":"Document","sens":"unique : la liste écrite des risques et des actions"}],"textes":[]},{"titre":"Exemple","textes":["Une usine : 400 000 heures travaillées, 14 accidents avec arrêt.","Taux de fréquence : 14 × 1 000 000 ÷ 400 000 = 35 accidents par million d'heures.","L'an dernier : 42. Ça baisse, grâce à la formation et aux nouvelles protections."],"piege":"Le coût d'un accident est caché en partie : retard, remplaçant, temps des collègues, mauvaise image."},{"titre":"Pour le bac","textes":["Harcèlement : des propos ou des actes répétés qui abîment les conditions de travail. C'est interdit, et puni par la loi.","La Sécurité sociale prend en charge les accidents du travail. La complémentaire santé de l'entreprise complète.","Range tes propositions : supprimer le risque, protéger tout le monde, puis protéger chacun."]}],"pointsCles":["c'est une obligation légale","le corps et la tête","prévenir coûte moins cher"],"autrement":"Tu attaches ta ceinture avant l'accident, pas pendant.","exercice":{"question":"Un accident coûte 3 200 € d'arrêt, 1 900 € de remplacement et 900 € de retard. Une barrière coûte 4 500 € et évite 2 accidents par an. Est-ce rentable dès la première année ?","solution":["Coût d'un accident : 3 200 + 1 900 + 900 = 6 000 €.","Deux accidents évités : 12 000 €.","12 000 − 4 500 = 7 500 € d'économie. Et surtout, deux personnes ne sont pas blessées."]}}}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"explication","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"sante-et-securite","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/1j-byx9fuf8-l.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3eu7nzczxdmhh.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Santé et sécurité · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"X6-5WjMiO6M3hT7M0AnDU"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

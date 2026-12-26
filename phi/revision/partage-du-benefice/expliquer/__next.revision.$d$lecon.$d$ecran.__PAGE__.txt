@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/1j-byx9fuf8-l.js"
+3:"/phi/_next/static/chunks/3eu7nzczxdmhh.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[9835,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"partage-du-benefice","nom":"Partager le bénéfice","matiere":"management","chapitre":"gestion-et-finance","phrase":"Garder pour l'entreprise, ou verser aux associés.","objet":"gateau","question":"Une entreprise verse tout son bénéfice aux associés. Quel est le risque ?","reponses":["Aucun","Ne plus pouvoir investir seule"],"bonneReponse":1,"explication":"Le bénéfice gardé sert à investir sans emprunter. Si tout part en dividendes, il faudra demander de l'argent à la banque.","motDuCours":"affectation du résultat","debutDeReponse":"Si tout est versé aux associés…","reponseModele":"Les associés sont contents tout de suite, mais l'entreprise n'a plus de réserve pour investir ou passer une mauvaise année. Il faut un équilibre entre les dividendes et les réserves.","cours":[{"titre":"L'idée","textes":["Une fois par an, les associés décident du sort du bénéfice.","Deux envies s'opposent : être payé maintenant, ou rendre l'entreprise plus solide."]},{"titre":"Les parts","lettres":[{"lettre":"Légale","sens":"réserve obligatoire : 5 % du bénéfice, jusqu'à atteindre 10 % du capital"},{"lettre":"Réserves","sens":"ce que l'entreprise choisit de garder"},{"lettre":"Dividendes","sens":"ce qui est versé aux associés, pour chaque action ou part"},{"lettre":"Report","sens":"à nouveau : le petit reste, décidé l'année suivante"}],"textes":["S'il y avait une perte l'année d'avant, on la rembourse d'abord."]},{"titre":"Exemple","textes":["Bénéfice : 60 000 €. Réserve légale : 0,05 × 60 000 = 3 000 €.","Dividendes : 1 000 actions à 30 € = 30 000 €.","Reste : 60 000 − 3 000 − 30 000 = 27 000 €, mis en réserves."],"piege":"Mettre en réserve ne veut pas dire remplir un coffre. L'argent peut déjà être dans une machine ou un stock."},{"titre":"Pour le bac","textes":["Présente les deux points de vue : celui des associés, celui de l'entreprise.","Une société cotée en bourse verse souvent des dividendes réguliers pour rassurer les investisseurs.","Plus on garde, plus on peut s'autofinancer, et plus la valeur de la société peut monter."]}],"pointsCles":["garder ou distribuer","les dividendes pour les associés","les réserves pour investir"],"autrement":"Tu gagnes 100 € au vide-grenier avec un ami. Vous partagez tout, ou vous gardez de quoi louer un plus grand stand ?","exercice":{"question":"Bénéfice : 80 000 €. Perte de l'an dernier : 10 000 €. Réserve légale de 5 %. Dividendes : 2 000 actions à 20 €. Combien reste-t-il ?","solution":["On enlève la perte : 80 000 − 10 000 = 70 000 €. Réserve légale : 0,05 × 70 000 = 3 500 €.","Dividendes : 2 000 × 20 = 40 000 €.","Reste : 70 000 − 3 500 − 40 000 = 26 500 €."]}},"mode":"revision"}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"expliquer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"partage-du-benefice","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/1j-byx9fuf8-l.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3eu7nzczxdmhh.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Partager le bénéfice · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"X6-5WjMiO6M3hT7M0AnDU"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

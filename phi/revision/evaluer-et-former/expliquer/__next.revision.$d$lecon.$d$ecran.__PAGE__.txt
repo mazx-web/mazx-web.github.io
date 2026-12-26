@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/1j-byx9fuf8-l.js"
+3:"/phi/_next/static/chunks/3eu7nzczxdmhh.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[9835,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"evaluer-et-former","nom":"Évaluer et former","matiere":"management","chapitre":"rh-et-communication","phrase":"Rester employable toute sa vie.","objet":"diplome","question":"Une machine remplace ton travail. Qu'est-ce qui te protège le mieux ?","reponses":["Ton ancienneté","Ta capacité à apprendre un autre travail"],"bonneReponse":1,"explication":"C'est l'employabilité : pouvoir garder un emploi ou en trouver un autre. La formation continue l'entretient.","motDuCours":"employabilité","debutDeReponse":"La formation est utile aux deux, parce que…","reponseModele":"L'entreprise a des salariés à jour, donc plus efficaces. Le salarié garde sa valeur sur le marché du travail et peut évoluer. C'est pourquoi les deux peuvent payer une partie de la formation.","cours":[{"titre":"L'idée","textes":["Un métier change plusieurs fois dans une vie. Ce qu'on a appris à 20 ans ne suffit plus à 45 ans.","On évalue pour savoir où on en est. On se forme pour avancer."]},{"titre":"Le vocabulaire","lettres":[{"lettre":"Résultats","sens":"entretien d'évaluation : le travail de l'année. Il n'est pas obligatoire"},{"lettre":"Parcours","sens":"entretien de parcours professionnel : l'avenir du salarié. Il est obligatoire"},{"lettre":"Bilan","sens":"bilan de compétences : le salarié fait le point sur lui-même"},{"lettre":"Plan","sens":"de développement des compétences : les formations choisies par l'employeur"},{"lettre":"CPF","sens":"compte personnel de formation : le salarié choisit"}],"textes":[]},{"titre":"Exemple","textes":["Une formation de soudure coûte 3 600 €. L'employeur paie 60 %, le CPF du salarié paie le reste.","Employeur : 0,60 × 3 600 = 2 160 €. CPF : 3 600 − 2 160 = 1 440 €.","Après la formation, le salarié change de poste et l'atelier n'a pas besoin de recruter."],"piege":"Évaluer un travail, ce n'est pas juger une personne. Il faut des critères précis et les mêmes pour tous."},{"titre":"Pour le bac","textes":["La mobilité peut être interne (changer de poste) ou externe (changer d'entreprise), géographique ou fonctionnelle.","La loi a changé en octobre 2025 : l'entretien sur le parcours a lieu dans la première année, puis tous les 4 ans. Avant, c'était tous les 2 ans.","E-learning : on apprend en ligne, à son rythme. C'est souple, mais il faut être motivé."]}],"pointsCles":["les métiers changent","la formation garde l'employabilité","utile au salarié et à l'entreprise"],"autrement":"Un téléphone sans mise à jour finit par ne plus rien ouvrir. Pour les compétences, c'est pareil.","exercice":{"question":"Une entreprise de 150 salariés a formé 96 personnes cette année, pour 57 600 €. Calcule la part des salariés formés et le coût par personne.","solution":["Part : 96 ÷ 150 = 0,64, donc 64 %.","Coût : 57 600 ÷ 96 = 600 € par personne formée.","Pour juger, on compare à l'année d'avant."]}},"mode":"revision"}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"expliquer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"evaluer-et-former","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/1j-byx9fuf8-l.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/3eu7nzczxdmhh.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Évaluer et former · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"X6-5WjMiO6M3hT7M0AnDU"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"
