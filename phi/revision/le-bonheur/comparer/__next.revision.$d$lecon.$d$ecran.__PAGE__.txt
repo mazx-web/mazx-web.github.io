@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/3ep16q5c0f-mx.js"
+3:"/phi/_next/static/chunks/1tq0r-2xlyro4.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[14244,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"le-bonheur","nom":"Le bonheur","matiere":"philosophie","chapitre":"notions-generale","phrase":"Le trouver, ou le construire ?","objet":"trefle","question":"Pour Épicure, qui est le plus heureux ?","reponses":["Celui qui a le plus de plaisirs","Celui qui a des désirs simples"],"bonneReponse":1,"explication":"Épicure aime le plaisir, mais pas l'excès. Du pain, de l'eau et des amis suffisent. Celui qui veut toujours plus n'est jamais en paix.","motDuCours":"ataraxie","debutDeReponse":"Le bonheur n'est pas la même chose que le plaisir, car…","reponseModele":"Le plaisir est court : il passe. Le bonheur est un état qui dure et qui concerne toute la vie. On peut avoir beaucoup de plaisirs et être malheureux.","cours":[{"titre":"L'idée","textes":["Tout le monde veut être heureux. Mais personne ne sait dire exactement ce que c'est.","Le problème : le bonheur dépend-il de nous, ou de la chance ?"]},{"titre":"Les mots","lettres":[{"lettre":"Plaisir","sens":"agréable, mais court"},{"lettre":"Joie","sens":"une émotion forte, liée à un événement"},{"lettre":"Bonheur","sens":"un état complet et durable"},{"lettre":"Ataraxie","sens":"l'absence de trouble : la paix de l'âme"}],"textes":["Le mot « bonheur » contient « heur », la chance. Comme dans « malheur »."]},{"titre":"Les philosophes","lettres":[{"lettre":"Épicure","sens":"garde les désirs naturels et nécessaires, laisse les autres"},{"lettre":"Aristote","sens":"le but de toute vie, qu'on atteint en agissant bien"},{"lettre":"Épictète","sens":"change tes désirs plutôt que l'ordre du monde"},{"lettre":"Schopenhauer","sens":"la vie balance entre la souffrance et l'ennui"},{"lettre":"Kant","sens":"chacun s'en fait une image floue : on ne peut pas en donner la recette"}],"textes":[],"piege":"Épicure n'est pas « épicurien » au sens d'aujourd'hui. Il conseille une vie très simple."},{"titre":"Pour le bac","textes":["Sujet : « Le bonheur dépend-il de nous ? »","1) Non : la santé, la guerre, la naissance ne se choisissent pas. 2) Oui, en partie : nos désirs dépendent de nous (Épicure, Épictète). 3) Le bonheur se construit en agissant, avec les autres (Aristote).","Autre question : faut-il être heureux ou être juste ? Pour Kant, il faut d'abord mériter d'être heureux."]}],"pointsCles":["le plaisir passe","le bonheur dure","trier ses désirs"],"autrement":"Remplir un seau percé ne sert à rien. Avant de verser plus d'eau, bouche les trous.","exercice":{"question":"Classe ces désirs comme Épicure : boire quand on a soif, un grand restaurant, la célébrité, avoir des amis.","solution":["Boire : naturel et nécessaire. Avoir des amis aussi : il en faut pour être heureux.","Le grand restaurant : manger est naturel, mais ce luxe n'est pas nécessaire. À prendre avec mesure.","La célébrité : ni naturelle, ni nécessaire. Elle n'a pas de limite, donc elle rend malheureux.","Conclusion : la question n'est pas « est-ce agréable ? » mais « est-ce que ça s'arrête un jour ? »."]}},"mode":"revision"}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"comparer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"le-bonheur","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/3ep16q5c0f-mx.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/1tq0r-2xlyro4.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Le bonheur · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D, STMG et générale."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"sIgOIF9zmSxVSg1w5ZamQ"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

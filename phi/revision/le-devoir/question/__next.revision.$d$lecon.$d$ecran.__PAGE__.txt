@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/3ep16q5c0f-mx.js"
+3:"/phi/_next/static/chunks/1tq0r-2xlyro4.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[12581,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"le-devoir","nom":"Le devoir","matiere":"philosophie","chapitre":"notions-generale","phrase":"Rouge la nuit, sans personne. Tu t'arrêtes ?","objet":"feu","question":"Un marchand est honnête pour garder ses clients. Pour Kant, son geste est-il moral ?","reponses":["Oui, il est honnête","Non, il agit par intérêt"],"bonneReponse":1,"explication":"Il fait ce qu'il faut, mais pas pour la bonne raison. Si voler était sans risque, il volerait. Pour Kant, seule compte l'intention.","motDuCours":"impératif catégorique","debutDeReponse":"Agir par devoir, c'est différent d'agir par intérêt, car…","reponseModele":"Quand j'agis par intérêt, je cherche quelque chose en échange. Quand j'agis par devoir, je le fais parce que c'est bien, même si cela me coûte et même si personne ne me voit.","cours":[{"titre":"L'idée","textes":["Personne ne regarde. Tu trouves un portefeuille. Pourquoi le rendre ?","Le problème : d'où vient le devoir ? De la société, de la raison, ou des conséquences ?"]},{"titre":"Les mots","lettres":[{"lettre":"Obligation","sens":"je dois, mais je peux dire non"},{"lettre":"Contrainte","sens":"je suis forcé"},{"lettre":"Par devoir","sens":"parce que c'est bien"},{"lettre":"Conforme","sens":"le bon geste, mais peut-être par intérêt"}],"textes":["Un impératif peut être hypothétique : « si tu veux réussir, travaille ». Ou catégorique : « ne mens pas », sans « si »."]},{"titre":"Les philosophes","lettres":[{"lettre":"Kant","sens":"agis comme si ton choix devait devenir une loi pour tous"},{"lettre":"Kant, encore","sens":"ne traite jamais quelqu'un seulement comme un moyen"},{"lettre":"Mill","sens":"une action est bonne si elle augmente le bonheur de tous"},{"lettre":"Bergson","sens":"la société nous dresse ; mais des êtres exceptionnels nous attirent vers mieux"}],"textes":[],"piege":"Kant regarde l'intention, Mill regarde le résultat. Le même geste peut être jugé de deux façons."},{"titre":"Pour le bac","textes":["Sujet : « Peut-on mentir pour faire le bien ? »","1) Non : si tout le monde mentait, plus aucune parole ne vaudrait rien (Kant). 2) Mais un mensonge peut sauver une vie (Mill). 3) Le devoir demande de juger la situation, pas seulement de réciter une règle.","Fais le test de Kant : et si tout le monde faisait pareil ?"]}],"pointsCles":["par devoir, sans intérêt","et si tous le faisaient ?","intention ou résultat"],"autrement":"Aider une vieille dame devant une caméra, ou sans caméra : c'est le même geste, pas la même raison.","exercice":{"question":"Un ami te demande de copier sur toi au contrôle. Applique le test de Kant, puis celui de Mill.","solution":["Kant : et si tout le monde trichait ? Les notes ne voudraient plus rien dire. La règle se détruit : c'est non.","Kant, encore : ton ami se sert du prof et des autres comme de simples moyens.","Mill : un ami content, mais des élèves lésés et un ami qui n'apprend rien. Le bilan est plutôt négatif.","Ici, les deux tests disent non. Le plus intéressant, c'est quand ils ne sont pas d'accord."]}},"mode":"revision"}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"question","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"le-devoir","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/3ep16q5c0f-mx.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/1tq0r-2xlyro4.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Le devoir · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D, STMG et générale."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"sIgOIF9zmSxVSg1w5ZamQ"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

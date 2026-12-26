@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/3ep16q5c0f-mx.js"
+3:"/phi/_next/static/chunks/1tq0r-2xlyro4.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[90887,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-1",{"lecon":{"id":"art-et-beau","nom":"L'art et le beau","matiere":"philosophie","chapitre":"les-notions","phrase":"Des goûts et des couleurs, on discute quand même.","objet":"chevalet","question":"Tu dis « ce film est beau » et ton ami dit non. Pourquoi tu discutes ?","reponses":["Car tu penses que ce n'est pas qu'une question de goût","Pour rien, chacun ses goûts"],"bonneReponse":0,"explication":"Pour une glace à la fraise, personne ne discute. Pour une œuvre, on donne des raisons. On fait comme si l'autre pouvait être d'accord : c'est l'idée de Kant.","motDuCours":"jugement de goût","debutDeReponse":"Dire « c'est beau », ce n'est pas dire « ça me plaît », car…","reponseModele":"« Ça me plaît » ne parle que de moi. « C'est beau » parle de l'œuvre, et je voudrais que les autres soient d'accord. Pourtant, je ne peux pas le prouver comme un calcul. C'est tout le problème du goût.","cours":[{"titre":"L'idée","textes":["Le goût semble personnel. Pourtant, on se dispute, on écrit des critiques, on fait des musées.","Le problème : le beau est-il dans l'œuvre, ou dans celui qui regarde ?"]},{"titre":"Les mots","lettres":[{"lettre":"L'agréable","sens":"ce qui me plaît, à moi : un parfum, un plat"},{"lettre":"Le beau","sens":"ce qui devrait plaire à tous, sans qu'on puisse le prouver"},{"lettre":"L'esthétique","sens":"la réflexion sur le beau et sur l'art"},{"lettre":"Subjectif","sens":"qui dépend de la personne"}],"textes":[],"piege":"Beau ne veut pas dire joli. Un tableau peut montrer une chose laide, comme la guerre, et être beau."},{"titre":"Les philosophes","lettres":[{"lettre":"Kant","sens":"le beau plaît sans raison qu'on puisse démontrer, mais on attend l'accord de tous"},{"lettre":"Hume","sens":"le goût s'éduque : à force de comparer, on juge mieux"},{"lettre":"Hegel","sens":"la beauté de l'art dépasse celle de la nature, car elle vient de l'esprit"}],"textes":["Trois réponses : le beau se partage, il s'apprend, il a du sens."]},{"titre":"Pour le bac","textes":["Sujet : « Peut-on dire que toutes les œuvres se valent ? »","1) Oui : chacun ressent à sa façon. 2) Mais certaines œuvres traversent les siècles, et le goût s'éduque (Hume). 3) On peut discuter sans prouver : juger, c'est inviter l'autre à regarder mieux (Kant).","Choisis une œuvre que tu connais vraiment. Une chanson bien expliquée vaut mieux qu'un tableau cité au hasard."]}],"pointsCles":["agréable : pour moi","beau : on attend l'accord","le goût s'éduque"],"autrement":"La première fois, un café est amer. Après cent cafés, tu distingues dix goûts. Pour la musique ou la peinture, c'est pareil.","exercice":{"question":"« À chacun ses goûts » : cette phrase suffit-elle pour parler de l'art ? Construis une réponse en trois étapes.","solution":["Ce qui est vrai : je ne peux obliger personne à aimer. Le plaisir est personnel.","Ce qui manque : devant une œuvre, on donne des arguments. On ne le fait pas pour un parfum de glace.","Le mot utile : agréable ou beau, la différence de Kant.","Conclusion : la phrase marche pour l'agréable. Pour le beau, on peut discuter, même sans preuve."]}},"numero":1}]],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-1","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"art-et-beau","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/3ep16q5c0f-mx.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/1tq0r-2xlyro4.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"L'art et le beau · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D, STMG et générale."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"sIgOIF9zmSxVSg1w5ZamQ"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

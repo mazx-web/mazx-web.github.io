@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/3ep16q5c0f-mx.js"
+3:"/phi/_next/static/chunks/1tq0r-2xlyro4.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[9835,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"la-conscience","nom":"La conscience","matiere":"philosophie","chapitre":"notions-generale","phrase":"Se voir penser.","objet":"miroir","question":"Tu fais une grimace, seul. Quelqu'un entre. Que se passe-t-il, d'après Sartre ?","reponses":["Rien de spécial","Tu te vois soudain comme l'autre te voit"],"bonneReponse":1,"explication":"La honte arrive d'un coup. Pour Sartre, le regard de l'autre me fait prendre conscience de moi d'une nouvelle façon.","motDuCours":"conscience de soi","debutDeReponse":"Avoir conscience de soi, ce n'est pas se connaître, car…","reponseModele":"J'ai conscience d'exister et de penser, c'est certain. Mais je me trompe souvent sur ce que je suis vraiment : mes raisons, mes défauts. Pour me connaître, il me faut du temps, et les autres.","cours":[{"titre":"L'idée","textes":["Une caméra enregistre un coucher de soleil. Toi, tu sais que tu le regardes. C'est cela, la conscience.","Le problème : suis-je le mieux placé pour me connaître ?"]},{"titre":"Les mots","lettres":[{"lettre":"Spontanée","sens":"être éveillé, présent au monde"},{"lettre":"Réfléchie","sens":"savoir que l'on pense, dire « je »"},{"lettre":"Morale","sens":"la voix qui juge le bien et le mal"},{"lettre":"Le sujet","sens":"celui qui pense et dit « je »"}],"textes":[],"piege":"« Avoir conscience » et « avoir bonne conscience » : le même mot, deux sens. Annonce toujours lequel tu utilises."},{"titre":"Les philosophes","lettres":[{"lettre":"Descartes","sens":"« je pense, donc je suis » : la première certitude"},{"lettre":"Husserl","sens":"la conscience est toujours conscience de quelque chose"},{"lettre":"Locke","sens":"je suis la même personne parce que je me souviens"},{"lettre":"Sartre","sens":"j'ai besoin de l'autre pour savoir ce que je suis"},{"lettre":"Rousseau","sens":"la conscience morale est comme un instinct qui nous guide"}],"textes":[]},{"titre":"Pour le bac","textes":["Sujet : « Suis-je le mieux placé pour savoir qui je suis ? »","1) Oui : moi seul ai accès à mes pensées (Descartes). 2) Mais je me mens, et une partie de moi m'échappe (Freud). 3) Les autres m'aident à me voir, sans avoir toujours raison (Sartre).","Pascal ajoute que c'est la pensée qui fait la grandeur de l'humain, pourtant fragile comme un roseau."]}],"pointsCles":["savoir qu'on pense","toujours de quelque chose","l'autre me révèle"],"autrement":"Tu ne vois jamais ton visage directement. Il te faut un miroir, ou quelqu'un.","exercice":{"question":"À 5 ans, à 17 ans, à 60 ans : est-ce la même personne ? Réponds avec Locke, puis cherche une limite.","solution":["Ce qui change : le corps, les goûts, le caractère, les idées.","Locke : c'est la mémoire qui relie ces moments. Je suis celui qui se souvient.","Limite : j'ai oublié presque tout de mes 5 ans. Je serais donc quelqu'un d'autre ?","Une réponse : les récits des autres et les photos tiennent aussi le fil de mon histoire."]}}}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"expliquer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"la-conscience","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/3ep16q5c0f-mx.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/1tq0r-2xlyro4.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"La conscience · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D, STMG et générale."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"sIgOIF9zmSxVSg1w5ZamQ"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"
