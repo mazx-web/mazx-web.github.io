@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/0k6ld-fua5o0e.js"
+3:"/phi/_next/static/chunks/0zoqlcscne_ml.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[14244,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"valeur-ajoutee","nom":"La valeur ajoutée","matiere":"management","chapitre":"creer-de-la-valeur","phrase":"Ce que l'entreprise ajoute vraiment.","objet":"pieces","question":"Un boulanger vend pour 500 € de pain. Il a acheté 150 € de farine et d'énergie. Quelle richesse a-t-il créée ?","reponses":["500 €","350 €"],"bonneReponse":1,"explication":"La farine et l'énergie ont été créées par d'autres. Le boulanger a ajouté 500 − 150 = 350 €. C'est sa valeur ajoutée.","motDuCours":"valeur ajoutée","formule":"VA = production − consommations","debutDeReponse":"La valeur ajoutée, c'est…","reponseModele":"C'est la richesse créée par l'entreprise. On prend la valeur de la production, et on enlève ce qu'on a acheté à d'autres pour produire. Cette richesse est ensuite partagée.","cours":[{"titre":"L'idée","textes":["Une entreprise achète des choses, les transforme, et les revend plus cher.","La différence, c'est la valeur qu'elle a ajoutée avec son travail et ses machines."]},{"titre":"La formule","formule":"VA = production − CI","lettres":[{"lettre":"VA","sens":"valeur ajoutée, en euros"},{"lettre":"Production","sens":"valeur de ce qui est produit, en euros"},{"lettre":"CI","sens":"consommations intermédiaires : ce qui est acheté et utilisé pour produire"}],"textes":["La valeur ajoutée se partage : les salariés, l'État, les prêteurs, les associés, et l'entreprise elle-même."]},{"titre":"Exemple","textes":["Une menuiserie produit pour 800 000 €. Elle consomme 320 000 € de bois, d'énergie et de services.","VA = 800 000 − 320 000 = 480 000 €.","Les salaires et cotisations prennent 336 000 €. Part des salariés : 336 000 ÷ 480 000 = 0,70, donc 70 %."],"piege":"Les salaires ne sont pas une consommation intermédiaire. On ne les enlève pas pour trouver la valeur ajoutée."},{"titre":"Pour le bac","textes":["Il y a aussi la valeur perçue : ce que le client pense que le produit vaut. Elle dépend de la qualité, de la marque, du service.","Une organisation sans but de vente, comme une association, crée aussi de la valeur : une valeur sociale.","Écris toujours l'unité, et une phrase de conclusion."]}],"pointsCles":["la richesse créée","production moins consommations","elle est partagée"],"autrement":"Tu achètes un cadre à 5 €, tu le peins, tu le vends 20 €. Ton travail a ajouté 15 €.","exercice":{"question":"Une entreprise produit pour 250 000 € et consomme 90 000 €. Les salariés reçoivent 112 000 €. Calcule la valeur ajoutée et la part des salariés.","solution":["VA = 250 000 − 90 000 = 160 000 €.","Part des salariés : 112 000 ÷ 160 000 = 0,70.","Les salariés reçoivent 70 % de la valeur ajoutée."]}},"mode":"revision"}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"comparer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"valeur-ajoutee","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/0k6ld-fua5o0e.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/0zoqlcscne_ml.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : La valeur ajoutée · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"yBekwg6jEwmdBvGH2ioDU"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

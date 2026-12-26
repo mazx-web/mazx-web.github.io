@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/0k6ld-fua5o0e.js"
+3:"/phi/_next/static/chunks/0zoqlcscne_ml.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[9835,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"federer-les-acteurs","nom":"Fédérer les acteurs","matiere":"management","chapitre":"les-acteurs","phrase":"Faire avancer tout le monde dans le même sens.","objet":"gouvernail","question":"Un directeur demande l'avis de ses équipes, puis décide seul. Quel est son style ?","reponses":["Consultatif","Participatif"],"bonneReponse":0,"explication":"Il consulte, mais il garde la décision. Dans le style participatif, l'équipe décide avec lui.","motDuCours":"style de direction","debutDeReponse":"Un style de direction, c'est…","reponseModele":"C'est la façon dont un dirigeant décide et parle à ses équipes. Il peut être autoritaire, paternaliste, consultatif ou participatif. Le bon style dépend de la situation.","cours":[{"titre":"L'idée","textes":["Salariés, dirigeants, actionnaires : chacun a ses attentes. Un salaire, un bon travail, des bénéfices…","Parfois elles vont ensemble (que l'entreprise dure), parfois elles s'opposent (salaires ou dividendes). Le management cherche l'accord."]},{"titre":"Quatre styles","lettres":[{"lettre":"Autoritaire","sens":"il décide seul et contrôle"},{"lettre":"Paternaliste","sens":"il décide seul, mais il protège, en échange de loyauté"},{"lettre":"Consultatif","sens":"il demande l'avis, puis décide"},{"lettre":"Participatif","sens":"l'équipe décide avec lui"}],"textes":["Il n'y a pas de style parfait. En pleine urgence, décider seul peut être utile."]},{"titre":"Exemple","textes":["Une coopérative et une chaîne de magasins fusionnent. Dans la première, on vote. Dans la seconde, le siège décide.","Les équipes ne se comprennent pas : elles n'ont pas la même culture.","La direction crée des groupes mélangés et écrit des valeurs communes."],"piege":"La culture, ce n'est pas l'art ou le cinéma. Ce sont les valeurs, les habitudes et l'histoire partagées dans une organisation."},{"titre":"Pour le bac","textes":["Pour trouver le style, cherche dans le document : qui donne son avis ? qui décide à la fin ?","Le leader n'est pas toujours le chef. C'est celui que le groupe suit.","Un groupe soudé, c'est bien. Mais s'il veut trop rester d'accord, il peut prendre une mauvaise décision."]}],"pointsCles":["la façon de décider","autoritaire, paternaliste, consultatif, participatif","ça dépend de la situation"],"autrement":"Choisir un film à plusieurs : l'un impose, l'autre demande puis tranche, un troisième fait voter.","exercice":{"question":"« Je connais chacun d'entre vous comme ma famille. Faites-moi confiance, j'ai pris la bonne décision pour vous. » Quel est ce style ? Donne un avantage et une limite.","solution":["Le dirigeant décide seul, et il se présente comme un protecteur : style paternaliste.","Avantage : les salariés se sentent soutenus, l'ambiance peut être bonne.","Limite : ils ne participent pas aux décisions, et tout dépend d'une seule personne."]}},"mode":"revision"}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"expliquer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"federer-les-acteurs","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/0k6ld-fua5o0e.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/0zoqlcscne_ml.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Fédérer les acteurs · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"yBekwg6jEwmdBvGH2ioDU"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

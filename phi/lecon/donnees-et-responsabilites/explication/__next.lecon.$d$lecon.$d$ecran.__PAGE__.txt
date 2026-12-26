@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/0k6ld-fua5o0e.js"
+3:"/phi/_next/static/chunks/0zoqlcscne_ml.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[87412,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"donnees-et-responsabilites","nom":"Protéger les données","matiere":"management","chapitre":"organisations-et-societe","phrase":"Tes données t'appartiennent.","objet":"cadenas","question":"Un site veut garder ton adresse pour toujours, « au cas où ». A-t-il le droit ?","reponses":["Non","Oui, si tu es client"],"bonneReponse":0,"explication":"Le RGPD l'interdit. Il faut un but précis, et garder les données seulement le temps nécessaire.","motDuCours":"RGPD","debutDeReponse":"Le RGPD, c'est…","reponseModele":"C'est le règlement européen qui protège les données personnelles. Il faut un but clair, ne prendre que le nécessaire, et bien protéger. Chacun peut voir ses données, les corriger ou les faire effacer.","cours":[{"titre":"L'idée","textes":["Une donnée personnelle, c'est toute information qui permet de t'identifier : nom, photo, position, numéro.","Une entreprise a aussi des données stratégiques : ses prix, ses projets, ses clients. Les perdre peut la couler."]},{"titre":"Les règles","lettres":[{"lettre":"Un but","sens":"dire pourquoi on prend la donnée"},{"lettre":"Le minimum","sens":"ne demander que l'utile"},{"lettre":"Une durée","sens":"effacer quand ce n'est plus utile"},{"lettre":"La sécurité","sens":"protéger contre le vol"},{"lettre":"Tes droits","sens":"voir, corriger, faire effacer, s'opposer"}],"textes":["RGPD : règlement général sur la protection des données. En France, la CNIL le fait respecter."]},{"titre":"Exemple","textes":["Un club demande : nom, e-mail, taille, et métier des parents, pour une inscription au judo.","Le nom et l'e-mail servent à l'inscription. La taille sert au kimono. Le métier des parents ne sert à rien.","Il enlève cette case, et efface les fiches quand elles ne servent plus."],"piege":"Ce n'est pas parce qu'une donnée est publique qu'on peut en faire ce qu'on veut."},{"titre":"Pour le bac","textes":["Quand une administration utilise un algorithme pour décider, elle doit le dire et pouvoir l'expliquer.","Blockchain, ou chaîne de blocs : un registre partagé entre beaucoup d'ordinateurs. Une fois écrit, c'est très difficile à modifier. Elle sert à prouver un échange sans intermédiaire."]}],"pointsCles":["protéger les données personnelles","un but, et le strict nécessaire","droit de voir et d'effacer"],"autrement":"Tu prêtes ta clé à un voisin pour arroser les plantes. Pas pour faire un double, ni pour visiter la maison.","exercice":{"question":"Une salle de sport installe une appli. Elle demande le nom, l'e-mail, la position GPS tout le temps, et garde tout pendant 20 ans. Trouve deux problèmes, et une solution pour chacun.","solution":["Problème 1 : la position en continu n'est pas nécessaire pour réserver un cours. Solution : ne pas la demander.","Problème 2 : 20 ans, c'est bien trop long. Solution : effacer quand l'abonnement est fini et que plus aucune règle n'oblige à garder."]}}}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"explication","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"donnees-et-responsabilites","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/0k6ld-fua5o0e.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/0zoqlcscne_ml.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Protéger les données · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D et STMG."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"yBekwg6jEwmdBvGH2ioDU"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"
