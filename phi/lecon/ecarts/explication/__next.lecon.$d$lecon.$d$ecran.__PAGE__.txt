@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/15v9r-ihkkinq.js"
+3:"/phi/_next/static/chunks/0u0b9k84dpnrt.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[87412,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"ecarts","nom":"Écarts","matiere":"2i2d","chapitre":"tronc-commun","phrase":"Comparer le calcul et la réalité.","objet":"loupe","question":"Une simulation prévoit 20 °C. On mesure 21 °C, à 2 °C près. Peut-on dire que le modèle est faux ?","reponses":["Oui, il y a 1 °C d'écart","Non, l'écart est trop petit"],"bonneReponse":1,"explication":"La vraie valeur est quelque part entre 19 et 23 °C. 20 °C est dedans. Cette mesure ne montre donc pas d'erreur dans le modèle.","motDuCours":"écart relatif","formule":"écart relatif = |mesure − simulation| ÷ mesure","debutDeReponse":"On ne peut pas le dire parce que…","reponseModele":"La mesure est précise à 2 °C près, donc la vraie valeur est entre 19 et 23 °C. La simulation donne 20 °C, qui est dans cet intervalle.","cours":[{"titre":"L'idée","textes":["On compare trois choses : ce qu'on voulait, ce qu'on a simulé, ce qu'on a mesuré.","Il y a toujours un écart. La question est : est-il petit, et d'où vient-il ?"]},{"titre":"La formule","formule":"écart relatif = |mesure − simulation| ÷ mesure","lettres":[{"lettre":"|…|","sens":"on garde la valeur sans le signe"},{"lettre":"÷ mesure","sens":"on compare à la valeur mesurée"}],"textes":["On l'écrit en pourcentage. 0,05, c'est 5 %."]},{"titre":"Exemple","textes":["La simulation donne une vitesse de 24 km/h. On mesure 25 km/h.","Écart relatif : 1 ÷ 25 = 0,04, soit 4 %."],"piege":"1 km/h d'écart sur 25, c'est peu. Sur 2, c'est énorme. Voilà pourquoi on divise."},{"titre":"Pour le bac","textes":["Réponds en 4 temps. 1. Je calcule l'écart. 2. Je dis s'il est acceptable. 3. J'explique d'où il vient. 4. Je propose une amélioration.","Causes fréquentes : un frottement oublié, un paramètre mal réglé, un capteur peu précis."]}],"pointsCles":["la mesure est à 2 °C près","la vraie valeur est entre 19 et 23","20 est dedans"],"autrement":"Ton GPS dit 30 minutes, tu en mets 31. Tu ne le jettes pas. Mais s'il dit 30 et que tu mets 2 heures, il lui manquait une information.","exercice":{"question":"Cahier des charges : une lampe doit durer au moins 5 h. Simulation : 6,2 h. Mesure : 5,6 h. Quel est l'écart relatif ? La lampe convient-elle ?","solution":["Écart : 6,2 − 5,6 = 0,6 h.","Écart relatif : 0,6 ÷ 5,6 ≈ 0,11, soit 11 %. Le modèle est un peu trop optimiste.","5,6 h est plus que 5 h : la lampe convient."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"explication","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"ecarts","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/15v9r-ihkkinq.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/0u0b9k84dpnrt.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Écarts · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"mVzLItUcRJAsTEvSfQDJC"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

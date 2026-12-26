@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/15v9r-ihkkinq.js"
+3:"/phi/_next/static/chunks/0u0b9k84dpnrt.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[12581,["$2","$3","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"systemes","nom":"Systèmes et SysML","matiere":"2i2d","chapitre":"tronc-commun","phrase":"Ce qui est dedans, ce qui est dehors.","objet":"aspirateur","question":"Un robot aspirateur évite une chaise. La chaise fait-elle partie du système ?","reponses":["Oui, il en tient compte","Non, elle est dans son environnement"],"bonneReponse":1,"explication":"Le système, c'est ce qu'on conçoit : le robot et sa base. La chaise est dehors, mais elle agit sur lui. Elle est dans son environnement.","motDuCours":"frontière du système","debutDeReponse":"La chaise est dehors parce que…","reponseModele":"Le système est ce qu'on conçoit : le robot et sa base. On ne conçoit pas la chaise. Elle est dans l'environnement, même si le robot doit en tenir compte.","cours":[{"titre":"L'idée","textes":["Un système est un ensemble de pièces qui travaillent ensemble pour rendre un service.","La frontière sépare ce qu'on conçoit de ce qui est autour : l'utilisateur, le sol, la pluie, la prise."]},{"titre":"Les diagrammes SysML","lettres":[{"lettre":"Cas d'utilisation","sens":"à quoi ça sert, et pour qui"},{"lettre":"Exigences","sens":"ce que le système doit respecter"},{"lettre":"Blocs (BDD)","sens":"de quoi il est composé"},{"lettre":"Blocs internes (IBD)","sens":"ce qui circule entre les blocs"},{"lettre":"Séquence","sens":"qui parle à qui, dans l'ordre"},{"lettre":"États","sens":"ses situations : arrêt, marche, charge"}],"textes":[]},{"titre":"Exemple","textes":["Le robot. Service rendu : nettoyer le sol tout seul.","Blocs : batterie, moteurs, brosse, capteurs, carte. Dans l'IBD, une flèche va de la batterie aux moteurs : c'est de l'énergie."],"piege":"Le BDD dit « il y a une batterie ». L'IBD dit « elle alimente les moteurs »."},{"titre":"Pour le bac","textes":["Dans un IBD, repère d'abord le type de chaque flèche : matière, énergie ou information (MEI).","Cherche ensuite l'unité : des volts et des ampères pour l'énergie électrique, des bits pour l'information.","Une question simple : « que se passe-t-il si on coupe ce lien ? »"]}],"pointsCles":["le système est ce qu'on conçoit","la chaise n'est pas conçue","elle est dans l'environnement"],"autrement":"Dans un match, ton équipe est le système. Les adversaires, la pluie et le public sont dehors. Tu ne les choisis pas, mais ils comptent.","exercice":{"question":"Une trottinette électrique. Classe : batterie, route, moteur, pluie, conducteur, frein. Quel flux passe entre la batterie et le moteur ?","solution":["Dans le système : batterie, moteur, frein.","Dans l'environnement : route, pluie, conducteur.","Entre la batterie et le moteur : un flux d'énergie électrique."]}},"mode":"revision"}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"question","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"systemes","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/15v9r-ihkkinq.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/0u0b9k84dpnrt.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Systèmes et SysML · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"mVzLItUcRJAsTEvSfQDJC"}
+1e:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+8:300
+1f:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"

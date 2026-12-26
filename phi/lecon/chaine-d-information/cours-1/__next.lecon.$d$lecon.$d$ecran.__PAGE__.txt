@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/15v9r-ihkkinq.js"
+3:"/phi/_next/static/chunks/0u0b9k84dpnrt.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[90887,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-1",{"lecon":{"id":"chaine-d-information","nom":"Chaîne d'information","matiere":"2i2d","chapitre":"tronc-commun","phrase":"Sentir, décider, prévenir.","objet":"feu","question":"Un feu passe au vert quand une voiture arrive. Qu'est-ce qui la remarque en premier ?","reponses":["Le capteur","Le programme"],"bonneReponse":0,"explication":"Le capteur détecte la voiture et envoie un signal. Le programme reçoit ce signal, puis décide. Sans capteur, il ne sait rien du monde.","motDuCours":"chaîne d'information","debutDeReponse":"C'est le capteur parce que…","reponseModele":"Le capteur est le seul en contact avec la route. Il change la présence de la voiture en signal. Le programme traite ce signal, puis donne l'ordre.","cours":[{"titre":"L'idée","textes":["La chaîne d'information fait trois choses, comme toi : sentir, réfléchir, parler.","Elle donne ensuite des ordres à la chaîne de puissance, qui agit."]},{"titre":"Les fonctions","lettres":[{"lettre":"Acquérir","sens":"mesurer ou détecter : capteur, bouton"},{"lettre":"Traiter","sens":"calculer et décider : carte programmable"},{"lettre":"Communiquer","sens":"montrer ou envoyer : écran, voyant, Wi-Fi"}],"textes":[]},{"titre":"Exemple","textes":["Un portail. La télécommande et le détecteur d'obstacle acquièrent. La carte traite. Le voyant orange communique.","La carte envoie aussi un ordre au moteur : ouvrir, fermer ou stop."],"piege":"Le moteur n'est pas dans cette chaîne. Il est dans la chaîne de puissance."},{"titre":"Pour le bac","lettres":[{"lettre":"Logique","sens":"deux valeurs : 0 ou 1, ouvert ou fermé"},{"lettre":"Analogique","sens":"toutes les valeurs possibles, comme 2,37 V"},{"lettre":"Numérique","sens":"un nombre, écrit avec des bits"}],"textes":["Au bac, on te demande souvent de compléter les blocs. Demande-toi : cette pièce sent, décide, montre ou agit ?"]}],"pointsCles":["le capteur détecte la voiture","il envoie un signal","le programme décide ensuite"],"autrement":"Tu touches une casserole brûlante. Ta peau sent, ton système nerveux décide, ton bras se retire. Capteur, traitement, action.","exercice":{"question":"Un arrosage automatique contient : une sonde d'humidité, une carte programmable, un écran et une pompe. Classe chaque pièce.","solution":["Acquérir : la sonde d'humidité.","Traiter : la carte. Communiquer : l'écran.","La pompe agit : elle est dans la chaîne de puissance."]}},"numero":1}]],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-1","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"chaine-d-information","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/15v9r-ihkkinq.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/0u0b9k84dpnrt.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Chaîne d'information · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"mVzLItUcRJAsTEvSfQDJC"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

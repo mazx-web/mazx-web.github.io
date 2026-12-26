@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/15v9r-ihkkinq.js"
+3:"/phi/_next/static/chunks/0u0b9k84dpnrt.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[12581,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"cahier-des-charges","nom":"Besoin et exigences","matiere":"2i2d","chapitre":"tronc-commun","phrase":"Savoir ce qu'il faut réussir.","objet":"cible","question":"Quelle phrase est une vraie exigence pour un vélo électrique ?","reponses":["Il doit rouler longtemps","Il doit rouler 60 km avec une charge"],"bonneReponse":1,"explication":"« Longtemps » ne se mesure pas. « 60 km » se mesure : à la fin, on peut dire oui ou non. Une exigence doit pouvoir être vérifiée.","motDuCours":"exigence","debutDeReponse":"La deuxième phrase est une exigence parce que…","reponseModele":"Elle donne un critère, l'autonomie, et une valeur, 60 km. On peut faire un essai et répondre oui ou non. « Longtemps » ne se mesure pas.","cours":[{"titre":"L'idée","textes":["Avant de chercher une solution, on écrit ce que le produit doit faire. C'est le cahier des charges.","Une bonne exigence se mesure. Sinon, personne ne sait si elle est réussie."]},{"titre":"La méthode","lettres":[{"lettre":"Besoin","sens":"ce que la personne veut faire"},{"lettre":"Exigence","sens":"ce que le produit doit respecter"},{"lettre":"Critère","sens":"ce qu'on mesure"},{"lettre":"Niveau","sens":"la valeur à atteindre"},{"lettre":"Flexibilité","sens":"ce qu'on peut accepter en plus ou en moins"}],"textes":[]},{"titre":"Exemple","textes":["Besoin : boire frais en randonnée.","Exigence : l'eau reste fraîche. Critère : sa température après 6 h. Niveau : 10 °C au maximum."],"piege":"« Mettre une double paroi » n'est pas une exigence. C'est déjà une solution."},{"titre":"Pour le bac","textes":["Une question revient souvent : « l'exigence est-elle respectée ? » Réponds en 3 temps.","1. Je calcule ou je lis la valeur. 2. Je la compare au niveau demandé. 3. Je conclus par une phrase."]}],"pointsCles":["un critère : l'autonomie","une valeur : 60 km","on peut le vérifier"],"autrement":"« Sois à l'heure » est flou. « Sois là à 8 h 00 » est clair. À 8 h 05, tout le monde sait si c'est réussi.","exercice":{"question":"Une trottinette doit faire au moins 40 km. Sa batterie contient 360 Wh et elle consomme 8 Wh par km. L'exigence est-elle respectée ?","solution":["Autonomie : 360 ÷ 8 = 45 km.","45 km est plus grand que 40 km.","L'exigence est respectée, avec 5 km de marge."]}},"mode":"revision"}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"question","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"cahier-des-charges","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/15v9r-ihkkinq.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/0u0b9k84dpnrt.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Besoin et exigences · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"mVzLItUcRJAsTEvSfQDJC"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

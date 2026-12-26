@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/15v9r-ihkkinq.js"
+3:"/phi/_next/static/chunks/0u0b9k84dpnrt.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[14244,["$2","$3","$11"],"default"]
+15:"ViewportBoundary"
+16:I[97367,["$2","$3"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"simulation","nom":"Modèles et simulation","matiere":"2i2d","chapitre":"tronc-commun","phrase":"Tester avant de fabriquer.","objet":"avion","question":"Un ordinateur simule un avion en papier, mais on a oublié l'air dans le modèle. Que fait l'avion ?","reponses":["Il plane comme en vrai","Il tombe comme une pierre"],"bonneReponse":1,"explication":"C'est l'air qui le porte. L'ordinateur calcule seulement ce qu'on lui donne. Si le modèle oublie quelque chose, le résultat est faux.","motDuCours":"modèle","debutDeReponse":"Il tombe comme une pierre parce que…","reponseModele":"C'est l'air qui porte l'avion. Sans air dans le modèle, l'ordinateur ne garde que le poids. Il calcule juste, mais avec un modèle incomplet.","cours":[{"titre":"L'idée","textes":["Un modèle est une version simplifiée de la réalité. On garde ce qui compte, on laisse le reste.","Simuler, c'est faire tourner ce modèle sur ordinateur. On essaie 20 idées sans rien fabriquer."]},{"titre":"Les mots à connaître","lettres":[{"lettre":"Entrées","sens":"ce qu'on impose : une force, une tension, une température"},{"lettre":"Paramètres","sens":"ce qui décrit l'objet : masse, résistance, forme"},{"lettre":"Sorties","sens":"ce qu'on observe : une courbe, un tableau"},{"lettre":"Pas de calcul","sens":"le temps entre deux calculs"}],"textes":[]},{"titre":"Exemple","textes":["On simule 10 s de vol. Avec un pas de 0,1 s, l'ordinateur fait 100 calculs. Avec un pas de 0,001 s, il en fait 10 000.","Le résultat est plus précis, mais le calcul est 100 fois plus long."],"piege":"Un pas trop grand donne une courbe fausse, même avec un bon modèle."},{"titre":"Pour le bac","lettres":[{"lettre":"Volumique","sens":"la forme et la masse d'une pièce"},{"lettre":"Multiphysique","sens":"mécanique, électricité et chaleur ensemble"},{"lettre":"Schéma-bloc","sens":"des fonctions reliées entre elles"},{"lettre":"États","sens":"les situations d'un système"},{"lettre":"Tableur","sens":"une courbe tirée de mesures"}],"textes":["Pas fixe : simple. Pas variable : il devient plus petit quand ça change vite."]}],"pointsCles":["l'air porte l'avion","le modèle a oublié l'air","l'ordinateur calcule ce qu'on lui donne"],"autrement":"Une carte de randonnée est un modèle. Si le dessinateur oublie une rivière, tu la découvres les pieds dans l'eau.","exercice":{"question":"On lâche une feuille froissée de 2 m de haut. Le modèle sans air donne t = √(2 × 2 ÷ 9,81). On mesure 0,80 s. Que manque-t-il au modèle ?","solution":["Modèle : t = √0,408 ≈ 0,64 s.","La vraie chute dure 0,16 s de plus.","Il manque le frottement de l'air, qui ralentit la feuille."]}},"mode":"revision"}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]],"$L13"]}],"p":"$@14","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"comparer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"simulation","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/15v9r-ihkkinq.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/0u0b9k84dpnrt.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Modèles et simulation · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$8"}},"u":"$@1c","b":"mVzLItUcRJAsTEvSfQDJC"}
+1d:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","$L1d",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
+8:300
+1e:null
+1c:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"
