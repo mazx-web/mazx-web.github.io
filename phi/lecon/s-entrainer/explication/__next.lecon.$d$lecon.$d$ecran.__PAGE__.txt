@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/0degqkeekffkh.js"
+3:"/phi/_next/static/chunks/1135etknwdz_z.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[87412,["$2","$3","$11"],"default"]
+15:"ViewportBoundary"
+16:I[97367,["$2","$3"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"s-entrainer","nom":"S'entraîner","matiere":"grand-oral","chapitre":"preparer-l-oral","phrase":"Un oral se prépare à l'oral.","objet":"haltere","question":"Il te reste une heure. Qu'est-ce qui t'aide le plus ?","reponses":["Relire mon texte cinq fois","Le dire à voix haute, sans notes"],"bonneReponse":1,"explication":"Relire donne l'impression de savoir. Le dire sans notes te montre tout de suite où tu bloques, et tu t'en souviens mieux.","motDuCours":"se tester","debutDeReponse":"Je le dis à voix haute parce que…","reponseModele":"Le jour J, je devrai parler sans texte. En m'entraînant de la même façon, je vois où je bloque et je retiens mieux. Relire me donne seulement l'impression de savoir.","cours":[{"titre":"L'idée","textes":["On n'apprend pas à nager en lisant un livre sur la natation. Pour l'oral, c'est pareil.","C'est aussi la méthode de Phi : essayer d'abord, vérifier ensuite, recommencer plus tard."]},{"titre":"La méthode","lettres":[{"lettre":"Seul","sens":"debout, à voix haute, avec un minuteur"},{"lettre":"Filmé","sens":"regarde une fois, note une seule chose à changer"},{"lettre":"Devant un proche","sens":"demande-lui ce qu'il a compris"},{"lettre":"Devant un camarade","sens":"il joue le jury pendant 10 minutes"}],"textes":["Peu à la fois, mais souvent. Garde plusieurs jours entre deux essais."]},{"titre":"Exemple","textes":["Six semaines avant : les deux questions et les deux plans.","Quatre semaines : une fois par semaine, chaque question en entier.","Deux semaines : l'échange, avec 10 questions préparées.","La veille : un seul passage, puis tu dors."],"piege":"Prépare vraiment les deux questions. Le jury choisit, pas toi."},{"titre":"Pour le bac","textes":["Quelqu'un qui ne connaît rien au sujet doit pouvoir redire ta réponse. Sinon, simplifie.","Le trac est normal, même chez les professionnels. Souffle lentement, plus longtemps que tu n'inspires.","Le jour J : convocation, pièce d'identité, feuille signée et stylos."]}],"pointsCles":["le jour J, je parle sans texte","je vois où je bloque","relire donne l'impression de savoir"],"autrement":"Regarder un tuto de skate dix fois ne fait pas tenir sur la planche. Monter dessus, si.","exercice":{"question":"Tu as 4 semaines et deux questions. Tu veux dire chaque question 2 fois par semaine, en entier : 10 min d'exposé et 5 min de correction. Combien de temps par semaine ? En tout ?","solution":["Par semaine : 2 questions × 2 fois = 4 passages.","4 × (10 + 5) = 60 minutes par semaine.","En 4 semaines : 4 heures en tout. C'est peu, pour un coefficient 12."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],"$L13"]}],"p":"$@14","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"explication","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"s-entrainer","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/0degqkeekffkh.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/1135etknwdz_z.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"S'entraîner · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$8"}},"u":"$@1c","b":"UAANjSD58mpkBey-6Qozs"}
+1d:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","$L1d",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
+8:300
+1e:null
+1c:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"
