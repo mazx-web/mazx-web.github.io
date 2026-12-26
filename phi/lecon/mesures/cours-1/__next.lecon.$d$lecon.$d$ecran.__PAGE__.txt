@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/3myvjom1f5t0_.js"
+3:"/phi/_next/static/chunks/1fvtdl8-g5ksn.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[90887,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/1tob1pzmxl04i.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12","cours-1",{"lecon":{"id":"mesures","nom":"Mesures et incertitudes","matiere":"physique-chimie","chapitre":"mesures","phrase":"Dispersion, moyenne et précision.","objet":"chronometre","question":"Trois amis chronomètrent la même chute : 2,1 s, 2,3 s et 2,2 s. Qui s'est trompé ?","reponses":["Au moins deux d'entre eux","Personne, c'est normal"],"bonneReponse":1,"explication":"Une mesure varie toujours un peu : le réflexe, l'appareil, la lecture. On appelle ça la dispersion. On garde donc la moyenne, avec une incertitude.","motDuCours":"incertitude-type","formule":"u = s ÷ √n","debutDeReponse":"Personne ne s'est trompé parce que…","reponseModele":"Toute mesure varie un peu, à cause du réflexe, de l'appareil et de la lecture. On garde la moyenne des trois et on donne une incertitude.","cours":[{"titre":"L'idée","textes":["Une mesure n'est jamais parfaite. Si tu la refais, tu trouves une valeur un peu différente.","L'incertitude-type dit de combien ton résultat peut bouger. Plus elle est petite, plus il est précis."]},{"titre":"La formule","formule":"u = s ÷ √n","lettres":[{"lettre":"u","sens":"incertitude-type, même unité que la mesure"},{"lettre":"s","sens":"écart-type de la série, donné par la calculatrice"},{"lettre":"n","sens":"nombre de mesures"}],"textes":["Le résultat, c'est la moyenne. Avec plus de mesures, u devient plus petite."]},{"titre":"Exemple","textes":["Moyenne : (2,1 + 2,3 + 2,2) ÷ 3 = 2,2 s. La calculatrice donne s = 0,1 s.","u = 0,1 ÷ √3 ≈ 0,06 s.","On écrit : t = 2,20 s, avec u(t) = 0,06 s."],"piege":"Arrondis le résultat au même rang que l'incertitude : 2,20 s, pas 2,2 s."},{"titre":"Pour le bac","formule":"z = |m − m_{ref}| ÷ u","lettres":[{"lettre":"m","sens":"ta mesure"},{"lettre":"m_{ref}","sens":"la valeur de référence, attendue"},{"lettre":"z","sens":"nombre d'incertitudes-types entre les deux"}],"textes":["Si z est petit, souvent plus petit que 2, ta mesure est compatible avec la référence.","Avec une référence de 2,15 s : z = 0,05 ÷ 0,06 ≈ 0,8. C'est compatible."]}],"pointsCles":["une mesure varie toujours un peu","on garde la moyenne","on donne une incertitude"],"autrement":"Lance dix fléchettes au même endroit. Elles forment un petit groupe. Le milieu du groupe, c'est la moyenne. La largeur du groupe, c'est la dispersion.","exercice":{"question":"Tu mesures 4 fois une tension : 5,0 V, 5,2 V, 5,1 V et 5,1 V. L'écart-type est s = 0,08 V. Écris le résultat avec son incertitude-type.","solution":["Moyenne : (5,0 + 5,2 + 5,1 + 5,1) ÷ 4 = 5,1 V.","Incertitude-type : u = 0,08 ÷ √4 = 0,04 V.","Résultat : U = 5,10 V, avec u(U) = 0,04 V."]}},"numero":1}]],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":"$L14"}]]}],"p":"$@15","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"cours-1","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"mesures","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/1tob1pzmxl04i.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/3myvjom1f5t0_.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/1fvtdl8-g5ksn.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Mesures et incertitudes · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"diqmJ0bV7_PzXkZOws5Q8"}
+14:["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]
+8:300
+1e:null
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+15:"$undefined"
