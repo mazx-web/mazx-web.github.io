@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/1i7i2c1gxcdoj.js"
+3:"/phi/_next/static/chunks/36-_n1cqjb3fy.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/3z24vnw0v78gl.js"
+12:I[12581,["$2","$3","$11"],"default"]
+15:"ViewportBoundary"
+16:I[97367,["$2","$3"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"$Sreact.suspense"
+1a:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"choisir-un-materiau","nom":"Choisir un matériau","matiere":"2i2d","chapitre":"itec","phrase":"Léger, solide ou pas cher ?","objet":"canette","question":"Deux barres ont la même taille, une en acier et une en aluminium. Laquelle plie le moins ?","reponses":["L'acier","L'aluminium"],"bonneReponse":0,"explication":"L'acier est environ 3 fois plus rigide. Mais il est aussi environ 3 fois plus lourd. Il n'y a pas de meilleur matériau : ça dépend du besoin.","motDuCours":"compromis","debutDeReponse":"L'acier plie le moins parce que…","reponseModele":"Son module d'Young est environ 3 fois plus grand que celui de l'aluminium, donc il se déforme moins. Mais à taille égale, il est aussi 3 fois plus lourd.","cours":[{"titre":"L'idée","textes":["Un matériau est toujours un compromis. Léger, rigide, résistant, pas cher, recyclable : on ne peut pas tout avoir.","On part du besoin, puis on compare les matériaux."]},{"titre":"Quelques valeurs","lettres":[{"lettre":"Acier","sens":"E = 200 GPa, 7 800 kg/m³"},{"lettre":"Aluminium","sens":"E = 70 GPa, 2 700 kg/m³"},{"lettre":"Bois","sens":"E ≈ 10 GPa, 500 kg/m³"},{"lettre":"Plastique ABS","sens":"E ≈ 2 GPa, 1 050 kg/m³"}],"textes":["E mesure la rigidité. Re et Rm mesurent la résistance. Ce n'est pas la même chose."]},{"titre":"Exemple","textes":["Pour une barre qu'on tire, on compare la rigidité par kilo : E ÷ ρ.","Acier : 200 000 ÷ 7 800 ≈ 26. Aluminium : 70 000 ÷ 2 700 ≈ 26.","À masse égale, ils se valent. Pour une pièce qui plie, l'aluminium gagne, car il est plus épais."],"piege":"Rigide ne veut pas dire résistant. Le verre est rigide, mais il casse."},{"titre":"Pour le bac","textes":["Carte d'Ashby : chaque matériau est une bulle. Un axe pour la masse, un pour la rigidité. On cherche en haut à gauche : rigide et léger.","Matrice de choix : une note par critère, un coefficient par critère, puis on additionne.","Pense aussi au CO_{2}, au recyclage et au procédé."]}],"pointsCles":["le module d'Young de l'acier est 3 fois plus grand","il se déforme moins","mais il est 3 fois plus lourd"],"autrement":"Pour courir, tu prends des baskets, pas des bottes de chantier. Les bottes sont plus solides, mais ce n'est pas ce qu'il te faut.","exercice":{"question":"Notes sur 5. Masse (coef. 3) : aluminium 5, acier 2, plastique 5. Prix (coef. 2) : 3, 5, 4. Recyclage (coef. 1) : 5, 5, 2. Quel matériau gagne ?","solution":["Aluminium : 5 × 3 + 3 × 2 + 5 × 1 = 26.","Acier : 2 × 3 + 5 × 2 + 5 × 1 = 21. Plastique : 5 × 3 + 4 × 2 + 2 × 1 = 25.","L'aluminium gagne, de peu."]}},"mode":"revision"}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/3z24vnw0v78gl.js","async":true}]],"$L13"]}],"p":"$@14","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"question","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"choisir-un-materiau","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"revision","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/1i7i2c1gxcdoj.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/36-_n1cqjb3fy.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Révision : Choisir un matériau · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$8"}},"u":"$@1c","b":"ipTRkzJiIoteG25LTgQkg"}
+1d:I[97367,["$2","$3"],"OutletBoundary"]
+13:["$","$L1d",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
+8:300
+1e:null
+1c:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+14:"$undefined"

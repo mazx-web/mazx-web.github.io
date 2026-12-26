@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/1i7i2c1gxcdoj.js"
+3:"/phi/_next/static/chunks/36-_n1cqjb3fy.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[9835,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"vitesses","nom":"Vitesses","matiere":"2i2d","chapitre":"itec","phrase":"De la rotation au déplacement.","objet":"velo","question":"Deux roues de vélo font le même nombre de tours par minute. L'une est deux fois plus grande. Quel vélo va le plus vite ?","reponses":["Celui à grandes roues","Les deux pareil"],"bonneReponse":0,"explication":"À chaque tour, la roue avance de son périmètre. Deux fois plus grande, elle avance deux fois plus.","motDuCours":"vitesse angulaire","formule":"v = R × ω","debutDeReponse":"C'est celui à grandes roues parce que…","reponseModele":"À chaque tour, une roue avance de son périmètre. Avec un rayon deux fois plus grand, le périmètre est double, donc le vélo va deux fois plus vite.","cours":[{"titre":"L'idée","textes":["Quand un objet tourne, tous ses points font le même nombre de tours. Mais un point loin du centre parcourt un plus grand cercle, donc il va plus vite."]},{"titre":"La formule","formule":"v = R × ω","lettres":[{"lettre":"v","sens":"vitesse du point, en m/s"},{"lettre":"R","sens":"distance au centre, en m"},{"lettre":"ω","sens":"vitesse angulaire, en rad/s"}],"textes":["Avec n en tours par minute : ω = 2π × n ÷ 60."]},{"titre":"Exemple","textes":["Une roue de rayon 0,35 m tourne à 120 tr/min.","ω = 2π × 120 ÷ 60 ≈ 12,6 rad/s. v = 0,35 × 12,6 ≈ 4,4 m/s.","En km/h : 4,4 × 3,6 ≈ 16 km/h."],"piege":"R est le rayon, pas le diamètre. Et il est en mètres."},{"titre":"Pour le bac","lettres":[{"lettre":"Rotation","sens":"chaque point fait un cercle ou un arc"},{"lettre":"Translation rectiligne","sens":"tous les points avancent en ligne droite"},{"lettre":"Mouvement plan","sens":"un mélange, comme une bielle"}],"textes":["La loi entrée-sortie donne la sortie selon l'entrée. Exemple : l'angle du moteur donne la position du portail.","Vitesse = dérivée de la position. Accélération = dérivée de la vitesse."]}],"pointsCles":["à chaque tour, elle avance de son périmètre","le périmètre est double","elle va deux fois plus vite"],"autrement":"Sur un manège, assieds-toi près du centre, puis au bord. Le tour dure le même temps, mais au bord, tu files bien plus vite.","exercice":{"question":"Un disque de meuleuse a un diamètre de 125 mm et tourne à 11 000 tr/min. Il ne doit pas dépasser 80 m/s au bord. Est-ce respecté ?","solution":["Rayon : 125 ÷ 2 = 62,5 mm = 0,0625 m.","ω = 2π × 11 000 ÷ 60 ≈ 1 152 rad/s.","v = 0,0625 × 1 152 ≈ 72 m/s. C'est moins que 80 m/s : respecté."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"expliquer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"vitesses","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/1i7i2c1gxcdoj.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/36-_n1cqjb3fy.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Vitesses · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"ipTRkzJiIoteG25LTgQkg"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"

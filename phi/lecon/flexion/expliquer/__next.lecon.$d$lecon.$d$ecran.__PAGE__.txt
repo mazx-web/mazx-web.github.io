@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:"/phi/_next/static/chunks/1i7i2c1gxcdoj.js"
+3:"/phi/_next/static/chunks/36-_n1cqjb3fy.js"
+4:I[26358,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+11:"/phi/_next/static/chunks/06wagovx6c593.js"
+12:I[9835,["$2","$3","$11"],"default"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1b:I[27201,["$2","$3"],"IconMark"]
+:HL["/phi/_next/static/chunks/2nxzq0jhw72xy.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"lecon":{"id":"flexion","nom":"Flexion","matiere":"2i2d","chapitre":"itec","phrase":"Plier moins sans ajouter de matière.","objet":"plongeoir","question":"Une règle posée à plat plie facilement. Et si on la met sur la tranche ?","reponses":["Elle plie beaucoup moins","Elle plie autant"],"bonneReponse":0,"explication":"C'est la même matière, mais plus haute. Pour résister à la flexion, la hauteur compte bien plus que la largeur.","motDuCours":"moment quadratique","formule":"I = b × h³ ÷ 12","debutDeReponse":"Elle plie beaucoup moins parce que…","reponseModele":"Sur la tranche, la règle est plus haute. En flexion, la hauteur compte au cube. Avec la même matière, elle devient beaucoup plus rigide.","cours":[{"titre":"L'idée","textes":["Quand une planche plie, un côté s'étire et l'autre se comprime. Au milieu, rien ne change.","La matière utile est donc loin du milieu, en haut et en bas."]},{"titre":"La formule","formule":"I = b × h³ ÷ 12","lettres":[{"lettre":"I","sens":"moment quadratique, en mm⁴"},{"lettre":"b","sens":"largeur, en mm"},{"lettre":"h","sens":"hauteur, dans le sens où ça plie, en mm"}],"textes":["Planche fixée d'un côté, force au bout : flèche = F × L³ ÷ (3 × E × I)."]},{"titre":"Exemple","textes":["Une règle de 30 mm sur 3 mm.","À plat : I = 30 × 3³ ÷ 12 = 67,5 mm⁴.","Sur la tranche : I = 3 × 30³ ÷ 12 = 6 750 mm⁴. C'est 100 fois plus rigide."],"piege":"h est toujours la dimension dans le sens de la force."},{"titre":"Pour le bac","textes":["La flèche, c'est le déplacement au plus loin. Deux fois plus long : 2³ = 8 fois plus de flèche.","La contrainte est maximale tout en haut et tout en bas, là où le moment est le plus grand.","Logiciel : rouge, c'est là que ça souffre. Compare la contrainte à Re et la flèche au cahier des charges."]}],"pointsCles":["la règle est plus haute","la hauteur compte au cube","c'est la même matière"],"autrement":"Une feuille de papier ne tient pas debout. Plie-la en accordéon : elle porte un livre. Tu as mis de la matière en haut et en bas.","exercice":{"question":"Une barre d'acier est fixée au mur : L = 500 mm, b = 20 mm, h = 15 mm, E = 200 000 MPa. On met 100 N au bout. La flèche dépasse-t-elle 5 mm ?","solution":["I = 20 × 15³ ÷ 12 = 5 625 mm⁴.","Flèche = 100 × 500³ ÷ (3 × 200 000 × 5 625) ≈ 3,7 mm.","3,7 mm est plus petit que 5 mm : c'est bon."]}}}],[["$","script","script-0",{"src":"/phi/_next/static/chunks/06wagovx6c593.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"ecran","t":"d","k":"expliquer","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"lecon","t":"d","k":"flexion","s":[]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"lecon","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/phi/_next/static/chunks/2nxzq0jhw72xy.css","precedence":"next"}],["$","script","script-0",{"src":"/phi/_next/static/chunks/1i7i2c1gxcdoj.js","async":true}],["$","script","script-1",{"src":"/phi/_next/static/chunks/36-_n1cqjb3fy.js","async":true}]],["$","html",null,{"lang":"fr","className":"Cr6YKG_variable","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","section",null,{"className":"accueil","children":[["$","h1",null,{"tabIndex":-1,"children":"Cette page n’existe pas."}],["$","p",null,{"children":"Reviens à l’accueil avec le bouton en haut à gauche."}]]}],[]]}]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#08080A"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Flexion · Phi"}],["$","meta","1",{"name":"description","content":"Tu devines, tu comprends, tu retiens. Un site de révision pour la terminale STI2D."}],["$","link","2",{"rel":"icon","href":"/phi/icon.svg?icon.3y111p6sxjuj5.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$8"}},"u":"$@1d","b":"ipTRkzJiIoteG25LTgQkg"}
+15:null
+8:300
+1d:true
+8:C
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1c:"$undefined"
+16:"$undefined"
